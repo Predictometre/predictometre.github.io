@@ -38,15 +38,30 @@ function toObjects(text, idColumn) {
     .filter(o => o[idColumn]);
 }
 
+async function fetchTab(key, t, attempts = 4) {
+  const url = `https://docs.google.com/spreadsheets/d/${SHEET_ID}/export?format=csv&gid=${t.gid}`;
+  let last;
+  for (let i = 0; i < attempts; i++) {
+    try {
+      const r = await fetch(url, { cache: 'no-store' });
+      if (!r.ok) throw Error(`Onglet ${key} : HTTP ${r.status}`);
+      const text = await r.text();
+      if (text.trimStart().startsWith('<')) throw Error(`Onglet ${key} : la feuille n’est pas accessible publiquement`);
+      return toObjects(text, t.id);
+    } catch (e) {
+      last = e;
+      // Google refuse parfois les exports simultanés (HTTP 400/429) : on attend puis on réessaie.
+      await new Promise(res => setTimeout(res, 700 * (i + 1) + Math.random() * 400));
+    }
+  }
+  throw last;
+}
+
 async function loadFromSheet() {
-  const entries = await Promise.all(Object.entries(SHEET_TABS).map(async ([key, t]) => {
-    const r = await fetch(`https://docs.google.com/spreadsheets/d/${SHEET_ID}/export?format=csv&gid=${t.gid}`, { cache: 'no-store' });
-    if (!r.ok) throw Error(`Onglet ${key} : HTTP ${r.status}`);
-    const text = await r.text();
-    if (text.trimStart().startsWith('<')) throw Error(`Onglet ${key} : la feuille n’est pas accessible publiquement`);
-    return [key, toObjects(text, t.id)];
-  }));
-  const d = Object.fromEntries(entries);
+  // Deux onglets à la fois au maximum, pour éviter le refus des exports simultanés.
+  const queue = Object.entries(SHEET_TABS), d = {};
+  const worker = async () => { for (let e; (e = queue.shift());) d[e[0]] = await fetchTab(e[0], e[1]); };
+  await Promise.all([worker(), worker()]);
   d.metadata = { updated_at: new Date().toISOString(), source_spreadsheet_id: SHEET_ID, source_label: 'Google Sheets · Prédictions (en direct)', live: true };
   return d;
 }
