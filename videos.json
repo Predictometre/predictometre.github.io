@@ -1,6 +1,149 @@
 {
 "videos": [
 {
+"video_id": "rss_72b585156392",
+"titre": "Préférez-vous recevoir ou vous faire recevoir?",
+"media": "QUB radio",
+"emission": "Rizqy-Villemure",
+"date": "2026-12-10",
+"duree_min": 9,
+"url": "https://omny.fm/shows/rizqy-villemure/pr-f-rez-vous-recevoir-ou-vous-faire-recevoir",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_66da4c807d53",
+"titre": "Faux policiers: «Faut être moins naïf!», s’insurge Villemure",
+"media": "QUB radio",
+"emission": "Rizqy-Villemure",
+"date": "2026-12-10",
+"duree_min": 7,
+"url": "https://omny.fm/shows/rizqy-villemure/faux-policiers-faut-tre-moins-na-f-s-insurge-villemure",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_37a3f785aff4",
+"titre": "Mise à jour économique: «Ce que je vais surveiller, c'est le chiffre du déficit»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-12-10",
+"duree_min": 10,
+"url": "https://omny.fm/shows/la-chronique-politique/mise-jour-conomique-ce-que-je-vais-surveiller-cest-le-chiffre-du-d-ficit",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_30fee5963041",
+"titre": "Le mythe du mâle alpha : et si tout était faux?",
+"media": "QUB radio",
+"emission": "Rizqy-Villemure",
+"date": "2026-12-10",
+"duree_min": 12,
+"url": "https://omny.fm/shows/rizqy-villemure/le-mythe-du-m-le-alpha-et-si-tout-tait-faux",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_21f83a747f9a",
+"titre": "Milieu du travail: 1 travailleur sur 20 au Québec cumulent plusieurs emplois",
+"media": "QUB radio",
+"emission": "Rizqy-Villemure",
+"date": "2026-12-10",
+"duree_min": 10,
+"url": "https://omny.fm/shows/rizqy-villemure/milieu-du-travail-1-travailleur-sur-20-au-qu-bec-cumulent-plusieurs-emplois",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_0d1fbe8c4476",
+"titre": "Le gouvernement a présenté sa mise à jour économique",
+"media": "Cogeco – 98.5",
+"emission": "Le Québec maintenant",
+"date": "2026-12-10",
+"duree_min": 37,
+"url": "https://omny.fm/shows/le-quebec-maintenant/le-gouvernement-a-pr-sent-sa-mise-jour-conomique",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_e55a6e21c545",
+"titre": "Politique québécoise: L'avocat Lawrence David et ses causes: «Il compte dans son propre but»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-12-09",
+"duree_min": 10,
+"url": "https://omny.fm/shows/la-chronique-politique/politique-qu-b-coise-lavocat-lawrence-david-et-ses-causes-il-compte-dans-son-propre-but",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_138196793ab4",
+"titre": "Deux nouveaux députés du NPD: «Personne ne l’avait vu venir»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-12-08",
+"duree_min": 10,
+"url": "https://omny.fm/shows/la-chronique-politique/deux-nouveaux-d-put-s-du-npd-personne-ne-l-avait-vu-venir",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_1a7ef9922893",
+"titre": "Québec solidaire désavantagé dans la configuration du Salon bleu?",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-12-07",
+"duree_min": 10,
+"url": "https://omny.fm/shows/la-chronique-politique/qu-bec-solidaire-d-savantag-dans-la-configuration-du-salon-bleu",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_38b4d8c2f0b2",
+"titre": "Somptueux séjours à l'étranger: les voyages de Nathalie Roy «viennent alimenter le cynisme»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-12-04",
+"duree_min": 11,
+"url": "https://omny.fm/shows/la-chronique-politique/somptueux-s-jours-l-tranger-les-voyages-de-nathalie-roy-viennent-alimenter-le-cynisme",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_04e88fc5733f",
+"titre": "Virage du PLQ sur la laïcité: «Très bon calcul politique, mais il va y avoir un prix à payer»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-12-03",
+"duree_min": 12,
+"url": "https://omny.fm/shows/la-chronique-politique/virage-du-plq-sur-la-la-cit-tr-s-bon-calcul-politique-mais-il-va-y-avoir-un-prix-payer",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_55a14e2f7d8c",
+"titre": "Attitude de Me Lawrence David: «L’arrogance, il n’y a aucun pardon pour ça»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-12-02",
+"duree_min": 13,
+"url": "https://omny.fm/shows/la-chronique-politique/attitude-de-me-lawrence-david-l-arrogance-il-n-y-a-aucun-pardon-pour-a",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_b3393bb01868",
+"titre": "La mairesse de Montréal recule sur la hausse de taxes: «C’était mourir ou revenir en arrière»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-12-01",
+"duree_min": 10,
+"url": "https://omny.fm/shows/la-chronique-politique/la-mairesse-de-montr-al-recule-sur-la-hausse-de-taxes-c-tait-mourir-ou-revenir-en-arri-re",
+"participants": [],
+"predictions": 0
+},
+{
 "video_id": "zVaO4u8r0qg",
 "titre": "Hausse des taxes: «Soraya Martinez-Ferrada n’a pas le choix!», assure Denis Coderre",
 "media": "QUB",
@@ -18,6 +161,17 @@
 "role": "Invité"
 }
 ],
+"predictions": 0
+},
+{
+"video_id": "rss_a720c2875664",
+"titre": "Jugement de la Cour suprême sur la Loi 21: «C’est moins bon pour les souverainistes»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-11-30",
+"duree_min": 9,
+"url": "https://omny.fm/shows/la-chronique-politique/jugement-de-la-cour-supr-me-sur-la-loi-21-c-est-moins-bon-pour-les-souverainistes",
+"participants": [],
 "predictions": 0
 },
 {
@@ -161,6 +315,17 @@
 "predictions": 0
 },
 {
+"video_id": "rss_c230538b2573",
+"titre": "Loi sur la laïcité: «Ce qui est en cause, c'est qui mène au Canada?»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-11-27",
+"duree_min": 14,
+"url": "https://omny.fm/shows/la-chronique-politique/loi-sur-la-la-cit-ce-qui-est-en-cause-cest-qui-m-ne-au-canada",
+"participants": [],
+"predictions": 0
+},
+{
 "video_id": "7VrUur6qTYE",
 "titre": "Loi 21 et serment au roi : deux décisions majeures attendues au Québec",
 "media": "Radio-Canada Info",
@@ -182,6 +347,17 @@
 "role": "Journaliste"
 }
 ],
+"predictions": 0
+},
+{
+"video_id": "rss_9b50120fa50a",
+"titre": "Serment au roi: «Un pouce en bas pour Me Lawrence David»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-11-26",
+"duree_min": 10,
+"url": "https://omny.fm/shows/la-chronique-politique/serment-au-roi-un-pouce-en-bas-pour-me-lawrence-david",
+"participants": [],
 "predictions": 0
 },
 {
@@ -322,6 +498,17 @@
 "role": "Panelliste"
 }
 ],
+"predictions": 0
+},
+{
+"video_id": "rss_50eab3fd9439",
+"titre": "Présidence de l'Assemblée nationale: les noms de Handfield et Nantel circulent",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-11-25",
+"duree_min": 11,
+"url": "https://omny.fm/shows/la-chronique-politique/pr-sidence-de-lassembl-e-nationale-les-noms-de-handfield-et-nantel-circulent",
+"participants": [],
 "predictions": 0
 },
 {
@@ -517,6 +704,17 @@
 "predictions": 2
 },
 {
+"video_id": "rss_4ac8b17f21ff",
+"titre": "Serment au roi: la Cour supérieure plonge l'Assemblée nationale dans une impasse",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-11-24",
+"duree_min": 10,
+"url": "https://omny.fm/shows/la-chronique-politique/serment-au-roi-la-cour-sup-rieure-plonge-lassembl-e-nationale-dans-une-impasse",
+"participants": [],
+"predictions": 0
+},
+{
 "video_id": "QfKDAmHnieg",
 "titre": "Québec portera en appel le serment au roi obligatoire : l'avis de Dimitris Soudas",
 "media": "Radio-Canada Info",
@@ -629,6 +827,17 @@
 "predictions": 0
 },
 {
+"video_id": "rss_1c3007cc7d70",
+"titre": "Hausse de taxes salée à Montréal: Soraya Martinez Ferrada risque-t-elle de se retrouver seule à payer la facture?",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-11-23",
+"duree_min": 12,
+"url": "https://omny.fm/shows/la-chronique-politique/hausse-de-taxes-sal-e-montr-al-soraya-martinez-ferrada-risque-t-elle-de-se-retrouver-seule-payer-la-facture",
+"participants": [],
+"predictions": 0
+},
+{
 "video_id": "SNdEfoXzPAU",
 "titre": "Guide de survie pour les montagnes russes boursières avec Pierre-Yves McSween",
 "media": "Radio-Canada Info",
@@ -729,6 +938,17 @@
 "predictions": 0
 },
 {
+"video_id": "rss_2755c5cb5330",
+"titre": "Un «gilet de sauvetage»: Santé Québec: une centaine d'employés veulent se syndiquer",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-11-20",
+"duree_min": 8,
+"url": "https://omny.fm/shows/la-chronique-politique/un-gilet-de-sauvetage-sant-qu-bec-une-centaine-demploy-s-veulent-se-syndiquer",
+"participants": [],
+"predictions": 0
+},
+{
 "video_id": "qNYBLqBNSgo",
 "titre": "Un sommet « fantastique » avec Xi et Poutine, selon Trump",
 "media": "Radio-Canada Info",
@@ -807,6 +1027,17 @@
 }
 ],
 "predictions": 1
+},
+{
+"video_id": "rss_9f175c40b1f3",
+"titre": "La FTQ tend la main à Québec solidaire: «C'est la gauche qui gratte le dos de la gauche, c'est pas une surprise...»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-11-19",
+"duree_min": 8,
+"url": "https://omny.fm/shows/la-chronique-politique/la-ftq-tend-la-main-qu-bec-solidaire-cest-la-gauche-qui-gratte-le-dos-de-la-gauche-cest-pas-une-surprise",
+"participants": [],
+"predictions": 0
 },
 {
 "video_id": "pLRs_JiQRbc",
@@ -1121,6 +1352,17 @@
 "predictions": 0
 },
 {
+"video_id": "rss_cad0352d8687",
+"titre": "Milliard et PSPP: «Ils ne sont pas vus de la même façon du tout»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-11-18",
+"duree_min": 8,
+"url": "https://omny.fm/shows/la-chronique-politique/milliard-et-pspp-ils-ne-sont-pas-vus-de-la-m-me-fa-on-du-tout",
+"participants": [],
+"predictions": 0
+},
+{
 "video_id": "Dy3bMsXTfHM",
 "titre": "Pannes informatiques à répétition aux États-Unis : hasard ou cyberattaques?",
 "media": "Radio-Canada Info",
@@ -1210,6 +1452,17 @@
 "role": "Invité"
 }
 ],
+"predictions": 0
+},
+{
+"video_id": "rss_f2e1eff58233",
+"titre": "Moins de confiance envers PSPP: «Si le parti va bien, le patron va moins bien»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-11-17",
+"duree_min": 11,
+"url": "https://omny.fm/shows/la-chronique-politique/moins-de-confiance-envers-pspp-si-le-parti-va-bien-le-patron-va-moins-bien",
+"participants": [],
 "predictions": 0
 },
 {
@@ -1333,6 +1586,17 @@
 "predictions": 0
 },
 {
+"video_id": "rss_854b4db804d5",
+"titre": "Rencontre Carney-PSPP: «Ça faisait plaisir de voir monsieur Plamondon sourire»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-11-16",
+"duree_min": 11,
+"url": "https://omny.fm/shows/la-chronique-politique/rencontre-carney-pspp-a-faisait-plaisir-de-voir-monsieur-plamondon-sourire",
+"participants": [],
+"predictions": 0
+},
+{
 "video_id": "pIDfJ8L4sUE",
 "titre": "Mark Carney en Chine pour une 2e rencontre avec le président Xi Jinping",
 "media": "Radio-Canada Info",
@@ -1442,6 +1706,17 @@
 "role": "Panelliste"
 }
 ],
+"predictions": 0
+},
+{
+"video_id": "rss_3ae4aad24cfa",
+"titre": "Enfants confinés dans un casier: un «révélateur» du manque de soutien aux profs",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-11-13",
+"duree_min": 11,
+"url": "https://omny.fm/shows/la-chronique-politique/enfants-confin-s-dans-un-casier-un-r-v-lateur-du-manque-de-soutien-aux-profs",
+"participants": [],
 "predictions": 0
 },
 {
@@ -1557,6 +1832,17 @@
 "predictions": 0
 },
 {
+"video_id": "rss_2af899829fb2",
+"titre": "Flou autour de Santé Québec: «Ce n'est pas une communication réussie»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-11-12",
+"duree_min": 10,
+"url": "https://omny.fm/shows/la-chronique-politique/flou-autour-de-sant-qu-bec-ce-nest-pas-une-communication-r-ussie",
+"participants": [],
+"predictions": 0
+},
+{
 "video_id": "6TOW62qNKj4",
 "titre": "Ottawa a-t-il tenté de cacher une importante hausse de l’immigration?",
 "media": "Radio-Canada Info",
@@ -1622,6 +1908,17 @@
 "role": "Invité"
 }
 ],
+"predictions": 0
+},
+{
+"video_id": "rss_16323d4a0cee",
+"titre": "51% des Québécois insatisfaits du travail de PSPP: «Un gros coup de klaxon»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-11-11",
+"duree_min": 9,
+"url": "https://omny.fm/shows/la-chronique-politique/51-des-qu-b-cois-insatisfaits-du-travail-de-pspp-un-gros-coup-de-klaxon",
+"participants": [],
 "predictions": 0
 },
 {
@@ -1753,6 +2050,17 @@
 "predictions": 0
 },
 {
+"video_id": "rss_922af96e6e1c",
+"titre": "Obama: «C'est un personnage qui est très admiré de la forte majorité des gens»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-11-10",
+"duree_min": 10,
+"url": "https://omny.fm/shows/la-chronique-politique/obama-cest-un-personnage-qui-est-tr-s-admir-de-la-forte-majorit-des-gens",
+"participants": [],
+"predictions": 0
+},
+{
 "video_id": "igziL1ZAvXM",
 "titre": "Le début d’une offensive diplomatique du PQ ?",
 "media": "Radio-Canada Info",
@@ -1846,6 +2154,17 @@
 "role": "Invité"
 }
 ],
+"predictions": 0
+},
+{
+"video_id": "rss_941c8be2fd62",
+"titre": "Le PLQ conteste les résultats dans Vachon: «31 bulletins auraient été rejetés alors qu'ils n'auraient pas dû l'être»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-11-09",
+"duree_min": 11,
+"url": "https://omny.fm/shows/la-chronique-politique/le-plq-conteste-les-r-sultats-dans-vachon-31-bulletins-auraient-t-rejet-s-alors-quils-nauraient-pas-d-l-tre",
+"participants": [],
 "predictions": 0
 },
 {
@@ -1961,6 +2280,17 @@
 "predictions": 0
 },
 {
+"video_id": "rss_01f2ae2aeccf",
+"titre": "Budget fédéral: «Ça fait des déçus à Québec»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-11-06",
+"duree_min": 7,
+"url": "https://omny.fm/shows/la-chronique-politique/budget-f-d-ral-a-fait-des-d-us-qu-bec",
+"participants": [],
+"predictions": 0
+},
+{
 "video_id": "3rWSjtREbbc",
 "titre": "Vers la fin des attaques de Donald Trump envers le Canada ?",
 "media": "Radio-Canada Info",
@@ -1983,6 +2313,17 @@
 }
 ],
 "predictions": 2
+},
+{
+"video_id": "rss_f6463b2fc11a",
+"titre": "Demandes dernière minute du PQ: «C’est écrit dans le ciel qu’ils seront déçus»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-11-05",
+"duree_min": 11,
+"url": "https://omny.fm/shows/la-chronique-politique/2026-11-05-985-web-politique",
+"participants": [],
+"predictions": 0
 },
 {
 "video_id": "pV8pOw4m7MU",
@@ -2086,6 +2427,17 @@
 "role": "Invité"
 }
 ],
+"predictions": 0
+},
+{
+"video_id": "rss_cfa1333bb707",
+"titre": "Rentrée parlementaire: un blocage à prévoir à l'Assemblée nationale?",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-11-04",
+"duree_min": 12,
+"url": "https://omny.fm/shows/la-chronique-politique/rentr-e-parlementaire-un-blocage-pr-voir-lassembl-e-nationale",
+"participants": [],
 "predictions": 0
 },
 {
@@ -2193,6 +2545,17 @@
 "predictions": 1
 },
 {
+"video_id": "rss_a8a3debb4f57",
+"titre": "PSPP-Carney: «On n'est pas dans les enjeux brûlants»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-11-03",
+"duree_min": 13,
+"url": "https://omny.fm/shows/la-chronique-politique/pspp-carney-on-nest-pas-dans-les-enjeux-br-lants",
+"participants": [],
+"predictions": 0
+},
+{
 "video_id": "LGGQ2IamrJA",
 "titre": "À quand une rencontre entre Mark Carney et Paul St-Pierre Plamondon?",
 "media": "Radio-Canada Info",
@@ -2283,6 +2646,17 @@
 }
 ],
 "predictions": 1
+},
+{
+"video_id": "rss_9fdd9195f8c4",
+"titre": "Embauchée par le PQ: «J'ai l'impression que Jacinthe-Eve Arel va finir en bouc émissaire»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-11-02",
+"duree_min": 11,
+"url": "https://omny.fm/shows/la-chronique-politique/2026-11-02-985-web-politique",
+"participants": [],
+"predictions": 0
 },
 {
 "video_id": "K5qKzaRVBjE",
@@ -2377,6 +2751,1304 @@
 "predictions": 1
 },
 {
+"video_id": "rss_735d084bdfb5",
+"titre": "Arel au PQ: «Les conservateurs prédisent que ça ne durera pas très longtemps»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-10-30",
+"duree_min": 11,
+"url": "https://omny.fm/shows/la-chronique-politique/arel-au-pq-les-conservateurs-pr-disent-que-a-ne-durera-pas-tr-s-longtemps",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_36753ee2e647",
+"titre": "Chicane PSPP-Carney: «On fait du poker... on veut juste montrer qu'il y a un nouveau boss à Québec»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-10-29",
+"duree_min": 12,
+"url": "https://omny.fm/shows/la-chronique-politique/chicane-pspp-carney-on-fait-du-poker-on-veut-juste-montrer-quil-y-a-un-nouveau-boss-qu-bec",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_775ea9964911",
+"titre": "Sommet Canada-UE: «L'erreur fondamentale, c'est Mark Carney qui l'a faite»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-10-28",
+"duree_min": 14,
+"url": "https://omny.fm/shows/la-chronique-politique/sommet-canada-ue-lerreur-fondamentale-cest-mark-carney-qui-la-faite",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_33cac7d4f2a9",
+"titre": "Le PQ va recruter «tout un top gun» au ministère des Affaires autochtones",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-10-27",
+"duree_min": 10,
+"url": "https://omny.fm/shows/la-chronique-politique/le-pq-va-recruter-tout-un-top-gun-au-minist-re-des-affaires-autochtones",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_8a44c8ba6577",
+"titre": "«Les bons vieux réflexes péquistes» de retour, selon Mathieu Boivin",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-10-26",
+"duree_min": 11,
+"url": "https://omny.fm/shows/la-chronique-politique/les-bons-vieux-r-flexes-p-quistes-de-retour-selon-mathieu-boivin",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_2d7f4f9ffe38",
+"titre": "Il fait son entrée à l'Assemblée nationale: «Éric Duhaime s'en va manger le lunch de la CAQ»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-10-23",
+"duree_min": 12,
+"url": "https://omny.fm/shows/la-chronique-politique/il-fait-son-entr-e-lassembl-e-nationale-ric-duhaime-sen-va-manger-le-lunch-de-la-caq",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_416ebb6c731b",
+"titre": "Nomination de son conseil de 22 ministres: «PSPP a décrit longuement les attentes pour chacun d'eux»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-10-22",
+"duree_min": 12,
+"url": "https://omny.fm/shows/la-chronique-politique/nomination-de-son-conseil-de-22-ministres-pspp-a-d-crit-longuement-les-attentes-pour-chacun-deux",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_2a043b7c2b34",
+"titre": "Conseil des ministres du PQ: composition possible du cabinet du gouvernement de Paul St-Pierre Plamondon",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-10-21",
+"duree_min": 11,
+"url": "https://omny.fm/shows/la-chronique-politique/conseil-des-ministres-du-pq-composition-possible-du-cabinet-du-gouvernement-de-paul-st-pierre-plamondon",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_41534f578cac",
+"titre": "Référendum en Alberta: un résultat qui pourrait inspirer le Québec",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-10-20",
+"duree_min": 12,
+"url": "https://omny.fm/shows/la-chronique-politique/r-f-rendum-en-alberta-un-r-sultat-qui-pourrait-inspirer-le-qu-bec",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_e1d69c0cc1f2",
+"titre": "Nouveau chef intérimaire de la CAQ: Mathieu Lévesque, «un concierge de luxe pour garder la place propre»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-10-19",
+"duree_min": 11,
+"url": "https://omny.fm/shows/la-chronique-politique/nouveau-chef-int-rimaire-de-la-caq-mathieu-l-vesque-un-concierge-de-luxe-pour-garder-la-place-propre",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_f097a49de621",
+"titre": "Assermentation des 59 élus du PQ: «C'est un bon discours de Paul St-Pierre Plamondon»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-10-16",
+"duree_min": 11,
+"url": "https://omny.fm/shows/la-chronique-politique/assermentation-des-59-lus-du-pq-cest-un-bon-discours-de-paul-st-pierre-plamondon",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_66ae75f62b53",
+"titre": "Chefferie de la CAQ: «Olivier Primeau, je le garde dans mon champ de vision»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-10-15",
+"duree_min": 12,
+"url": "https://omny.fm/shows/la-chronique-politique/chefferie-de-la-caq-olivier-primeau-je-le-garde-dans-mon-champ-de-vision",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_eeab34f89d44",
+"titre": "PCQ et la science: «On peut toujours écouter ce que le monde a à dire» -Mathieu Boivin",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-10-14",
+"duree_min": 11,
+"url": "https://omny.fm/shows/la-chronique-politique/pcq-et-la-science-on-peut-toujours-couter-ce-que-le-monde-a-dire-mathieu-boivin",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_be902f8be787",
+"titre": "Une semaine après le scrutin: rencontre officielle entre Paul St-Pierre Plamondon et Christine Fréchette",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-10-13",
+"duree_min": 9,
+"url": "https://omny.fm/shows/la-chronique-politique/une-semaine-apr-s-le-scrutin-rencontre-officielle-entre-paul-st-pierre-plamondon-et-christine-fr-chette",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_95405f1a1dca",
+"titre": "Mathieu Lacombe au rassemblement du PQ: «C'est perçu comme une trahison»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-10-09",
+"duree_min": 13,
+"url": "https://omny.fm/shows/la-chronique-politique/mathieu-lacombe-au-rassemblement-du-pq-cest-per-u-comme-une-trahison",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_82499ffee417",
+"titre": "Duel politique enflammé entre Bruno Marchand et Éric Duhaime à Québec",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-10-08",
+"duree_min": 14,
+"url": "https://omny.fm/shows/la-chronique-politique/duel-politique-enflamm-entre-bruno-marchand-et-ric-duhaime-qu-bec",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_57041dd901c9",
+"titre": "Une fusion PCQ-CAQ? «Ce serait le pain béni pour Éric Duhaime»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-10-07",
+"duree_min": 12,
+"url": "https://omny.fm/shows/la-chronique-politique/une-fusion-pcq-caq-ce-serait-le-pain-b-ni-pour-ric-duhaime",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_9d0b3897be35",
+"titre": "«Ce que les Québécois voulaient, c'est un gouvernement minoritaire»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-10-06",
+"duree_min": 12,
+"url": "https://omny.fm/shows/la-chronique-politique/ce-que-les-qu-b-cois-voulaient-cest-un-gouvernement-minoritaire",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_c15685bf341b",
+"titre": "Jour d'élection au Québec: «C'est le moment aussi de juger le caractère du chef» -Mathieu Boivin",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-10-05",
+"duree_min": 13,
+"url": "https://omny.fm/shows/la-chronique-politique/jour-d-lection-au-qu-bec-cest-le-moment-aussi-de-juger-le-caract-re-du-chef-mathieu-boivin",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_3d5562bfbf34",
+"titre": "Éric Duhaime et l'IA: «Ce qui est un problème, c'est qu'il ne l'a pas dit avant»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-10-02",
+"duree_min": 12,
+"url": "https://omny.fm/shows/la-chronique-politique/ric-duhaime-et-lia-ce-qui-est-un-probl-me-cest-quil-ne-la-pas-dit-avant",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_4c5c1bc22b5a",
+"titre": "Désinformation électorale: l'entourage du candidat Marcos Archambault colporte des faussetés",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-10-01",
+"duree_min": 13,
+"url": "https://omny.fm/shows/la-chronique-politique/d-sinformation-lectorale-lentourage-du-candidat-marcos-archambault-colporte-des-fausset-s",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_3bfb9a0f63ff",
+"titre": "Resignés à la défaite: des ministres de la CAQ se confient à Mathieu Boivin",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-09-30",
+"duree_min": 12,
+"url": "https://omny.fm/shows/la-chronique-politique/resign-s-la-d-faite-des-ministres-de-la-caq-se-confient-mathieu-boivin",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_a619b919fd50",
+"titre": "Christine Fréchette et la «lassitude du général vaincu»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-09-29",
+"duree_min": 11,
+"url": "https://omny.fm/shows/la-chronique-politique/christine-fr-chette-et-la-lassitude-du-g-n-ral-vaincu",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_d5ab2bfba487",
+"titre": "Le PQ flirte avec la majorité: «C’est vrai que tout n’est pas joué, mais…»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-09-28",
+"duree_min": 14,
+"url": "https://omny.fm/shows/la-chronique-politique/le-pq-flirte-avec-la-majorit-c-est-vrai-que-tout-n-est-pas-jou-mais",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_d7fc67f6fb72",
+"titre": "Élections 2026: la stratégie du «sortir le vote» et la menace de contestations judiciaires",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-09-25",
+"duree_min": 9,
+"url": "https://omny.fm/shows/la-chronique-politique/lections-2026-la-strat-gie-du-sortir-le-vote-et-la-menace-de-contestations-judiciaires",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_e12d2da57e0a",
+"titre": "«PSPP a été obligé de se tricoter des notes cinq minutes avant le débat»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-09-24",
+"duree_min": 11,
+"url": "https://omny.fm/shows/la-chronique-politique/pspp-a-t-oblig-de-se-tricoter-des-notes-cinq-minutes-avant-le-d-bat",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_f7d3f61a494a",
+"titre": "Amnistie internationale: «M. Plamondon ne sera pas très content aujourd'hui»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-09-23",
+"duree_min": 11,
+"url": "https://omny.fm/shows/la-chronique-politique/amnistie-internationale-m-plamondon-ne-sera-pas-tr-s-content-aujourdhui",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_93af2f850a6c",
+"titre": "Sondages d’après-débat difficiles: «Christine Fréchette ne se démarque pas»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-09-22",
+"duree_min": 9,
+"url": "https://omny.fm/shows/la-chronique-politique/sondages-d-apr-s-d-bat-difficiles-christine-fr-chette-ne-se-d-marque-pas",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_5d8ecf59b7d1",
+"titre": "«Encore une autre affaire qui vient se mêler de nos élections»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-09-21",
+"duree_min": 11,
+"url": "https://omny.fm/shows/la-chronique-politique/encore-une-autre-affaire-qui-vient-se-m-ler-de-nos-lections",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_072947fb2792",
+"titre": "Élections 2026: «Le premier vrai moment où Christine Fréchette est en déséquilibre»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-09-18",
+"duree_min": 11,
+"url": "https://omny.fm/shows/la-chronique-politique/lections-2026-le-premier-vrai-moment-o-christine-fr-chette-est-en-d-s-quilibre",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_056c359a5807",
+"titre": "Deuxième débat des chefs de la campagne | «Je n'entends pas beaucoup parler de création de richesse et ça m'agace un peu»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-09-17",
+"duree_min": 10,
+"url": "https://omny.fm/shows/la-chronique-politique/deuxi-me-d-bat-des-chefs-de-la-campagne-je-nentends-pas-beaucoup-parler-de-cr-ation-de-richesse-et-a-magace-un-peu",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_c582d2d7f00d",
+"titre": "Débat des chefs: «Une performance marquante d'Éric Duhaime et de PSPP» -Mathieu Boivin",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-09-16",
+"duree_min": 11,
+"url": "https://omny.fm/shows/la-chronique-politique/d-bat-des-chefs-une-performance-marquante-d-ric-duhaime-et-de-pspp-mathieu-boivin",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_461dc69379b6",
+"titre": "SIFA: «On a des craintes plus que des faits» -Mathieu Boivin",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-09-15",
+"duree_min": 12,
+"url": "https://omny.fm/shows/la-chronique-politique/sifa-on-a-des-craintes-plus-que-des-faits-mathieu-boivin",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_92b5f0058bba",
+"titre": "Campagne électorale et nouveaux sondages: «Ça chauffe en tabarouette»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-09-14",
+"duree_min": 12,
+"url": "https://omny.fm/shows/la-chronique-politique/campagne-lectorale-et-nouveaux-sondages-a-chauffe-en-tabarouette",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_d788aab31342",
+"titre": "Élections provinciales 2026: de nouveaux candidats dans l'eau chaude",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-09-11",
+"duree_min": 15,
+"url": "https://omny.fm/shows/la-chronique-politique/lections-provinciales-2026-de-nouveaux-candidats-dans-leau-chaude",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_3b40658a7f54",
+"titre": "Prestations des chefs politiques: «On est un peu dans une matrice, dans une espèce de féerie»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-09-10",
+"duree_min": 13,
+"url": "https://omny.fm/shows/la-chronique-politique/prestations-des-chefs-politiques-on-est-un-peu-dans-une-matrice-dans-une-esp-ce-de-f-erie",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_ffeb940fcc47",
+"titre": "Candidat controversé dans l'équipe d'Éric Duhaime «Dans le cas d'Éric Lanthier, on a l'impression qu'il est révisionniste»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-09-09",
+"duree_min": 13,
+"url": "https://omny.fm/shows/la-chronique-politique/candidat-controvers-dans-l-quipe-d-ric-duhaime-dans-le-cas-d-ric-lanthier-on-a-limpression-quil-est-r-visionniste",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_bcdde2748957",
+"titre": "Nouveaux tarifs: «Dans l'économie, ça se peut que ça fasse mal»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-09-08",
+"duree_min": 12,
+"url": "https://omny.fm/shows/la-chronique-politique/nouveaux-tarifs-dans-l-conomie-a-se-peut-que-a-fasse-mal",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_c23825bfa195",
+"titre": "Fréchette à Québec: «Ce n'est pas vrai, elle n'a pas suspendu sa campagne»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-09-07",
+"duree_min": 13,
+"url": "https://omny.fm/shows/la-chronique-politique/fr-chette-qu-bec-ce-nest-pas-vrai-elle-na-pas-suspendu-sa-campagne",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_befb77405276",
+"titre": "Hausse des seuils d'immigration: «Les chiffres peuvent dire une chose [...] mais soyons prudents»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-09-04",
+"duree_min": 14,
+"url": "https://omny.fm/shows/la-chronique-politique/hausse-des-seuils-dimmigration-les-chiffres-peuvent-dire-une-chose-mais-soyons-prudents",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_027bac858db4",
+"titre": "Transport collectif dans l’est de Montréal: la Chambre de commerce veut un engagement clair",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-09-03",
+"duree_min": 13,
+"url": "https://omny.fm/shows/la-chronique-politique/transport-collectif-dans-l-est-de-montr-al-la-chambre-de-commerce-veut-un-engagement-clair",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_afa352b36ee8",
+"titre": "Paul Dadie écarté du comté d'Ungava: «Christine Fréchette a tiré la plogue»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-09-02",
+"duree_min": 14,
+"url": "https://omny.fm/shows/la-chronique-politique/paul-dadie-cart-du-comt-dungava-christine-fr-chette-a-tir-la-plogue",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_c8b7712895cb",
+"titre": "Sondages: «Ce qui est important, c'est la tendance» -Mathieu Boivin",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-09-01",
+"duree_min": 14,
+"url": "https://omny.fm/shows/la-chronique-politique/sondages-ce-qui-est-important-cest-la-tendance-mathieu-boivin",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_0926e9635fba",
+"titre": "Fréchette lance les hostilités sur le thème Trump: «C'est aux autres partis à essayer, eux, d'imposer leurs thèmes»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-08-31",
+"duree_min": 12,
+"url": "https://omny.fm/shows/la-chronique-politique/fr-chette-lance-les-hostilit-s-sur-le-th-me-trump-cest-aux-autres-partis-essayer-eux-dimposer-leurs-th-mes",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_e3dc40ee3bfb",
+"titre": "La guerre tarifaire avantage-t-elle Christine Fréchette? «C'est cynique, mais c'est le pain béni de la CAQ»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-08-28",
+"duree_min": 12,
+"url": "https://omny.fm/shows/la-chronique-politique/la-guerre-tarifaire-avantage-t-elle-christine-fr-chette-cest-cynique-mais-cest-le-pain-b-ni-de-la-caq",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_89b4922b0491",
+"titre": "Une candidate du PCQ aux propos anti-vaccins: «Elle a des idées hors consensus»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-08-27",
+"duree_min": 12,
+"url": "https://omny.fm/shows/la-chronique-politique/une-candidate-du-pcq-aux-propos-anti-vaccins-elle-a-des-id-es-hors-consensus",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_43ac850cd80b",
+"titre": "Campagne électorale et autobus médias presque vides: «Ça pose un problème démocratique»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-08-26",
+"duree_min": 12,
+"url": "https://omny.fm/shows/la-chronique-politique/campagne-lectorale-et-autobus-m-dias-presque-vides-a-pose-un-probl-me-d-mocratique",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_73177cc17551",
+"titre": "Sondage Léger: «Ne comptez pas la CAQ pour battue»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-08-25",
+"duree_min": 12,
+"url": "https://omny.fm/shows/la-chronique-politique/sondage-l-ger-ne-comptez-pas-la-caq-pour-battue",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_a81ea720bb64",
+"titre": "Guerre commerciale avec les États-Unis: des négociations «qui n’ont rien de traditionnelles, très difficiles»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-08-24",
+"duree_min": 14,
+"url": "https://omny.fm/shows/la-chronique-politique/guerre-commerciale-avec-les-tats-unis-des-n-gociations-qui-n-ont-rien-de-traditionnelles-tr-s-difficiles",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_236f46115110",
+"titre": "François Gariépy et Geneviève Pettersen rattrapés par le passé",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-08-21",
+"duree_min": 11,
+"url": "https://omny.fm/shows/la-chronique-politique/fran-ois-gari-py-et-genevi-ve-pettersen-rattrap-s-par-le-pass",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_68677973d115",
+"titre": "SAQ: «Je remettrais l'alcool sur les tablettes, mais on en n'achèterait pas»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-08-20",
+"duree_min": 14,
+"url": "https://omny.fm/shows/la-chronique-politique/saq-je-remettrais-lalcool-sur-les-tablettes-mais-on-en-nach-terait-pas",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_6d5697657c6c",
+"titre": "Un sursis, mais à quel prix? «Ça regarde mal»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-08-19",
+"duree_min": 11,
+"url": "https://omny.fm/shows/la-chronique-politique/un-sursis-mais-quel-prix-a-regarde-mal",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_aa615310135e",
+"titre": "Churchill Falls: «La rondelle est dans le filet, mais le but est en révision»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-08-18",
+"duree_min": 14,
+"url": "https://omny.fm/shows/la-chronique-politique/churchill-falls-la-rondelle-est-dans-le-filet-mais-le-but-est-en-r-vision",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_9126319612bf",
+"titre": "Rentrée politique: l'analyse des forces en présence au Québec",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-08-17",
+"duree_min": 13,
+"url": "https://omny.fm/shows/la-chronique-politique/rentr-e-politique-lanalyse-des-forces-en-pr-sence-au-qu-bec",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_edff5e99b954",
+"titre": "Négos entre Ottawa et Washington: «Québec ne sait pas à quoi s'attendre»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-08-14",
+"duree_min": 13,
+"url": "https://omny.fm/shows/la-chronique-politique/n-gos-entre-ottawa-et-washington-qu-bec-ne-sait-pas-quoi-sattendre",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_1e29a7e6d138",
+"titre": "Pourquoi Ottawa s'est-il mêlé de Churchill Falls? «Peut-être que le choix de Carney pour l'élection, c'est Christine Fréchette»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-08-13",
+"duree_min": 14,
+"url": "https://omny.fm/shows/la-chronique-politique/pourquoi-ottawa-sest-il-m-l-de-churchill-falls-peut-tre-que-le-choix-de-carney-pour-l-lection-cest-christine-fr-chette",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_d763fb73c6e3",
+"titre": "Négociations tendues avec Washington: le Québec risque-t-il d'être sacrifié?",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-08-12",
+"duree_min": 10,
+"url": "https://omny.fm/shows/la-chronique-politique/n-gociations-tendues-avec-washington-le-qu-bec-risque-t-il-d-tre-sacrifi",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_4019c2bc4810",
+"titre": "Sondage Léger: «Une sorte de brouillard, de flou, d'indécision»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-08-11",
+"duree_min": 11,
+"url": "https://omny.fm/shows/la-chronique-politique/sondage-l-ger-une-sorte-de-brouillard-de-flou-dind-cision",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_7baa4a1a39df",
+"titre": "Candidats locaux: «Cette tradition là, pour des candidatures, c'est important»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-08-10",
+"duree_min": 12,
+"url": "https://omny.fm/shows/la-chronique-politique/candidats-locaux-cette-tradition-l-pour-des-candidatures-cest-important",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_45eeb8db6e97",
+"titre": "«Oser pour vrai»: Philippe Léger analyse le nouveau slogan d'Éric Duhaime",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-08-07",
+"duree_min": 9,
+"url": "https://omny.fm/shows/la-chronique-politique/oser-pour-vrai-philippe-l-ger-analyse-le-nouveau-slogan-d-ric-duhaime",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_4bb342fb5a11",
+"titre": "Les élections approchent | La balance du pouvoir au Parti conservateur d'Éric Duhaime?",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-08-06",
+"duree_min": 13,
+"url": "https://omny.fm/shows/la-chronique-politique/les-lections-approchent-la-balance-du-pouvoir-au-parti-conservateur-d-ric-duhaime",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_4872f4142e79",
+"titre": "Le PLQ cherche sa voie | «L'autre élément assez fondamental, c'est la division du vote fédéraliste»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-08-05",
+"duree_min": 12,
+"url": "https://omny.fm/shows/la-chronique-politique/le-plq-cherche-sa-voie-lautre-l-ment-assez-fondamental-cest-la-division-du-vote-f-d-raliste",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_ff273fca2b8d",
+"titre": "«Les électeurs péquistes sont plus enthousiastes que ceux des autres partis»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-08-04",
+"duree_min": 12,
+"url": "https://omny.fm/shows/la-chronique-politique/les-lecteurs-p-quistes-sont-plus-enthousiastes-que-ceux-des-autres-partis",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_baac72bde448",
+"titre": "Les élections approchent | «Est-ce que le mot CAQ va contaminer Christine Fréchette?»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-08-03",
+"duree_min": 12,
+"url": "https://omny.fm/shows/la-chronique-politique/les-lections-approchent-est-ce-que-le-mot-caq-va-contaminer-christine-fr-chette",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_8408c98eb72c",
+"titre": "Taxe Netflix: deux visions opposées entre le Québec et le reste du Canada",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-07-31",
+"duree_min": 12,
+"url": "https://omny.fm/shows/la-chronique-politique/taxe-netflix-deux-visions-oppos-es-entre-le-qu-bec-et-le-reste-du-canada",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_93b3c5375648",
+"titre": "PLQ: «Ça commence vraiment à être un été perdu pour Charles Milliard»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-07-30",
+"duree_min": 12,
+"url": "https://omny.fm/shows/la-chronique-politique/plq-a-commence-vraiment-tre-un-t-perdu-pour-charles-milliard",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_1a8f1fd1d148",
+"titre": "Candidatures vedettes: «Au PQ, on va annoncer de très gros noms à la mi-août»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-07-29",
+"duree_min": 13,
+"url": "https://omny.fm/shows/la-chronique-politique/candidatures-vedettes-au-pq-on-va-annoncer-de-tr-s-gros-noms-la-mi-ao-t",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_605bffa50ce9",
+"titre": "Elsie Lefebvre de retour au PQ? «C'est une très, très bonne candidature»",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-07-28",
+"duree_min": 14,
+"url": "https://omny.fm/shows/la-chronique-politique/elsie-lefebvre-de-retour-au-pq-cest-une-tr-s-tr-s-bonne-candidature",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_69e0f1b03678",
+"titre": "Élection partielle dans Chicoutimi: Philippe Léger fustige Mark Carney",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-07-27",
+"duree_min": 16,
+"url": "https://omny.fm/shows/la-chronique-politique/lection-partielle-dans-chicoutimi-philippe-l-ger-fustige-mark-carney",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_54aa02076aa0",
+"titre": "Déclencher une élection partielle dans Chicoutimi-Le Fjord: la tentation de Mark Carney",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-07-24",
+"duree_min": 15,
+"url": "https://omny.fm/shows/la-chronique-politique/d-clencher-une-lection-partielle-dans-chicoutimi-le-fjord-la-tentation-de-mark-carney",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "rss_ba974fed5a96",
+"titre": "Pluie d'annonces de la CAQ: «avantage indu» ou «campagne à bas bruit»?",
+"media": "Cogeco – 98.5",
+"emission": "Les chroniques politiques du 98.5",
+"date": "2026-07-23",
+"duree_min": 14,
+"url": "https://omny.fm/shows/la-chronique-politique/pluie-dannonces-de-la-caq-avantage-indu-ou-campagne-bas-bruit",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "lSanUvpV9T8",
+"titre": "Mark Carney durcit le ton contre l'administration de Donald Trump : une bonne idée?",
+"media": "Radio-Canada Info",
+"emission": "L'agenda",
+"date": "2026-04-24",
+"duree_min": 11,
+"url": "https://www.youtube.com/watch?v=lSanUvpV9T8",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "8JTlTBuwSE4",
+"titre": "Poursuite de 600 000 $ : l'ex-conjointe d'un hockeyeur veut être compensée",
+"media": "Radio-Canada Info",
+"emission": "Isabelle Richer",
+"date": "2026-04-24",
+"duree_min": 5,
+"url": "https://www.youtube.com/watch?v=8JTlTBuwSE4",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "mm2mjlvQuPk",
+"titre": "Québec et les hôpitaux : l'avis de Michelle Courchesne, Jean-François Lisée et Michael Fortier",
+"media": "Radio-Canada Info",
+"emission": "",
+"date": "2026-04-23",
+"duree_min": 18,
+"url": "https://www.youtube.com/watch?v=mm2mjlvQuPk",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "bjMgiRflEEc",
+"titre": "Qui est le milliardaire Vincent Bolloré, au cœur de la crise chez Grasset?",
+"media": "Radio-Canada Info",
+"emission": "Sur le terrain",
+"date": "2026-04-23",
+"duree_min": 8,
+"url": "https://www.youtube.com/watch?v=bjMgiRflEEc",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "aB1tT_pgeDY",
+"titre": "Pipeline en Alberta : Steven Guilbeault restera-t-il dans le caucus de Mark Carney?",
+"media": "Radio-Canada Info",
+"emission": "L'agenda",
+"date": "2026-04-23",
+"duree_min": 12,
+"url": "https://www.youtube.com/watch?v=aB1tT_pgeDY",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "EthJYOg58sI",
+"titre": "Donald Trump et son « prix d'entrée » : entrevue de Gérald Fillion avec Jean Charest",
+"media": "Radio-Canada Info",
+"emission": "Zone économie",
+"date": "2026-04-23",
+"duree_min": 9,
+"url": "https://www.youtube.com/watch?v=EthJYOg58sI",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "A8EmR7v1Q88",
+"titre": "L'ambassadeur canadien à Washington lance une invitation en anglais seulement",
+"media": "Radio-Canada Info",
+"emission": "Mordus de politique",
+"date": "2026-04-23",
+"duree_min": 8,
+"url": "https://www.youtube.com/watch?v=A8EmR7v1Q88",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "9zFAOEsWLiY",
+"titre": "Jour de la Terre : l'environnement, délaissé par Québec et Ottawa?",
+"media": "Radio-Canada Info",
+"emission": "24•60",
+"date": "2026-04-23",
+"duree_min": 11,
+"url": "https://www.youtube.com/watch?v=9zFAOEsWLiY",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "54_kJFx0Gu8",
+"titre": "Le Canada veut mesurer la valeur économique de la nature : entrevue avec Jean Nolet",
+"media": "Radio-Canada Info",
+"emission": "Zone Info",
+"date": "2026-04-23",
+"duree_min": 7,
+"url": "https://www.youtube.com/watch?v=54_kJFx0Gu8",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "2khuw4a8Qr8",
+"titre": "Hockey : les séries ternies par la violence et les bagarres? Alain Crête répond",
+"media": "Radio-Canada Info",
+"emission": "Première ligne",
+"date": "2026-04-23",
+"duree_min": 5,
+"url": "https://www.youtube.com/watch?v=2khuw4a8Qr8",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "vWmnlunOsDs",
+"titre": "Vols annulés à cause du prix du kérosène : entrevue avec l'expert John Gradek",
+"media": "Radio-Canada Info",
+"emission": "Zone Info",
+"date": "2026-04-22",
+"duree_min": 6,
+"url": "https://www.youtube.com/watch?v=vWmnlunOsDs",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "fSrIjhDABb0",
+"titre": "Poignardé à la maison, mort à l'hôpital : est-ce un vice caché?",
+"media": "Radio-Canada Info",
+"emission": "Isabelle Richer",
+"date": "2026-04-22",
+"duree_min": 5,
+"url": "https://www.youtube.com/watch?v=fSrIjhDABb0",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "XXja6oc4Mvo",
+"titre": "Conseil des ministres de Christine Fréchette : l’avis de Michel David, Hélène Buzzetti et Paul Wells",
+"media": "Radio-Canada Info",
+"emission": "",
+"date": "2026-04-22",
+"duree_min": 15,
+"url": "https://www.youtube.com/watch?v=XXja6oc4Mvo",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "OpsLenGAsLY",
+"titre": "Gilles Bélanger quitte la CAQ : l'avis d'Emilie Nicolas, Josée Legault et Christian Dufour",
+"media": "Radio-Canada Info",
+"emission": "",
+"date": "2026-04-22",
+"duree_min": 18,
+"url": "https://www.youtube.com/watch?v=OpsLenGAsLY",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "LasKccfQUhA",
+"titre": "Trump exige un « prix d'entrée » pour négocier avec le Canada",
+"media": "Radio-Canada Info",
+"emission": "Mordus de politique",
+"date": "2026-04-22",
+"duree_min": 10,
+"url": "https://www.youtube.com/watch?v=LasKccfQUhA",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "v3yQI3r7RYE",
+"titre": "Changements de ministres à Québec : l'avis d'Hélène Buzzetti, Michel David et Alec Castonguay",
+"media": "Radio-Canada Info",
+"emission": "",
+"date": "2026-04-21",
+"duree_min": 18,
+"url": "https://www.youtube.com/watch?v=v3yQI3r7RYE",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "ncLrweNbqLk",
+"titre": "Guerre contre l'Iran : le cessez-le-feu sera-t-il prolongé? Entrevue avec un ex-diplomate",
+"media": "Radio-Canada Info",
+"emission": "",
+"date": "2026-04-21",
+"duree_min": 6,
+"url": "https://www.youtube.com/watch?v=ncLrweNbqLk",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "hv2w7_WhwzI",
+"titre": "Ministres de Christine Fréchette : l'avis de Chantal Hébert, Hélène Buzzetti et Paul Journet",
+"media": "Radio-Canada Info",
+"emission": "",
+"date": "2026-04-21",
+"duree_min": 21,
+"url": "https://www.youtube.com/watch?v=hv2w7_WhwzI",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "NotO9tGEpnU",
+"titre": "Énergie, environnement, finances publiques : les défis de Christine Fréchette",
+"media": "Radio-Canada Info",
+"emission": "Zone économie",
+"date": "2026-04-21",
+"duree_min": 9,
+"url": "https://www.youtube.com/watch?v=NotO9tGEpnU",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "BYCvJnrrBeo",
+"titre": "Essence, aliments et inflation : entrevue avec Clément Gignac",
+"media": "Radio-Canada Info",
+"emission": "Zone économie",
+"date": "2026-04-21",
+"duree_min": 7,
+"url": "https://www.youtube.com/watch?v=BYCvJnrrBeo",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "nWn56sj_bMQ",
+"titre": "Charles Milliard a-t-il réussi à clarifier sa position sur la « loi 96 »?",
+"media": "Radio-Canada Info",
+"emission": "Zone Info",
+"date": "2026-04-20",
+"duree_min": 15,
+"url": "https://www.youtube.com/watch?v=nWn56sj_bMQ",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "iIr_WzjKjt8",
+"titre": "Charles Milliard et la loi 96 : des anglophones vont tourner le dos au PLQ?",
+"media": "Radio-Canada Info",
+"emission": "Mordus de politique",
+"date": "2026-04-20",
+"duree_min": 9,
+"url": "https://www.youtube.com/watch?v=iIr_WzjKjt8",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "Mr6vXM4e6gc",
+"titre": "Pourquoi Mark Carney mise sur YouTube pour parler aux Canadiens? L'avis de Chantal Hébert",
+"media": "Radio-Canada Info",
+"emission": "",
+"date": "2026-04-20",
+"duree_min": 2,
+"url": "https://www.youtube.com/watch?v=Mr6vXM4e6gc",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "Ju704LCutdc",
+"titre": "Le défi de ralliement des caquistes de Christine Férchette",
+"media": "Radio-Canada Info",
+"emission": "Les coulisses du pouvoir",
+"date": "2026-04-20",
+"duree_min": 15,
+"url": "https://www.youtube.com/watch?v=Ju704LCutdc",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "DUDS9Z4dwF8",
+"titre": "Un père reconnu coupable d'avoir exploité financièrement ses propres enfants",
+"media": "Radio-Canada Info",
+"emission": "Isabelle Richer",
+"date": "2026-04-20",
+"duree_min": 7,
+"url": "https://www.youtube.com/watch?v=DUDS9Z4dwF8",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "nfMdqqxJCGo",
+"titre": "Conflit entre Donald Trump et le pape Léon XIV",
+"media": "Radio-Canada Info",
+"emission": "D'abord l'info",
+"date": "2026-04-17",
+"duree_min": 7,
+"url": "https://www.youtube.com/watch?v=nfMdqqxJCGo",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "k2-vRXQGylw",
+"titre": "Ormuz : l’Iran lève le blocus sur le trafic maritime",
+"media": "Radio-Canada Info",
+"emission": "Sur le terrain",
+"date": "2026-04-17",
+"duree_min": 8,
+"url": "https://www.youtube.com/watch?v=k2-vRXQGylw",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "ix0rwEFWGd0",
+"titre": "Québec paiera la « taxe de bienvenue » des premiers acheteurs",
+"media": "Radio-Canada Info",
+"emission": "Zone Info",
+"date": "2026-04-17",
+"duree_min": 9,
+"url": "https://www.youtube.com/watch?v=ix0rwEFWGd0",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "ichsJH2W8ZI",
+"titre": "Pierre Poilievre va-t-il subir un autre vote de confiance?",
+"media": "Radio-Canada Info",
+"emission": "L'agenda",
+"date": "2026-04-17",
+"duree_min": 12,
+"url": "https://www.youtube.com/watch?v=ichsJH2W8ZI",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "3ilRPJoaeXA",
+"titre": "Le panel américain avec Catherine Loubier, Rafael Jacob et Michel C. Auger | EDPR",
+"media": "Radio-Canada Info",
+"emission": "",
+"date": "2026-04-17",
+"duree_min": 20,
+"url": "https://www.youtube.com/watch?v=3ilRPJoaeXA",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "USK7z_YLm64",
+"titre": "Postes Canada confirme la fin de la livraison du courrier à domicile",
+"media": "Radio-Canada Info",
+"emission": "Zone Info",
+"date": "2026-04-16",
+"duree_min": 11,
+"url": "https://www.youtube.com/watch?v=USK7z_YLm64",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "R-_NP6oUsU8",
+"titre": "Au Québec, l’opposition déjà en mode électoral",
+"media": "Radio-Canada Info",
+"emission": "Mordus de politique",
+"date": "2026-04-16",
+"duree_min": 10,
+"url": "https://www.youtube.com/watch?v=R-_NP6oUsU8",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "Q0hZrXK6AP0",
+"titre": "Y aura-t-il des transfuges à Québec aussi?",
+"media": "Radio-Canada Info",
+"emission": "",
+"date": "2026-04-16",
+"duree_min": 19,
+"url": "https://www.youtube.com/watch?v=Q0hZrXK6AP0",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "Grhwt0FJ6Vs",
+"titre": "Des avions bientôt cloués au sol en Europe, faute de kérosène?",
+"media": "Radio-Canada Info",
+"emission": "Sur le terrain",
+"date": "2026-04-16",
+"duree_min": 7,
+"url": "https://www.youtube.com/watch?v=Grhwt0FJ6Vs",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "q5t41y_xvck",
+"titre": "Quand ChatGPT pose un diagnostic, est-ce illégal?",
+"media": "Radio-Canada Info",
+"emission": "Isabelle Richer",
+"date": "2026-04-15",
+"duree_min": 6,
+"url": "https://www.youtube.com/watch?v=q5t41y_xvck",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "dkBvcZSGgOg",
+"titre": "L’info-influenceur Farnell Morisset se présente comme candidat pour le PLQ",
+"media": "Radio-Canada Info",
+"emission": "Zone Info",
+"date": "2026-04-15",
+"duree_min": 11,
+"url": "https://www.youtube.com/watch?v=dkBvcZSGgOg",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "YEjxa4fnlbM",
+"titre": "Blocus américain sur le détroit d'Ormuz : l'analyse d'un expert",
+"media": "Radio-Canada Info",
+"emission": "Sur le terrain",
+"date": "2026-04-15",
+"duree_min": 6,
+"url": "https://www.youtube.com/watch?v=YEjxa4fnlbM",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "V7Krn53hB1s",
+"titre": "Taxe fédérale sur l'essence suspendue : l'avis d'Hélène Buzzetti, Michel David et Alec Castonguay",
+"media": "Radio-Canada Info",
+"emission": "",
+"date": "2026-04-15",
+"duree_min": 17,
+"url": "https://www.youtube.com/watch?v=V7Krn53hB1s",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "DmmZiMhz5_g",
+"titre": "Christine Fréchette va-t-elle réussir à maintenir l’unité au sein de la CAQ?",
+"media": "Radio-Canada Info",
+"emission": "Mordus de politique",
+"date": "2026-04-15",
+"duree_min": 10,
+"url": "https://www.youtube.com/watch?v=DmmZiMhz5_g",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "26hm3K2PFRo",
+"titre": "Christine Fréchette assermentée : l'avis d'Emilie Nicolas, Josée Legault et Christian Dufour",
+"media": "Radio-Canada Info",
+"emission": "",
+"date": "2026-04-15",
+"duree_min": 22,
+"url": "https://www.youtube.com/watch?v=26hm3K2PFRo",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "vuDkugfP09k",
+"titre": "Mark Carney remporte Terrebonne et devient majoritaire",
+"media": "Radio-Canada Info",
+"emission": "Mordus de politique",
+"date": "2026-04-14",
+"duree_min": 10,
+"url": "https://www.youtube.com/watch?v=vuDkugfP09k",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "xhFaAWNzKcY",
+"titre": "Christine Fréchette tient son premier point de presse comme première ministre",
+"media": "Radio-Canada Info",
+"emission": "",
+"date": "2026-04-13",
+"duree_min": 19,
+"url": "https://www.youtube.com/watch?v=xhFaAWNzKcY",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "aMJtGWzIb3w",
+"titre": "Des chauffards fuient à pied une scène d’accident : de quoi peut-on les accuser?",
+"media": "Radio-Canada Info",
+"emission": "Isabelle Richer",
+"date": "2026-04-13",
+"duree_min": 7,
+"url": "https://www.youtube.com/watch?v=aMJtGWzIb3w",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "Y-KERp67xCY",
+"titre": "Christine Fréchette peut-elle relancer la CAQ?",
+"media": "Radio-Canada Info",
+"emission": "Mordus de politique",
+"date": "2026-04-13",
+"duree_min": 9,
+"url": "https://www.youtube.com/watch?v=Y-KERp67xCY",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "JEePFWDAePQ",
+"titre": "Christine Fréchette et l’économie : à quoi s'attendre? Pierre-Yves McSween répond",
+"media": "Radio-Canada Info",
+"emission": "Première ligne",
+"date": "2026-04-13",
+"duree_min": 7,
+"url": "https://www.youtube.com/watch?v=JEePFWDAePQ",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "CJf6Qm2v5Zk",
+"titre": "État des routes au Québec : faut-il ramener les péages?",
+"media": "Radio-Canada Info",
+"emission": "Zone Info",
+"date": "2026-04-13",
+"duree_min": 11,
+"url": "https://www.youtube.com/watch?v=CJf6Qm2v5Zk",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "3bydc7KyJnA",
+"titre": "Les libéraux près d'une majorité et les défis du nouveau chef de la CAQ",
+"media": "Radio-Canada Info",
+"emission": "Les coulisses du pouvoir",
+"date": "2026-04-13",
+"duree_min": 16,
+"url": "https://www.youtube.com/watch?v=3bydc7KyJnA",
+"participants": [],
+"predictions": 0
+},
+{
 "video_id": "pf5YR1iLJSk",
 "titre": "Inflation aux États-Unis : « l'économie peut absorber le choc », selon un expert",
 "media": "Radio-Canada Info",
@@ -2384,6 +4056,39 @@
 "date": "2026-04-11",
 "duree_min": 7,
 "url": "https://www.youtube.com/watch?v=pf5YR1iLJSk",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "WSAC0IK0ngY",
+"titre": "Négociations Washington-Téhéran : entrevue avec Charles-Philippe David",
+"media": "Radio-Canada Info",
+"emission": "",
+"date": "2026-04-11",
+"duree_min": 6,
+"url": "https://www.youtube.com/watch?v=WSAC0IK0ngY",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "UPFjDTvo6Zc",
+"titre": "Mission accomplie pour Artemis II : l'analyse de Charles Tisseyre",
+"media": "Radio-Canada Info",
+"emission": "",
+"date": "2026-04-11",
+"duree_min": 7,
+"url": "https://www.youtube.com/watch?v=UPFjDTvo6Zc",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "Aa83beuvkQg",
+"titre": "Amerrissage réussi pour Artemis II",
+"media": "Radio-Canada Info",
+"emission": "24•60",
+"date": "2026-04-11",
+"duree_min": 52,
+"url": "https://www.youtube.com/watch?v=Aa83beuvkQg",
 "participants": [],
 "predictions": 0
 },
@@ -10733,7 +12438,7 @@
 "etienne-leblanc": "Étienne Leblanc"
 },
 "metadata": {
-"updated_at": "2026-12-10T14:37:43+00:00",
+"updated_at": "2026-12-11T02:13:20+00:00",
 "source_label": "Fabric · lakehouse youtube (Silver) et ref_predictometre"
 }
 }
