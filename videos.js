@@ -39,7 +39,7 @@ function personPanel(list) {
   const shows = count(list, v => `${v.media} · ${show(v)}`);
   el.hidden = false;
   el.innerHTML = `<div class="eyebrow">FICHE DE PRÉSENCE</div><h2>${esc(name(p))}</h2>
-    <div class="detail-sub">${list.length} vidéo(s) dans la sélection${dates.length ? ` · du ${fmtDate(dates[0])} au ${fmtDate(dates.at(-1))}` : ''}</div>
+    <div class="detail-sub">${list.length} épisode(s) dans la sélection${dates.length ? ` · du ${fmtDate(dates[0])} au ${fmtDate(dates.at(-1))}` : ''}</div>
     <div class="person-grid"><div><strong>Émissions</strong>${shows.map(([k, n]) => `<div class="status-row"><span>${esc(k)}</span><strong>${n}</strong></div>`).join('')}</div>
     <div><strong>Rôle</strong>${roles.map(([k, n]) => `<div class="status-row"><span>${esc(k)}</span><strong>${n}</strong></div>`).join('')}</div></div>`;
 }
@@ -48,26 +48,26 @@ function render() {
   const list = filtered();
   const people = new Set(list.flatMap(v => v.participants.map(x => x.id)));
   $('metrics').innerHTML = [
-    ['Vidéos', list.length, 'Dans la sélection'],
-    ['Médias', new Set(list.map(v => v.media)).size, 'Chaînes diffusant ces vidéos'],
-    ['Émissions', new Set(list.filter(v => v.emission).map(v => v.media + v.emission)).size, `${list.filter(v => !v.emission).length} vidéo(s) sans émission précisée`],
+    ['Épisodes', list.length, 'Dans la sélection'],
+    ['Médias', new Set(list.map(v => v.media)).size, 'Diffuseurs de ces épisodes'],
+    ['Émissions', new Set(list.filter(v => v.emission).map(v => v.media + v.emission)).size, `${list.filter(v => !v.emission).length} épisode(s) sans émission précisée`],
     ['Personnes identifiées', people.size, `${list.reduce((s, v) => s + v.predictions, 0)} prédiction(s) validée(s) relevée(s)`]
   ].map(([t, v, n]) => `<div class="metric"><label>${t}</label><strong>${v}</strong><small>${n}</small></div>`).join('');
   personPanel(list);
   timeline(filtered(false));
-  $('listTitle').textContent = $('person').value ? `Les émissions de ${name($('person').value)}` : 'Toutes les vidéos';
-  $('listCount').textContent = `${list.length} vidéo(s)`;
+  $('listTitle').textContent = $('person').value ? `Les émissions de ${name($('person').value)}` : 'Tous les épisodes';
+  $('listCount').textContent = `${list.length} épisode(s)`;
   const sel = $('person').value;
-  $('videos').innerHTML = (list.length ? '' : '<div class="empty">Aucune vidéo ne correspond à ces filtres.</div>') +
+  $('videos').innerHTML = (list.length ? '' : '<div class="empty">Aucun épisode ne correspond à ces filtres.</div>') +
     list.slice(0, page).map(v => `<article class="video">
       <div class="video-date"><strong>${esc(fmtDate(v.date))}</strong><small>${v.duree_min} min</small></div>
       <div class="video-body">
         <div class="video-source"><span class="media-badge"><i style="background:${mediaColor[v.media]}"></i>${esc(v.media)}</span><span class="show ${v.emission ? '' : 'unknown'}">${esc(show(v))}</span></div>
         <h3><a href="${esc(v.url)}" target="_blank" rel="noopener noreferrer">${esc(v.titre)}</a></h3>
         <div class="people">${v.participants.length ? v.participants.map(x => `<button class="chip ${x.id === sel ? 'on' : ''}" data-person="${esc(x.id)}">${esc(name(x.id))}<small>${esc(x.role)}</small></button>`).join('') : '<span class="muted">Participants non identifiés</span>'}</div>
-        ${v.predictions ? `<div class="video-preds">${v.predictions} prédiction(s) validée(s) relevée(s) dans cette vidéo</div>` : ''}
+        ${v.predictions ? `<div class="video-preds">${v.predictions} prédiction(s) validée(s) relevée(s) dans cet épisode</div>` : ''}
       </div></article>`).join('') +
-    (list.length > page ? '<button id="more" class="more">Afficher 40 vidéos de plus</button>' : '');
+    (list.length > page ? '<button id="more" class="more">Afficher 40 épisodes de plus</button>' : '');
   document.querySelectorAll('[data-person]').forEach(b => b.onclick = () => {
     $('person').value = $('person').value === b.dataset.person ? '' : b.dataset.person; page = 40; render(); window.scrollTo({ top: 0, behavior: 'smooth' });
   });
@@ -83,17 +83,17 @@ fetch('videos.json', { cache: 'no-store' }).then(r => { if (!r.ok) throw Error()
   [...shows, NO_SHOW].forEach(s => $('emission').add(new Option(s, s)));
   const present = new Set(V.videos.flatMap(v => v.participants.map(x => x.id)));
   Object.entries(V.personnes).filter(([id]) => present.has(id)).forEach(([id, n]) => $('person').add(new Option(n, id)));
-  $('videoCount').textContent = `${V.videos.length} vidéos analysées`;
+  $('videoCount').textContent = `${V.videos.length} épisodes analysés`;
   $('syncDate').textContent = V.metadata?.updated_at ? 'Données Fabric exportées le ' + new Date(V.metadata.updated_at).toLocaleString('fr-CA', { timeZone: 'America/Toronto', dateStyle: 'medium', timeStyle: 'short' }) + ' (Montréal)' : '';
-  $('footerSource').textContent = `Source : ${V.metadata?.source_label || 'Fabric'} · ${V.videos.length} vidéos`;
+  $('footerSource').textContent = `Source : ${V.metadata?.source_label || 'Fabric'} · ${V.videos.length} épisodes`;
   ['q', 'media', 'emission', 'person', 'from', 'to'].forEach(id => $(id).addEventListener(id === 'q' ? 'input' : 'change', () => { page = 40; render(); }));
   $('reset').onclick = () => { ['q', 'media', 'emission', 'person', 'from', 'to'].forEach(id => $(id).value = ''); page = 40; render(); };
   const p = new URLSearchParams(location.search).get('personne');
   if (p && V.personnes[p]) $('person').value = p;
   render();
-}).catch(() => { $('videos').innerHTML = '<p class="empty">Le fichier des vidéos n’a pas pu être chargé. Rechargez la page.</p>'; });
+}).catch(() => { $('videos').innerHTML = '<p class="empty">Le fichier des épisodes n’a pas pu être chargé. Rechargez la page.</p>'; });
 
-// ---------- Ligne du temps : vidéos par semaine (lundi), empilées par média ----------
+// ---------- Ligne du temps : épisodes par semaine (lundi), empilées par média ----------
 const DAY = 86400000;
 const monday = d => { const t = new Date(d + 'T00:00:00Z'); return new Date(t - ((t.getUTCDay() + 6) % 7) * DAY); };
 const iso = t => t.toISOString().slice(0, 10);
@@ -137,7 +137,7 @@ function timeline(list) {
     });
     svg += `<rect x="${x}" y="${top}" width="${bw}" height="${plotH}" class="tl-hit" data-week="${i}"/>`;
   });
-  $('timeline').innerHTML = `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="Nombre de vidéos par semaine, de ${short(start)} à ${short(end)}">${svg}</svg>`;
+  $('timeline').innerHTML = `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="Nombre d’épisodes par semaine, de ${short(start)} à ${short(end)}">${svg}</svg>`;
   const present = MEDIAS.filter(md => list.some(v => v.media === md));
   $('tlLegend').innerHTML = present.length > 1 ? present.map(md => `<span><i style="background:${mediaColor[md]}"></i>${esc(md)}</span>`).join('') : '';
   const tip = $('tlTip'), box = $('timeline');
@@ -146,7 +146,7 @@ function timeline(list) {
     r.onmousemove = ev => {
       const b = tip.parentElement.getBoundingClientRect();
       tip.hidden = false;
-      tip.innerHTML = `<strong>Semaine du ${short(w.t)} au ${short(new Date(+w.t + 6 * DAY))} ${w.t.getUTCFullYear()}</strong><div>${w.n} vidéo(s)</div>` +
+      tip.innerHTML = `<strong>Semaine du ${short(w.t)} au ${short(new Date(+w.t + 6 * DAY))} ${w.t.getUTCFullYear()}</strong><div>${w.n} épisode(s)</div>` +
         MEDIAS.filter(md => w.by[md]).map(md => `<div class="tl-row"><i style="background:${mediaColor[md]}"></i>${esc(md)}<b>${w.by[md]}</b></div>`).join('');
       const x = Math.min(ev.clientX - b.left + 12, b.width - tip.offsetWidth - 4);
       tip.style.left = Math.max(0, x) + 'px'; tip.style.top = (ev.clientY - b.top + 14) + "px";
