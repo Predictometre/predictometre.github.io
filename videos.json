@@ -8,7 +8,20 @@
 "date": "2026-12-10",
 "duree_min": 12,
 "url": "https://omny.fm/shows/rizqy-villemure/le-pq-se-magazine-des-ann-es-extr-mement-difficiles",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "emmanuel-latraverse",
+"role": "Chroniqueur"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -19,7 +32,20 @@
 "date": "2026-12-10",
 "duree_min": 13,
 "url": "https://omny.fm/shows/rizqy-villemure/pont-prud-homme-vous-m-inviterez-linauguration-quand-j-aurais-70-ans-se-moque-villemure",
-"participants": [],
+"participants": [
+{
+"id": "remi-villemure",
+"role": "Animation"
+},
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "rejeanne-prud-homme",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -30,7 +56,12 @@
 "date": "2026-12-10",
 "duree_min": 25,
 "url": "https://omny.fm/shows/la-revue-de-presse-de-paul-arcand/interdiction-de-vendre-des-boissons-nergisantes-aux-moins-de-16-ans-medusa-et-les-hells-et-les-critiques-de-dune-3",
-"participants": [],
+"participants": [
+{
+"id": "paul-arcand",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -41,7 +72,28 @@
 "date": "2026-12-10",
 "duree_min": 25,
 "url": "https://omny.fm/shows/rizqy-villemure/mettez-vous-des-pantalons-si-je-cogne-votre-porte-ironis-yves-poirier-sur-ses-entrevues",
-"participants": [],
+"participants": [
+{
+"id": "yves-poirier",
+"role": "Journaliste"
+},
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+},
+{
+"id": "jean-marc-leger",
+"role": "Extrait"
+},
+{
+"id": "soraya-martinez-ferrada",
+"role": "Extrait"
+}
+],
 "predictions": 0
 },
 {
@@ -52,7 +104,16 @@
 "date": "2026-12-10",
 "duree_min": 5,
 "url": "https://omny.fm/shows/rizqy-villemure/a-nous-prend-peut-tre-un-grand-projet-pour-nous-d-gourdir-lance-r-mi-sur-la-souverainet",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -63,7 +124,36 @@
 "date": "2026-12-10",
 "duree_min": 93,
 "url": "https://omny.fm/shows/rizqy-villemure/p-10-12-huit-ans-de-travaux-pour-la-r-fection-d-un-pont",
-"participants": [],
+"participants": [
+{
+"id": "remi-villemure",
+"role": "Animation"
+},
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "boucar-diouf",
+"role": "Invité"
+},
+{
+"id": "francois-lambert",
+"role": "Invité"
+},
+{
+"id": "rejeanne-prud-homme",
+"role": "Invité"
+},
+{
+"id": "emmanuel-latraverse",
+"role": "Chroniqueur"
+},
+{
+"id": "yves-poirier",
+"role": "Journaliste"
+}
+],
 "predictions": 0
 },
 {
@@ -96,8 +186,16 @@
 "url": "https://omny.fm/shows/rizqy-villemure/faux-policiers-faut-tre-moins-na-f-s-insurge-villemure",
 "participants": [
 {
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
 "id": "francois-david-bernier",
 "role": "Invité"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -110,7 +208,28 @@
 "date": "2026-12-10",
 "duree_min": 23,
 "url": "http://feeds.feedburner.com/radio-canada/aLaUne",
-"participants": [],
+"participants": [
+{
+"id": "olivier-pellerin",
+"role": "Journaliste"
+},
+{
+"id": "julie-jasmine-boudreau",
+"role": "Journaliste"
+},
+{
+"id": "luc-godbout",
+"role": "Invité"
+},
+{
+"id": "jean-philippe-robillard",
+"role": "Journaliste"
+},
+{
+"id": "mathieu-belhumeur",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -169,6 +288,14 @@
 {
 "id": "francois-lambert",
 "role": "Invité"
+},
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -182,6 +309,10 @@
 "duree_min": 37,
 "url": "https://omny.fm/shows/le-quebec-maintenant/le-gouvernement-a-pr-sent-sa-mise-jour-conomique",
 "participants": [
+{
+"id": "catherine-beauchamp",
+"role": "Panelliste"
+},
 {
 "id": "jean-marc-leger",
 "role": "Invité"
@@ -201,6 +332,10 @@
 {
 "id": "frederic-pelletier",
 "role": "Invité"
+},
+{
+"id": "nathalie-normandeau",
+"role": "Chroniqueur"
 }
 ],
 "predictions": 0
@@ -215,8 +350,20 @@
 "url": "https://omny.fm/shows/la-chronique-politique/politique-qu-b-coise-lavocat-lawrence-david-et-ses-causes-il-compte-dans-son-propre-but",
 "participants": [
 {
+"id": "marie-claude-sarrazin",
+"role": "Extrait"
+},
+{
+"id": "andre-morin",
+"role": "Extrait"
+},
+{
 "id": "mathieu-boivin",
 "role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -229,7 +376,20 @@
 "date": "2026-12-09",
 "duree_min": 10,
 "url": "https://omny.fm/shows/rizqy-villemure/gta-vi-pour-am-liorer-notre-relation-amoureuse-dans-la-vraie-vie",
-"participants": [],
+"participants": [
+{
+"id": "fred-bastien",
+"role": "Chroniqueur"
+},
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -240,7 +400,36 @@
 "date": "2026-12-09",
 "duree_min": 85,
 "url": "https://omny.fm/shows/rizqy-villemure/p-09-12-malaise-l-assembl-e",
-"participants": [],
+"participants": [
+{
+"id": "donald-proulx",
+"role": "Invité"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+},
+{
+"id": "alan-desousa",
+"role": "Invité"
+},
+{
+"id": "fred-bastien",
+"role": "Chroniqueur"
+},
+{
+"id": "emmanuel-latraverse",
+"role": "Chroniqueur"
+},
+{
+"id": "dominic-gagnon",
+"role": "Invité"
+},
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -251,7 +440,16 @@
 "date": "2026-12-09",
 "duree_min": 16,
 "url": "https://omny.fm/shows/rizqy-villemure/quand-je-vois-une-voiture-mal-gar-e-je-le-signale-cet-auditeur-appelle-le-311",
-"participants": [],
+"participants": [
+{
+"id": "remi-villemure",
+"role": "Animation"
+},
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -262,7 +460,20 @@
 "date": "2026-12-09",
 "duree_min": 13,
 "url": "https://omny.fm/shows/rizqy-villemure/on-doit-conomiser-l-eau-mais-mtl-va-utiliser-30-millions-de-litres-d-eau-potable-pour-un-ch-teau-de-glace",
-"participants": [],
+"participants": [
+{
+"id": "alan-desousa",
+"role": "Invité"
+},
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -273,7 +484,20 @@
 "date": "2026-12-09",
 "duree_min": 19,
 "url": "https://omny.fm/shows/rizqy-villemure/malaise-malaise-et-encore-malaise-le-pr-sident-de-l-an-est-dans-le-trouble",
-"participants": [],
+"participants": [
+{
+"id": "emmanuel-latraverse",
+"role": "Chroniqueur"
+},
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -284,7 +508,28 @@
 "date": "2026-12-09",
 "duree_min": 40,
 "url": "https://omny.fm/shows/le-quebec-maintenant/le-m-gaproc-s-de-leonardo-rizzuto-et-de-la-mafia-montr-alaise",
-"participants": [],
+"participants": [
+{
+"id": "daniel-renaud",
+"role": "Journaliste"
+},
+{
+"id": "katia-gagnon",
+"role": "Journaliste"
+},
+{
+"id": "julie-valerie-brousseau",
+"role": "Invité"
+},
+{
+"id": "antoine-vezina",
+"role": "Invité"
+},
+{
+"id": "gino-schwinner",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -295,7 +540,20 @@
 "date": "2026-12-09",
 "duree_min": 8,
 "url": "https://omny.fm/shows/rizqy-villemure/3-semaines-de-vacances-une-mesure-populiste-dit-cet-entrepreneur",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+},
+{
+"id": "dominic-gagnon",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -306,7 +564,12 @@
 "date": "2026-12-09",
 "duree_min": 23,
 "url": "https://omny.fm/shows/la-revue-de-presse-de-paul-arcand/la-police-d-barque-chez-medusa-beaucoup-de-logements-disponibles-montr-al-et-l-ia-est-une-machine-pas-un-tre-humain",
-"participants": [],
+"participants": [
+{
+"id": "paul-arcand",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -317,7 +580,20 @@
 "date": "2026-12-09",
 "duree_min": 14,
 "url": "https://omny.fm/shows/rizqy-villemure/difficile-de-garder-son-calme-devant-tant-d-absurdit-une-contravention-qui-d-passe-lentendement",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "donald-proulx",
+"role": "Invité"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -328,7 +604,24 @@
 "date": "2026-12-09",
 "duree_min": 23,
 "url": "http://feeds.feedburner.com/radio-canada/aLaUne",
-"participants": [],
+"participants": [
+{
+"id": "olivier-pellerin",
+"role": "Journaliste"
+},
+{
+"id": "julie-jasmine-boudreau",
+"role": "Chroniqueur"
+},
+{
+"id": "mathieu-belhumeur",
+"role": "Animation"
+},
+{
+"id": "jean-philippe-robillard",
+"role": "Journaliste"
+}
+],
 "predictions": 0
 },
 {
@@ -339,7 +632,20 @@
 "date": "2026-12-09",
 "duree_min": 10,
 "url": "https://omny.fm/shows/rizqy-villemure/rien-ne-va-plus-pour-bijoux-medusa-qu-bec",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "francois-david-bernier",
+"role": "Invité"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -350,7 +656,20 @@
 "date": "2026-12-08",
 "duree_min": 8,
 "url": "https://omny.fm/shows/rizqy-villemure/lawrence-david-veut-encore-faire-les-trouble-f-tes-explique-me-bernier",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "francois-david-bernier",
+"role": "Invité"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -361,7 +680,16 @@
 "date": "2026-12-08",
 "duree_min": 25,
 "url": "https://omny.fm/shows/la-revue-de-presse-de-paul-arcand/double-d-faite-lib-rale-montr-al-baisse-de-7-cents-de-la-taxe-sur-l-essence-et-une-nouvelle-tude-sur-les-maux-de-dos",
-"participants": [],
+"participants": [
+{
+"id": "paul-arcand",
+"role": "Animation"
+},
+{
+"id": "frederic-labelle",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -372,7 +700,20 @@
 "date": "2026-12-08",
 "duree_min": 7,
 "url": "https://omny.fm/shows/rizqy-villemure/de-la-fiert-et-de-l-humilit-chantal-soucy-r-agit-sa-victoire",
-"participants": [],
+"participants": [
+{
+"id": "remi-villemure",
+"role": "Animation"
+},
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "chantal-soucy",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -383,7 +724,20 @@
 "date": "2026-12-08",
 "duree_min": 8,
 "url": "https://omny.fm/shows/rizqy-villemure/on-s-y-attendait-le-message-de-la-rue-tait-favorable-nim-machouf-r-agit-sa-victoire",
-"participants": [],
+"participants": [
+{
+"id": "nima-machouf",
+"role": "Invité"
+},
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -394,7 +748,36 @@
 "date": "2026-12-08",
 "duree_min": 42,
 "url": "https://omny.fm/shows/le-quebec-maintenant/plus-de-services-en-pharmacie-d-s-demain",
-"participants": [],
+"participants": [
+{
+"id": "catherine-beauchamp",
+"role": "Panelliste"
+},
+{
+"id": "stephane-roussel",
+"role": "Invité"
+},
+{
+"id": "joel-mosey",
+"role": "Invité"
+},
+{
+"id": "patrick-renaud",
+"role": "Invité"
+},
+{
+"id": "jeremie-rainville",
+"role": "Panelliste"
+},
+{
+"id": "gino-chouinard",
+"role": "Animation"
+},
+{
+"id": "genevieve-charbonneau",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -405,7 +788,20 @@
 "date": "2026-12-08",
 "duree_min": 19,
 "url": "https://omny.fm/shows/rizqy-villemure/on-a-conspir-pour-leur-mentir-cet-avocat-sur-laction-collective-qu-b-coise-contre-les-fabricants-de-tabac",
-"participants": [],
+"participants": [
+{
+"id": "philippe-trudel",
+"role": "Invité"
+},
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -416,7 +812,20 @@
 "date": "2026-12-08",
 "duree_min": 16,
 "url": "https://omny.fm/shows/rizqy-villemure/il-y-a-des-gens-qui-devraient-perdre-leur-job-comment-ce-criminel-a-pu-entrer-au-canada",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+},
+{
+"id": "joel-etienne",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -427,7 +836,24 @@
 "date": "2026-12-08",
 "duree_min": 23,
 "url": "http://feeds.feedburner.com/radio-canada/aLaUne",
-"participants": [],
+"participants": [
+{
+"id": "olivier-pellerin",
+"role": "Journaliste"
+},
+{
+"id": "jean-philippe-robillard",
+"role": "Journaliste"
+},
+{
+"id": "mathieu-belhumeur",
+"role": "Animation"
+},
+{
+"id": "julie-jasmine-boudreau",
+"role": "Chroniqueur"
+}
+],
 "predictions": 0
 },
 {
@@ -438,7 +864,20 @@
 "date": "2026-12-08",
 "duree_min": 14,
 "url": "https://omny.fm/shows/rizqy-villemure/fini-la-lune-de-miel-pour-mark-carney-r-agit-emmanuelle-latraverse-sur-les-lections-partielles",
-"participants": [],
+"participants": [
+{
+"id": "emmanuel-latraverse",
+"role": "Chroniqueur"
+},
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -449,7 +888,36 @@
 "date": "2026-12-08",
 "duree_min": 64,
 "url": "https://omny.fm/shows/lagace-le-matin/le-risque-en-ce-moment-cest-la-perte-de-confiance-dans-nos-institutions",
-"participants": [],
+"participants": [
+{
+"id": "nathalie-normandeau",
+"role": "Animation"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
+},
+{
+"id": "marie-eve-fournier",
+"role": "Journaliste"
+},
+{
+"id": "camille-lefebvre",
+"role": "Invité"
+},
+{
+"id": "chantal-vezina",
+"role": "Invité"
+},
+{
+"id": "nima-machouf",
+"role": "Invité"
+},
+{
+"id": "dominique-brisson",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -460,7 +928,20 @@
 "date": "2026-12-08",
 "duree_min": 10,
 "url": "https://omny.fm/shows/rizqy-villemure/1-50-pour-aller-aux-toilettes-ce-d-panneur-fait-payer-car-a-lui-co-te-trop-cher",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+},
+{
+"id": "michael-vadnais",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -471,7 +952,32 @@
 "date": "2026-12-08",
 "duree_min": 93,
 "url": "https://omny.fm/shows/rizqy-villemure/p-08-12-revoil-lawrence-david",
-"participants": [],
+"participants": [
+{
+"id": "remi-villemure",
+"role": "Animation"
+},
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "emmanuel-latraverse",
+"role": "Chroniqueur"
+},
+{
+"id": "joel-etienne",
+"role": "Invité"
+},
+{
+"id": "philippe-trudel",
+"role": "Invité"
+},
+{
+"id": "francois-david-bernier",
+"role": "Chroniqueur"
+}
+],
 "predictions": 0
 },
 {
@@ -486,6 +992,10 @@
 {
 "id": "mathieu-boivin",
 "role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -498,7 +1008,16 @@
 "date": "2026-12-07",
 "duree_min": 8,
 "url": "https://omny.fm/shows/rizqy-villemure/a-serait-difficile-pour-lui-de-justifier-qu-il-reste-pierre-poilievre-menac",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -509,7 +1028,24 @@
 "date": "2026-12-07",
 "duree_min": 17,
 "url": "https://omny.fm/shows/rizqy-villemure/le-mtq-devra-se-regarder-dans-le-miroir-255-000-pour-un-passage-pi-ton",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+},
+{
+"id": "renaud-labrecque",
+"role": "Invité"
+},
+{
+"id": "alain-therrien",
+"role": "Extrait"
+}
+],
 "predictions": 0
 },
 {
@@ -520,7 +1056,32 @@
 "date": "2026-12-07",
 "duree_min": 65,
 "url": "https://omny.fm/shows/lagace-le-matin/m-me-sil-me-restait-un-an-vivre-je-continuerais-faire-ce-que-je-fais-st-phane-boyer-maire-de-laval",
-"participants": [],
+"participants": [
+{
+"id": "stephane-boyer",
+"role": "Invité"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
+},
+{
+"id": "boucar-diouf",
+"role": "Invité"
+},
+{
+"id": "fady-dagher",
+"role": "Invité"
+},
+{
+"id": "valerie-leboeuf",
+"role": "Journaliste"
+},
+{
+"id": "carl-marchand",
+"role": "Chroniqueur"
+}
+],
 "predictions": 0
 },
 {
@@ -531,7 +1092,36 @@
 "date": "2026-12-07",
 "duree_min": 35,
 "url": "https://omny.fm/shows/le-quebec-maintenant/grosse-ann-e-pour-le-service-de-police-de-la-ville-de-montr-al",
-"participants": [],
+"participants": [
+{
+"id": "henry-arnaud",
+"role": "Chroniqueur"
+},
+{
+"id": "catherine-beauchamp",
+"role": "Chroniqueur"
+},
+{
+"id": "fadi-daguerre",
+"role": "Invité"
+},
+{
+"id": "jean-francois-nadeau",
+"role": "Journaliste"
+},
+{
+"id": "gino-chouinard",
+"role": "Animation"
+},
+{
+"id": "fadoua-lapierre",
+"role": "Chroniqueur"
+},
+{
+"id": "suzy-roy",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -542,7 +1132,16 @@
 "date": "2026-12-07",
 "duree_min": 17,
 "url": "https://omny.fm/shows/rizqy-villemure/quand-on-est-jeune-le-c-ur-et-le-portefeuille-sont-gauche-pour-ou-contre-le-droit-de-vote-16-ans",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -553,7 +1152,20 @@
 "date": "2026-12-07",
 "duree_min": 12,
 "url": "https://omny.fm/shows/rizqy-villemure/dans-une-d-mocratie-c-39-peut-tre-dangereux-dit-cette-s-natrice-ind-pendante-du-qu-bec",
-"participants": [],
+"participants": [
+{
+"id": "julie-miville-dechene",
+"role": "Invité"
+},
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -564,7 +1176,36 @@
 "date": "2026-12-07",
 "duree_min": 93,
 "url": "https://omny.fm/shows/rizqy-villemure/p-07-12-les-gens-pensent-que-carney-est-l-homme-du-moment",
-"participants": [],
+"participants": [
+{
+"id": "remi-villemure",
+"role": "Animation"
+},
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "julie-miville-dechene",
+"role": "Invité"
+},
+{
+"id": "emmanuel-latraverse",
+"role": "Chroniqueur"
+},
+{
+"id": "renaud-labrecque",
+"role": "Invité"
+},
+{
+"id": "chantal-vezina",
+"role": "Invité"
+},
+{
+"id": "jason-arthur",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -575,7 +1216,12 @@
 "date": "2026-12-07",
 "duree_min": 25,
 "url": "https://omny.fm/shows/la-revue-de-presse-de-paul-arcand/carney-absent-de-la-c-r-monie-de-la-tuerie-de-polytechnique-les-pharmaciens-pourront-ils-vraiment-en-faire-plus-et-assassinat-de-jfk-mise-jour-des-complots",
-"participants": [],
+"participants": [
+{
+"id": "paul-arcand",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -586,7 +1232,28 @@
 "date": "2026-12-07",
 "duree_min": 23,
 "url": "http://feeds.feedburner.com/radio-canada/aLaUne",
-"participants": [],
+"participants": [
+{
+"id": "mathieu-belhumeur",
+"role": "Animation"
+},
+{
+"id": "julie-jasmine-boudreau",
+"role": "Chroniqueur"
+},
+{
+"id": "olivier-pellerin",
+"role": "Journaliste"
+},
+{
+"id": "jean-philippe-robillard",
+"role": "Journaliste"
+},
+{
+"id": "martin-saint-louis",
+"role": "Extrait"
+}
+],
 "predictions": 0
 },
 {
@@ -597,7 +1264,20 @@
 "date": "2026-12-07",
 "duree_min": 15,
 "url": "https://omny.fm/shows/rizqy-villemure/c-est-assez-exceptionnel-vers-un-sans-faute-pour-les-lib-raux-lors-des-lections-partielles",
-"participants": [],
+"participants": [
+{
+"id": "remi-villemure",
+"role": "Animation"
+},
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "emmanuel-latraverse",
+"role": "Chroniqueur"
+}
+],
 "predictions": 0
 },
 {
@@ -608,7 +1288,20 @@
 "date": "2026-12-07",
 "duree_min": 8,
 "url": "https://omny.fm/shows/rizqy-villemure/1-de-don-c-est-15-pour-moisson-montr-al-22-5-m-seront-vers-s-pour-r-duire-l-ins-curit-alimentaire",
-"participants": [],
+"participants": [
+{
+"id": "chantal-vezina",
+"role": "Invité"
+},
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -619,7 +1312,20 @@
 "date": "2026-12-07",
 "duree_min": 12,
 "url": "https://omny.fm/shows/rizqy-villemure/c-est-une-blague-je-veux-leurs-noms-la-commission-des-lib-rations-conditionnelles-rel-che-un-criminel",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+},
+{
+"id": "jason-arthur",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -650,7 +1356,20 @@
 "date": "2026-12-04",
 "duree_min": 25,
 "url": "https://omny.fm/shows/la-revue-de-presse-de-paul-arcand/le-boys-club-du-poste-39-le-pdg-de-nvidia-se-fait-brasser-au-s-nat-et-el-ni-o-jusqu-en-mai",
-"participants": [],
+"participants": [
+{
+"id": "paul-arcand",
+"role": "Animation"
+},
+{
+"id": "simon-legault",
+"role": "Invité"
+},
+{
+"id": "celine-lamy",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -661,7 +1380,20 @@
 "date": "2026-12-04",
 "duree_min": 13,
 "url": "https://omny.fm/shows/rizqy-villemure/comment-g-rer-les-d-passements-de-co-t-au-qu-bec-la-r-action-de-la-v-rificatrice-g-n-rale-du-qu-bec",
-"participants": [],
+"participants": [
+{
+"id": "christine-roy",
+"role": "Invité"
+},
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -672,7 +1404,20 @@
 "date": "2026-12-04",
 "duree_min": 16,
 "url": "https://omny.fm/shows/rizqy-villemure/le-pcq-se-d-chire-la-chemise-avec-beaucoup-de-d-magogie-raconte-emmanuelle-latraverse",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "emmanuel-latraverse",
+"role": "Chroniqueur"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -683,7 +1428,20 @@
 "date": "2026-12-04",
 "duree_min": 23,
 "url": "https://omny.fm/shows/rizqy-villemure/si-l-immigration-permettait-la-fin-de-la-p-nurie-de-main-d-uvre-a-se-saurait-dit-catherine-gentilcore",
-"participants": [],
+"participants": [
+{
+"id": "catherine-gentilcourt",
+"role": "Invité"
+},
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -694,7 +1452,20 @@
 "date": "2026-12-04",
 "duree_min": 15,
 "url": "https://omny.fm/shows/rizqy-villemure/les-gens-ont-arr-t-de-se-mettre-la-pression-avoir-une-relation-sexuelle-dit-ce-sexologue",
-"participants": [],
+"participants": [
+{
+"id": "francois-renaud",
+"role": "Invité"
+},
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -705,7 +1476,20 @@
 "date": "2026-12-04",
 "duree_min": 23,
 "url": "http://feeds.feedburner.com/radio-canada/aLaUne",
-"participants": [],
+"participants": [
+{
+"id": "mathieu-belhumeur",
+"role": "Animation"
+},
+{
+"id": "olivier-pellerin",
+"role": "Journaliste"
+},
+{
+"id": "mark-carney",
+"role": "Extrait"
+}
+],
 "predictions": 0
 },
 {
@@ -716,7 +1500,32 @@
 "date": "2026-12-04",
 "duree_min": 93,
 "url": "https://omny.fm/shows/rizqy-villemure/p-04-12-on-ne-peut-pas-mourir-comme-un-chien-au-qu-bec",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+},
+{
+"id": "martine-gosselin",
+"role": "Invité"
+},
+{
+"id": "catherine-gentilcourt",
+"role": "Invité"
+},
+{
+"id": "francois-renaud",
+"role": "Invité"
+},
+{
+"id": "francois-david-bernier",
+"role": "Chroniqueur"
+}
+],
 "predictions": 0
 },
 {
@@ -731,6 +1540,10 @@
 {
 "id": "mathieu-boivin",
 "role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -743,7 +1556,32 @@
 "date": "2026-12-04",
 "duree_min": 43,
 "url": "https://omny.fm/shows/le-quebec-maintenant/le-nouveau-rapport-de-la-v-rificatrice-g-n-rale-du-qu-bec-corche-la-gestion-et-le-co-t-des-gmf",
-"participants": [],
+"participants": [
+{
+"id": "louis-lacroix",
+"role": "Journaliste"
+},
+{
+"id": "gino-chouinard",
+"role": "Animation"
+},
+{
+"id": "luca-cianciulli",
+"role": "Invité"
+},
+{
+"id": "joel-monze",
+"role": "Invité"
+},
+{
+"id": "benoit-chartier",
+"role": "Chroniqueur"
+},
+{
+"id": "catherine-beauchamp",
+"role": "Panelliste"
+}
+],
 "predictions": 0
 },
 {
@@ -754,7 +1592,28 @@
 "date": "2026-12-04",
 "duree_min": 60,
 "url": "https://omny.fm/shows/lagace-le-matin/temp-te-autour-du-budget-jai-entendu-la-grogne-jai-entendu-la-frustration",
-"participants": [],
+"participants": [
+{
+"id": "patrick-lagace",
+"role": "Animation"
+},
+{
+"id": "soraya-martinez-ferrada",
+"role": "Invité"
+},
+{
+"id": "luc-ferrandez",
+"role": "Chroniqueur"
+},
+{
+"id": "yves-francois-blanchet",
+"role": "Invité"
+},
+{
+"id": "marc-andre-dard",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -765,7 +1624,20 @@
 "date": "2026-12-04",
 "duree_min": 6,
 "url": "https://omny.fm/shows/rizqy-villemure/oui-c-est-carr-ment-criminel-c-est-une-fraude-de-plus-de-5000-explique-me-bernier",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+},
+{
+"id": "francois-david-bernier",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -776,7 +1648,20 @@
 "date": "2026-12-04",
 "duree_min": 11,
 "url": "https://omny.fm/shows/rizqy-villemure/on-ne-peut-pas-mourir-comme-un-chien-au-qu-bec-un-a-n-abandonn-aux-urgences-d-c-de",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "martine-gosselin",
+"role": "Invité"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -787,7 +1672,20 @@
 "date": "2026-12-03",
 "duree_min": 18,
 "url": "https://omny.fm/shows/rizqy-villemure/il-n-y-a-rien-de-sexuel-l-dedans-le-maire-de-joliette-se-d-fend-d-harc-lement-sexuel",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+},
+{
+"id": "pierre-luc-belrose",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -798,7 +1696,32 @@
 "date": "2026-12-03",
 "duree_min": 39,
 "url": "https://omny.fm/shows/le-quebec-maintenant/l-conomie-priorit-de-paul-st-pierre-plamondon",
-"participants": [],
+"participants": [
+{
+"id": "stephane-paquette",
+"role": "Invité"
+},
+{
+"id": "nathalie-normandeau",
+"role": "Chroniqueur"
+},
+{
+"id": "gino-chouinard",
+"role": "Animation"
+},
+{
+"id": "nancy-audet",
+"role": "Invité"
+},
+{
+"id": "vincent-larouche",
+"role": "Journaliste"
+},
+{
+"id": "catherine-beauchamp",
+"role": "Panelliste"
+}
+],
 "predictions": 0
 },
 {
@@ -809,7 +1732,20 @@
 "date": "2026-12-03",
 "duree_min": 12,
 "url": "https://omny.fm/shows/rizqy-villemure/prometrium-c-est-g-nant-l-on-a-lair-de-ne-rien-faire-pour-prot-ger-les-femmes",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "melanie-bergeron",
+"role": "Invité"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -820,7 +1756,20 @@
 "date": "2026-12-03",
 "duree_min": 15,
 "url": "https://omny.fm/shows/rizqy-villemure/recomptage-dans-vachon-on-n-a-pas-fini-d-en-reparler-explique-emmanuelle-latraverse",
-"participants": [],
+"participants": [
+{
+"id": "emmanuel-latraverse",
+"role": "Chroniqueur"
+},
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -831,7 +1780,20 @@
 "date": "2026-12-03",
 "duree_min": 10,
 "url": "https://omny.fm/shows/rizqy-villemure/tre-m-diocre-au-qu-bec-c-est-devenu-normal-de-l-eau-jaune-coule-de-leurs-robinets",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+},
+{
+"id": "martin-lesage",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -842,7 +1804,32 @@
 "date": "2026-12-03",
 "duree_min": 23,
 "url": "http://feeds.feedburner.com/radio-canada/aLaUne",
-"participants": [],
+"participants": [
+{
+"id": "mathieu-belhumeur",
+"role": "Animation"
+},
+{
+"id": "julie-jasmine-boudreau",
+"role": "Chroniqueur"
+},
+{
+"id": "olivier-pellerin",
+"role": "Journaliste"
+},
+{
+"id": "jean-philippe-robillard",
+"role": "Journaliste"
+},
+{
+"id": "veronique-merand",
+"role": "Chroniqueur"
+},
+{
+"id": "jean-pellerin",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -853,7 +1840,20 @@
 "date": "2026-12-03",
 "duree_min": 15,
 "url": "https://omny.fm/shows/rizqy-villemure/ils-r-novent-le-si-ge-social-plut-t-que-nos-coles-avec-notre-argent",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+},
+{
+"id": "marc-andre-dowd",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -864,7 +1864,20 @@
 "date": "2026-12-03",
 "duree_min": 6,
 "url": "https://omny.fm/shows/rizqy-villemure/qu-bec-un-militant-oppos-au-tramway-reconna-t-avoir-harcel-le-maire-bruno-marchand",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "francois-david-bernier",
+"role": "Invité"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -875,7 +1888,40 @@
 "date": "2026-12-03",
 "duree_min": 93,
 "url": "https://omny.fm/shows/rizqy-villemure/p-03-12-au-qu-bec-la-m-diocrit-est-devenue-la-norme",
-"participants": [],
+"participants": [
+{
+"id": "kevin-crane-desmarais",
+"role": "Journaliste"
+},
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+},
+{
+"id": "melanie-bergeron",
+"role": "Invité"
+},
+{
+"id": "pierre-luc-belrose",
+"role": "Invité"
+},
+{
+"id": "emmanuel-latraverse",
+"role": "Chroniqueur"
+},
+{
+"id": "martin-lesage",
+"role": "Invité"
+},
+{
+"id": "marc-andre-dowd",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -886,7 +1932,36 @@
 "date": "2026-12-03",
 "duree_min": 59,
 "url": "https://omny.fm/shows/lagace-le-matin/le-meurtre-de-patricia-ferguson-enfin-r-solu",
-"participants": [],
+"participants": [
+{
+"id": "patrick-lagace",
+"role": "Animation"
+},
+{
+"id": "marie-christine-bergeron",
+"role": "Journaliste"
+},
+{
+"id": "pierre-luc-belrose",
+"role": "Invité"
+},
+{
+"id": "vincent-champagne",
+"role": "Invité"
+},
+{
+"id": "sabrina-ferguson",
+"role": "Invité"
+},
+{
+"id": "sylvain-charlebois",
+"role": "Chroniqueur"
+},
+{
+"id": "carl-marchand",
+"role": "Chroniqueur"
+}
+],
 "predictions": 0
 },
 {
@@ -897,7 +1972,20 @@
 "date": "2026-12-03",
 "duree_min": 10,
 "url": "https://omny.fm/shows/rizqy-villemure/racisme-au-pdq-39-ils-passaient-par-snapchat-pour-ne-pas-que-a-se-sache",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "kevin-crane-desmarais",
+"role": "Journaliste"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -908,7 +1996,16 @@
 "date": "2026-12-03",
 "duree_min": 24,
 "url": "https://omny.fm/shows/la-revue-de-presse-de-paul-arcand/encore-un-cas-de-n-gligence-l-h-pital-charles-le-moyne-hausse-mod-r-e-des-prix-l-picerie-et-un-juge-permet-une-personne-trans-de-bloquer-sa-pubert",
-"participants": [],
+"participants": [
+{
+"id": "paul-arcand",
+"role": "Animation"
+},
+{
+"id": "frederic-labelle",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -919,7 +2016,24 @@
 "date": "2026-12-03",
 "duree_min": 23,
 "url": "http://feeds.feedburner.com/CaSExplique",
-"participants": [],
+"participants": [
+{
+"id": "laurie-beaudonnet",
+"role": "Invité"
+},
+{
+"id": "marine-le-pen",
+"role": "Extrait"
+},
+{
+"id": "alberto-nunez-feijo",
+"role": "Extrait"
+},
+{
+"id": "alexis-de-lancer",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -934,6 +2048,10 @@
 {
 "id": "mathieu-boivin",
 "role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -946,7 +2064,20 @@
 "date": "2026-12-02",
 "duree_min": 11,
 "url": "https://omny.fm/shows/rizqy-villemure/aucun-enfant-ne-doit-tre-oubli-pour-noel-la-mission-merveilleuse-de-op-ration-p-re-no-l",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "stephane-gamache",
+"role": "Invité"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -957,7 +2088,32 @@
 "date": "2026-12-02",
 "duree_min": 31,
 "url": "https://omny.fm/shows/le-quebec-maintenant/prometrium-les-t-moignages-se-multiplient-les-pharmaciens-r-clament-des-r-ponses-mais-le-fabricant-affirme-toujours-n-avoir-d-cel-aucun-probl-me-de-qualit-dans-ses-analyses",
-"participants": [],
+"participants": [
+{
+"id": "gino-chouinard",
+"role": "Animation"
+},
+{
+"id": "patrick-huard",
+"role": "Invité"
+},
+{
+"id": "marie-eve-tremblay",
+"role": "Journaliste"
+},
+{
+"id": "alex-carignan",
+"role": "Invité"
+},
+{
+"id": "catherine-beauchamp",
+"role": "Chroniqueur"
+},
+{
+"id": "sylvie-demers",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -968,7 +2124,24 @@
 "date": "2026-12-02",
 "duree_min": 23,
 "url": "http://feeds.feedburner.com/radio-canada/aLaUne",
-"participants": [],
+"participants": [
+{
+"id": "julie-jasmine-boudreau",
+"role": "Chroniqueur"
+},
+{
+"id": "jean-philippe-robillard",
+"role": "Journaliste"
+},
+{
+"id": "olivier-pellerin",
+"role": "Journaliste"
+},
+{
+"id": "mathieu-belhumeur",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -979,7 +2152,20 @@
 "date": "2026-12-02",
 "duree_min": 34,
 "url": "https://omny.fm/shows/rizqy-villemure/tuerie-de-masse-il-avait-l-intention-de-faire-un-carnage-et-il-s-est-pr-sent-ce-matin-concordia",
-"participants": [],
+"participants": [
+{
+"id": "yves-poirier",
+"role": "Journaliste"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+},
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -990,7 +2176,20 @@
 "date": "2026-12-02",
 "duree_min": 13,
 "url": "https://omny.fm/shows/rizqy-villemure/immigration-les-cibles-du-pq-ces-gens-contribuent-la-prosp-rit-du-qu-bec",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "daye-diallo",
+"role": "Invité"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -1001,7 +2200,16 @@
 "date": "2026-12-02",
 "duree_min": 7,
 "url": "https://omny.fm/shows/rizqy-villemure/tuerie-de-masse-concordia-ce-n-est-pas-ce-que-vous-pensez-r-agit-le-suspect",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "yves-poirier",
+"role": "Journaliste"
+}
+],
 "predictions": 0
 },
 {
@@ -1012,7 +2220,16 @@
 "date": "2026-12-02",
 "duree_min": 25,
 "url": "https://omny.fm/shows/la-revue-de-presse-de-paul-arcand/une-femme-souffrant-d-alzheimer-400-km-de-chez-elle-cyberattaque-contre-le-canada-et-warren-buffett-s-teint",
-"participants": [],
+"participants": [
+{
+"id": "paul-arcand",
+"role": "Animation"
+},
+{
+"id": "frederic-labelle",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -1023,7 +2240,20 @@
 "date": "2026-12-02",
 "duree_min": 13,
 "url": "https://omny.fm/shows/rizqy-villemure/m-ga-proc-s-de-la-mafia-des-candidats-jur-s-craignent-pour-leur-s-curit",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "francois-david-bernier",
+"role": "Invité"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -1034,7 +2264,36 @@
 "date": "2026-12-02",
 "duree_min": 93,
 "url": "https://omny.fm/shows/rizqy-villemure/p-02-12-que-s-est-il-pass-dans-la-t-te-de-ce-juge",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+},
+{
+"id": "daye-diallo",
+"role": "Invité"
+},
+{
+"id": "yves-poirier",
+"role": "Journaliste"
+},
+{
+"id": "stephane-gamache",
+"role": "Invité"
+},
+{
+"id": "therese-guillemette",
+"role": "Invité"
+},
+{
+"id": "francois-david-bernier",
+"role": "Chroniqueur"
+}
+],
 "predictions": 0
 },
 {
@@ -1045,7 +2304,36 @@
 "date": "2026-12-02",
 "duree_min": 56,
 "url": "https://omny.fm/shows/lagace-le-matin/syst-me-de-sant-je-ne-pensais-pas-qu-une-erreur-comme-a-pouvait-arriver",
-"participants": [],
+"participants": [
+{
+"id": "patrick-lagace",
+"role": "Animation"
+},
+{
+"id": "francine-laplante",
+"role": "Invité"
+},
+{
+"id": "gabrielle-gadouri",
+"role": "Invité"
+},
+{
+"id": "emilie-mathieu",
+"role": "Invité"
+},
+{
+"id": "benedicte-lebel",
+"role": "Chroniqueur"
+},
+{
+"id": "carl-marchand",
+"role": "Chroniqueur"
+},
+{
+"id": "jason-arthur",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -1058,7 +2346,15 @@
 "url": "https://omny.fm/shows/la-chronique-politique/attitude-de-me-lawrence-david-l-arrogance-il-n-y-a-aucun-pardon-pour-a",
 "participants": [
 {
+"id": "ruba-gazal",
+"role": "Extrait"
+},
+{
 "id": "mathieu-boivin",
+"role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
 "role": "Animation"
 }
 ],
@@ -1072,7 +2368,20 @@
 "date": "2026-12-02",
 "duree_min": 10,
 "url": "https://omny.fm/shows/rizqy-villemure/aucun-enfant-ne-doit-tre-oubli-pour-noel-la-mission-merveilleuse-de-op-ration-p-re-no-l-1",
-"participants": [],
+"participants": [
+{
+"id": "therese-guillemette",
+"role": "Invité"
+},
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -1094,7 +2403,20 @@
 "date": "2026-12-01",
 "duree_min": 15,
 "url": "https://omny.fm/shows/rizqy-villemure/il-a-tent-de-rendre-le-serment-du-roi-facultatif-depuis-le-nouveau-brunswick",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+},
+{
+"id": "rene-arseneault",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -1105,7 +2427,20 @@
 "date": "2026-12-01",
 "duree_min": 10,
 "url": "https://omny.fm/shows/rizqy-villemure/c-est-d-courageant-mais-il-ne-faut-pas-baisser-les-bras-l-appel-de-41-m-decins-au-gouvernement",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+},
+{
+"id": "dr-martin-laliberte",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -1116,7 +2451,12 @@
 "date": "2026-12-01",
 "duree_min": 24,
 "url": "https://omny.fm/shows/la-revue-de-presse-de-paul-arcand/la-mairesse-recule-sur-la-hausse-de-taxes-les-d-put-s-vont-si-ger-et-la-violence-dans-les-coles-primaires",
-"participants": [],
+"participants": [
+{
+"id": "paul-arcand",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -1127,7 +2467,16 @@
 "date": "2026-12-01",
 "duree_min": 10,
 "url": "https://omny.fm/shows/la-chronique-politique/la-mairesse-de-montr-al-recule-sur-la-hausse-de-taxes-c-tait-mourir-ou-revenir-en-arri-re",
-"participants": [],
+"participants": [
+{
+"id": "mathieu-boivin",
+"role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -1138,7 +2487,32 @@
 "date": "2026-12-01",
 "duree_min": 65,
 "url": "https://omny.fm/shows/lagace-le-matin/35-000-immigrants-permanents-cest-une-promesse-quon-va-tenir",
-"participants": [],
+"participants": [
+{
+"id": "patrick-lagace",
+"role": "Animation"
+},
+{
+"id": "catherine-gentilcourt",
+"role": "Invité"
+},
+{
+"id": "ericka-alneus",
+"role": "Invité"
+},
+{
+"id": "giuliano-da-empoli",
+"role": "Invité"
+},
+{
+"id": "claudia-beaudin",
+"role": "Invité"
+},
+{
+"id": "carl-marchand",
+"role": "Chroniqueur"
+}
+],
 "predictions": 0
 },
 {
@@ -1149,7 +2523,20 @@
 "date": "2026-12-01",
 "duree_min": 13,
 "url": "https://omny.fm/shows/rizqy-villemure/loi-21-charles-milliard-se-contredit-ou-volue-t-il",
-"participants": [],
+"participants": [
+{
+"id": "emmanuel-latraverse",
+"role": "Chroniqueur"
+},
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -1160,7 +2547,28 @@
 "date": "2026-12-01",
 "duree_min": 23,
 "url": "http://feeds.feedburner.com/radio-canada/aLaUne",
-"participants": [],
+"participants": [
+{
+"id": "julie-jasmine-boudreau",
+"role": "Chroniqueur"
+},
+{
+"id": "jean-philippe-robillard",
+"role": "Journaliste"
+},
+{
+"id": "olivier-pellerin",
+"role": "Chroniqueur"
+},
+{
+"id": "marie-michelle-bordua",
+"role": "Journaliste"
+},
+{
+"id": "mathieu-belhumeur",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -1171,7 +2579,20 @@
 "date": "2026-12-01",
 "duree_min": 10,
 "url": "https://omny.fm/shows/rizqy-villemure/jessaye-d-tre-la-voix-de-ces-enfants-vuln-rables-une-collecte-de-v-tements-dans-cet-cpe",
-"participants": [],
+"participants": [
+{
+"id": "claudia-beaudin",
+"role": "Invité"
+},
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -1182,7 +2603,36 @@
 "date": "2026-12-01",
 "duree_min": 92,
 "url": "https://omny.fm/shows/rizqy-villemure/p-01-12-certains-juges-sont-m-me-des-militants",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+},
+{
+"id": "rene-arseneault",
+"role": "Invité"
+},
+{
+"id": "laura-comeau",
+"role": "Invité"
+},
+{
+"id": "emmanuel-latraverse",
+"role": "Invité"
+},
+{
+"id": "claudia-beaudin",
+"role": "Invité"
+},
+{
+"id": "dr-martin-laliberte",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -1193,7 +2643,36 @@
 "date": "2026-12-01",
 "duree_min": 38,
 "url": "https://omny.fm/shows/le-quebec-maintenant/existe-t-il-des-moyens-de-diversifier-les-revenus-de-la-ville-de-montr-al",
-"participants": [],
+"participants": [
+{
+"id": "catherine-beauchamp",
+"role": "Chroniqueur"
+},
+{
+"id": "henry-arnaud",
+"role": "Journaliste"
+},
+{
+"id": "patrick-senecal",
+"role": "Invité"
+},
+{
+"id": "patrick-renaud",
+"role": "Chroniqueur"
+},
+{
+"id": "tommy-gagne-dube",
+"role": "Invité"
+},
+{
+"id": "jeremie-rainville",
+"role": "Journaliste"
+},
+{
+"id": "gino-chouinard",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -1204,7 +2683,16 @@
 "date": "2026-12-01",
 "duree_min": 12,
 "url": "https://omny.fm/shows/rizqy-villemure/mais-val-rie-plante-c-tait-un-d-sastre-d-saccord-entre-r-mi-et-marwah",
-"participants": [],
+"participants": [
+{
+"id": "remi-villemure",
+"role": "Animation"
+},
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -1235,7 +2723,36 @@
 "date": "2026-11-30",
 "duree_min": 38,
 "url": "https://omny.fm/shows/le-quebec-maintenant/rentr-e-parlementaire-il-y-a-norm-ment-de-pain-sur-la-planche",
-"participants": [],
+"participants": [
+{
+"id": "louis-lacroix",
+"role": "Journaliste"
+},
+{
+"id": "gino-chouinard",
+"role": "Animation"
+},
+{
+"id": "ericka-alneus",
+"role": "Invité"
+},
+{
+"id": "marc-whiteman",
+"role": "Invité"
+},
+{
+"id": "catherine-beauchamp",
+"role": "Chroniqueur"
+},
+{
+"id": "jean-francois-degagne",
+"role": "Invité"
+},
+{
+"id": "marc-brunet",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -1246,7 +2763,36 @@
 "date": "2026-11-30",
 "duree_min": 93,
 "url": "https://omny.fm/shows/rizqy-villemure/p-30-11-ce-n-est-pas-aux-contribuables-de-payer-la-facture",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+},
+{
+"id": "jean-francois-biron",
+"role": "Invité"
+},
+{
+"id": "eric-duhaime",
+"role": "Invité"
+},
+{
+"id": "maxime-st-hilaire",
+"role": "Invité"
+},
+{
+"id": "emmanuel-latraverse",
+"role": "Chroniqueur"
+},
+{
+"id": "melanie-hubert",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -1257,7 +2803,20 @@
 "date": "2026-11-30",
 "duree_min": 18,
 "url": "https://omny.fm/shows/rizqy-villemure/augmenter-les-taxes-c-est-courageux-c-est-l-che-dit-ric-duhaime",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "eric-duhaime",
+"role": "Invité"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -1268,7 +2827,28 @@
 "date": "2026-11-30",
 "duree_min": 23,
 "url": "http://feeds.feedburner.com/radio-canada/aLaUne",
-"participants": [],
+"participants": [
+{
+"id": "mathieu-belhumeur",
+"role": "Animation"
+},
+{
+"id": "marie-michelle-bordua",
+"role": "Journaliste"
+},
+{
+"id": "olivier-pellerin",
+"role": "Journaliste"
+},
+{
+"id": "marie-claude-sarrazin",
+"role": "Extrait"
+},
+{
+"id": "jean-philippe-robillard",
+"role": "Journaliste"
+}
+],
 "predictions": 0
 },
 {
@@ -1279,7 +2859,20 @@
 "date": "2026-11-30",
 "duree_min": 14,
 "url": "https://omny.fm/shows/rizqy-villemure/serment-du-roi-la-mascarade-est-termin-e-lance-marwah",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "emmanuel-latraverse",
+"role": "Chroniqueur"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -1294,6 +2887,10 @@
 {
 "id": "mathieu-boivin",
 "role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -1306,7 +2903,20 @@
 "date": "2026-11-30",
 "duree_min": 12,
 "url": "https://omny.fm/shows/rizqy-villemure/pas-forc-ment-n-gatif-nos-a-n-s-aussi-sont-ils-accros-aux-t-l-phones-intelligents",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "jean-francois-biron",
+"role": "Invité"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -1317,7 +2927,20 @@
 "date": "2026-11-30",
 "duree_min": 10,
 "url": "https://omny.fm/shows/rizqy-villemure/la-russie-ou-la-chine-sont-les-experts-pour-pousser-la-limite-au-bord-vers-une-3e-guerre-mondiale",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+},
+{
+"id": "eric-sauve",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -1328,7 +2951,24 @@
 "date": "2026-11-30",
 "duree_min": 21,
 "url": "https://omny.fm/shows/rizqy-villemure/non-la-loi-21-n-est-pas-une-loi-raciste-dit-ce-professeur",
-"participants": [],
+"participants": [
+{
+"id": "maxime-st-hilaire",
+"role": "Invité"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+},
+{
+"id": "melanie-hubert",
+"role": "Invité"
+},
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -1350,7 +2990,12 @@
 "date": "2026-11-30",
 "duree_min": 24,
 "url": "https://omny.fm/shows/la-revue-de-presse-de-paul-arcand/la-hausse-de-taxe-ne-passe-pas-les-d-put-s-si-geront-ils-demain-qu-bec-et-la-g-n-ration-z-et-le-march-du-travail",
-"participants": [],
+"participants": [
+{
+"id": "paul-arcand",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -1361,7 +3006,28 @@
 "date": "2026-11-30",
 "duree_min": 60,
 "url": "https://omny.fm/shows/lagace-le-matin/tunnel-l-h-la-fontaine-d-but-du-soulagement-pour-les-automobilistes",
-"participants": [],
+"participants": [
+{
+"id": "jeremy-hansen",
+"role": "Invité"
+},
+{
+"id": "carl-marchand",
+"role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
+},
+{
+"id": "genevieve-campos",
+"role": "Invité"
+},
+{
+"id": "caroline-brown",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -1372,7 +3038,16 @@
 "date": "2026-11-30",
 "duree_min": 12,
 "url": "https://omny.fm/shows/rizqy-villemure/les-d-put-s-du-qu-bec-vont-pouvoir-si-ger-sans-pr-ter-serment-au-roi",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -1523,7 +3198,20 @@
 "date": "2026-11-27",
 "duree_min": 13,
 "url": "https://omny.fm/shows/rizqy-villemure/je-vis-un-conte-de-f-e-r-agit-david-goudreault-pour-son-livre-la-b-te",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "david-goudreault",
+"role": "Invité"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -1534,7 +3222,24 @@
 "date": "2026-11-27",
 "duree_min": 23,
 "url": "http://feeds.feedburner.com/radio-canada/aLaUne",
-"participants": [],
+"participants": [
+{
+"id": "mathieu-belhumeur",
+"role": "Animation"
+},
+{
+"id": "olivier-pellerin",
+"role": "Journaliste"
+},
+{
+"id": "jean-philippe-robillard",
+"role": "Journaliste"
+},
+{
+"id": "paul-st-pierre-plamondon",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -1546,6 +3251,10 @@
 "duree_min": 14,
 "url": "https://omny.fm/shows/la-chronique-politique/loi-sur-la-la-cit-ce-qui-est-en-cause-cest-qui-m-ne-au-canada",
 "participants": [
+{
+"id": "philippe-cantin",
+"role": "Animation"
+},
 {
 "id": "mathieu-boivin",
 "role": "Chroniqueur"
@@ -1561,7 +3270,28 @@
 "date": "2026-11-27",
 "duree_min": 47,
 "url": "https://omny.fm/shows/le-quebec-maintenant/on-fait-le-tour-des-grands-dossiers-avec-le-ministre-des-transports-nicolas-girard",
-"participants": [],
+"participants": [
+{
+"id": "catherine-beauchamp",
+"role": "Panelliste"
+},
+{
+"id": "philippe-lampron",
+"role": "Invité"
+},
+{
+"id": "guillaume-mathieu",
+"role": "Invité"
+},
+{
+"id": "sylvain-bouchard",
+"role": "Chroniqueur"
+},
+{
+"id": "nicolas-girard",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -1572,7 +3302,16 @@
 "date": "2026-11-27",
 "duree_min": 26,
 "url": "https://omny.fm/shows/la-revue-de-presse-de-paul-arcand/manifestation-et-kraft-dinner-un-guide-de-86-pages-sur-l-am-nagement-d-une-cour-d-cole-et-c-line-au-centre-bell",
-"participants": [],
+"participants": [
+{
+"id": "claude-legault",
+"role": "Invité"
+},
+{
+"id": "paul-arcand",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -1583,7 +3322,20 @@
 "date": "2026-11-27",
 "duree_min": 13,
 "url": "https://omny.fm/shows/rizqy-villemure/j-ai-vu-des-gens-tre-d-molis-m-me-par-une-peine-netflix-assure-me-bernier",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+},
+{
+"id": "francois-david-bernier",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -1594,7 +3346,20 @@
 "date": "2026-11-27",
 "duree_min": 12,
 "url": "https://omny.fm/shows/rizqy-villemure/loi-21-on-a-d-pens-de-l-argent-mais-on-a-d-fendu-une-communaut-discrimin-e-r-agit-english-school-board-of-montreal",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "joe-ortona",
+"role": "Invité"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -1605,7 +3370,28 @@
 "date": "2026-11-27",
 "duree_min": 52,
 "url": "https://omny.fm/shows/lagace-le-matin/sant-mentale-et-puisement-on-ne-prend-pas-soin-de-nos-m-decins-dr-cond",
-"participants": [],
+"participants": [
+{
+"id": "philippe-cantin",
+"role": "Animation"
+},
+{
+"id": "frederic-labelle",
+"role": "Chroniqueur"
+},
+{
+"id": "carl-marchand",
+"role": "Journaliste"
+},
+{
+"id": "jean-joseph-conde",
+"role": "Invité"
+},
+{
+"id": "valerie-leboeuf",
+"role": "Journaliste"
+}
+],
 "predictions": 0
 },
 {
@@ -1616,7 +3402,36 @@
 "date": "2026-11-27",
 "duree_min": 93,
 "url": "https://omny.fm/shows/rizqy-villemure/p-27-11-c-est-une-victoire-de-la-la-cit-qu-b-coise",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+},
+{
+"id": "francois-david-bernier",
+"role": "Chroniqueur"
+},
+{
+"id": "emmanuel-latraverse",
+"role": "Chroniqueur"
+},
+{
+"id": "david-goudreault",
+"role": "Invité"
+},
+{
+"id": "joe-ortona",
+"role": "Invité"
+},
+{
+"id": "guillaume-rousseau",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -1627,7 +3442,24 @@
 "date": "2026-11-27",
 "duree_min": 24,
 "url": "https://omny.fm/shows/rizqy-villemure/loi-21-c-est-une-victoire-de-la-la-cit-qu-b-coise-r-agit-pspp",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "paul-st-pierre-plamondon",
+"role": "Invité"
+},
+{
+"id": "guillaume-rousseau",
+"role": "Invité"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -1638,7 +3470,20 @@
 "date": "2026-11-27",
 "duree_min": 14,
 "url": "https://omny.fm/shows/rizqy-villemure/tre-soi-m-me-mais-au-travail-quel-comportement-adopter-pendant-un-party-de-no-l",
-"participants": [],
+"participants": [
+{
+"id": "marysol-canuel",
+"role": "Invité"
+},
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -1649,7 +3494,20 @@
 "date": "2026-11-27",
 "duree_min": 14,
 "url": "https://omny.fm/shows/rizqy-villemure/loi-21-un-outil-politique-pour-construire-un-narratif-hostile-au-qu-bec-r-agit-le-bloc",
-"participants": [],
+"participants": [
+{
+"id": "emmanuel-latraverse",
+"role": "Chroniqueur"
+},
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -1684,7 +3542,32 @@
 "date": "2026-11-26",
 "duree_min": 55,
 "url": "https://omny.fm/shows/lagace-le-matin/agresseur-inconnu-pour-tre-franc-cest-venu-me-chercher-paul-arcand",
-"participants": [],
+"participants": [
+{
+"id": "paul-arcand",
+"role": "Invité"
+},
+{
+"id": "maxime-laliberte",
+"role": "Invité"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
+},
+{
+"id": "valerie-leboeuf",
+"role": "Journaliste"
+},
+{
+"id": "veronique-cloutier",
+"role": "Invité"
+},
+{
+"id": "carl-marchand",
+"role": "Chroniqueur"
+}
+],
 "predictions": 0
 },
 {
@@ -1695,7 +3578,12 @@
 "date": "2026-11-26",
 "duree_min": 26,
 "url": "https://omny.fm/shows/la-revue-de-presse-de-paul-arcand/l-agresseur-inconnu-arr-t-le-kraft-dinner-devenu-un-symbole-de-la-hausse-des-taxes-et-un-no-l-vert-cette-ann-e",
-"participants": [],
+"participants": [
+{
+"id": "paul-arcand",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -1706,7 +3594,20 @@
 "date": "2026-11-26",
 "duree_min": 11,
 "url": "https://omny.fm/shows/rizqy-villemure/les-cols-blancs-ont-toujours-t-les-plus-cibl-s-par-les-coupures-rappelle-la-pr-sidente-du-syndicat",
-"participants": [],
+"participants": [
+{
+"id": "remi-villemure",
+"role": "Animation"
+},
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "eliane-scofield-lamarche",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -1741,7 +3642,36 @@
 "date": "2026-11-26",
 "duree_min": 44,
 "url": "https://omny.fm/shows/le-quebec-maintenant/pourrons-nous-encore-observer-le-ciel-toil-dans-quelques-ann-es",
-"participants": [],
+"participants": [
+{
+"id": "robert-lamontagne",
+"role": "Invité"
+},
+{
+"id": "denise-robert",
+"role": "Invité"
+},
+{
+"id": "gino-chouinard",
+"role": "Animation"
+},
+{
+"id": "joel-monze",
+"role": "Invité"
+},
+{
+"id": "myriam-desourdis",
+"role": "Invité"
+},
+{
+"id": "christian-larouche",
+"role": "Invité"
+},
+{
+"id": "catherine-beauchamp",
+"role": "Chroniqueur"
+}
+],
 "predictions": 0
 },
 {
@@ -1752,7 +3682,24 @@
 "date": "2026-11-26",
 "duree_min": 22,
 "url": "http://feeds.feedburner.com/CaSExplique",
-"participants": [],
+"participants": [
+{
+"id": "richard-hetu",
+"role": "Journaliste"
+},
+{
+"id": "alexis-de-lancer",
+"role": "Animation"
+},
+{
+"id": "elizabeth-warren",
+"role": "Extrait"
+},
+{
+"id": "donald-trump",
+"role": "Extrait"
+}
+],
 "predictions": 0
 },
 {
@@ -1763,7 +3710,24 @@
 "date": "2026-11-26",
 "duree_min": 23,
 "url": "http://feeds.feedburner.com/radio-canada/aLaUne",
-"participants": [],
+"participants": [
+{
+"id": "mathieu-belhumeur",
+"role": "Animation"
+},
+{
+"id": "julie-jasmine-boudreau",
+"role": "Chroniqueur"
+},
+{
+"id": "olivier-pellerin",
+"role": "Chroniqueur"
+},
+{
+"id": "jean-philippe-robillard",
+"role": "Journaliste"
+}
+],
 "predictions": 0
 },
 {
@@ -1774,7 +3738,20 @@
 "date": "2026-11-26",
 "duree_min": 14,
 "url": "https://omny.fm/shows/rizqy-villemure/ma-m-re-n-ira-jamais-l-dedans-une-autre-a-n-e-est-d-c-d-e-dans-un-chsld",
-"participants": [],
+"participants": [
+{
+"id": "remi-villemure",
+"role": "Animation"
+},
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "marguerite-blais",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -1785,7 +3762,20 @@
 "date": "2026-11-26",
 "duree_min": 12,
 "url": "https://omny.fm/shows/rizqy-villemure/lawrence-david-a-de-meilleures-choses-faire-que-de-parler-qub",
-"participants": [],
+"participants": [
+{
+"id": "lawrence-david",
+"role": "Extrait"
+},
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -1796,7 +3786,32 @@
 "date": "2026-11-26",
 "duree_min": 93,
 "url": "https://omny.fm/shows/rizqy-villemure/p-26-11-lawrence-david-tu-cherches-le-trouble-l",
-"participants": [],
+"participants": [
+{
+"id": "yves-poirier",
+"role": "Journaliste"
+},
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+},
+{
+"id": "emmanuel-latraverse",
+"role": "Chroniqueur"
+},
+{
+"id": "marguerite-blais",
+"role": "Invité"
+},
+{
+"id": "eliane-scofield-lamarche",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -1807,7 +3822,20 @@
 "date": "2026-11-26",
 "duree_min": 16,
 "url": "https://omny.fm/shows/rizqy-villemure/il-n-y-a-aucun-monde-o-les-parlementaires-ne-si-geront-pas-le-1er-d-cembre-dit-marwah",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "emmanuel-latraverse",
+"role": "Chroniqueur"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -1958,7 +3986,20 @@
 "date": "2026-11-25",
 "duree_min": 7,
 "url": "https://omny.fm/shows/rizqy-villemure/un-constable-en-bobettes-dans-le-m-tro-ce-n-est-pas-une-bonne-strat-gie-a-leur-enl-ve-de-la-cr-dibilit",
-"participants": [],
+"participants": [
+{
+"id": "florence-brouillard",
+"role": "Invité"
+},
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -1969,7 +4010,16 @@
 "date": "2026-11-25",
 "duree_min": 8,
 "url": "https://omny.fm/shows/rizqy-villemure/prenez-des-combats-et-assumez-les-jusqu-au-bout-duhaime-et-milliard-manque-de-courage-selon-r-mi",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -1980,7 +4030,36 @@
 "date": "2026-11-25",
 "duree_min": 46,
 "url": "https://omny.fm/shows/le-quebec-maintenant/arrestation-d-un-suspect-suite-au-balado-de-paul-arcand-l-agresseur-inconnu",
-"participants": [],
+"participants": [
+{
+"id": "gino-chouinard",
+"role": "Animation"
+},
+{
+"id": "patrice-lecuyer",
+"role": "Invité"
+},
+{
+"id": "paul-arcand",
+"role": "Invité"
+},
+{
+"id": "megane-perry-melancon",
+"role": "Invité"
+},
+{
+"id": "genevieve-pettersen",
+"role": "Chroniqueur"
+},
+{
+"id": "adil-haroud",
+"role": "Invité"
+},
+{
+"id": "claudine-thibaudeau",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -1991,7 +4070,28 @@
 "date": "2026-11-25",
 "duree_min": 58,
 "url": "https://omny.fm/shows/lagace-le-matin/crans-en-classe-et-surprotection-le-dr-jean-fran-ois-chicoine-sonne-lalarme",
-"participants": [],
+"participants": [
+{
+"id": "patrick-lagace",
+"role": "Animation"
+},
+{
+"id": "jean-francois-chicoine",
+"role": "Invité"
+},
+{
+"id": "claude-pinard",
+"role": "Invité"
+},
+{
+"id": "jean-luc-brassard",
+"role": "Invité"
+},
+{
+"id": "carl-marchand",
+"role": "Journaliste"
+}
+],
 "predictions": 0
 },
 {
@@ -2002,7 +4102,36 @@
 "date": "2026-11-25",
 "duree_min": 93,
 "url": "https://omny.fm/shows/rizqy-villemure/p-25-11-lawrence-david-est-un-pyromane",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+},
+{
+"id": "jean-denis-garon",
+"role": "Invité"
+},
+{
+"id": "francois-david-bernier",
+"role": "Chroniqueur"
+},
+{
+"id": "emmanuel-latraverse",
+"role": "Chroniqueur"
+},
+{
+"id": "florence-brouillard",
+"role": "Invité"
+},
+{
+"id": "miriam-morissette",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -2013,7 +4142,24 @@
 "date": "2026-11-25",
 "duree_min": 13,
 "url": "https://omny.fm/shows/rizqy-villemure/montr-al-va-t-il-devenir-une-ville-de-riches",
-"participants": [],
+"participants": [
+{
+"id": "catherine-lussier",
+"role": "Invité"
+},
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "danny-st-pierre",
+"role": "Invité"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -2024,7 +4170,36 @@
 "date": "2026-11-25",
 "duree_min": 23,
 "url": "http://feeds.feedburner.com/radio-canada/aLaUne",
-"participants": [],
+"participants": [
+{
+"id": "olivier-pellerin",
+"role": "Journaliste"
+},
+{
+"id": "veronique-merand",
+"role": "Journaliste"
+},
+{
+"id": "julie-jasmine-boudreau",
+"role": "Journaliste"
+},
+{
+"id": "mathieu-belhumeur",
+"role": "Animation"
+},
+{
+"id": "marie-michel-borduet",
+"role": "Journaliste"
+},
+{
+"id": "genevieve-dubois",
+"role": "Extrait"
+},
+{
+"id": "jean-philippe-robillard",
+"role": "Journaliste"
+}
+],
 "predictions": 0
 },
 {
@@ -2035,7 +4210,24 @@
 "date": "2026-11-25",
 "duree_min": 14,
 "url": "https://omny.fm/shows/rizqy-villemure/cette-propri-taire-aurait-coup-le-chauffage-et-l-eau-cette-femme-de-79-ans-dit-yves-poirier",
-"participants": [],
+"participants": [
+{
+"id": "yves-poirier",
+"role": "Journaliste"
+},
+{
+"id": "miriam-morissette",
+"role": "Invité"
+},
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -2050,6 +4242,10 @@
 {
 "id": "mathieu-boivin",
 "role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -2062,7 +4258,20 @@
 "date": "2026-11-25",
 "duree_min": 13,
 "url": "https://omny.fm/shows/rizqy-villemure/a-ou-un-pyromane-c-est-la-m-me-chose-lawrence-david-a-l-ch-une-grosse-bombe",
-"participants": [],
+"participants": [
+{
+"id": "emmanuel-latraverse",
+"role": "Chroniqueur"
+},
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -2073,7 +4282,20 @@
 "date": "2026-11-25",
 "duree_min": 14,
 "url": "https://omny.fm/shows/rizqy-villemure/ils-vont-faire-payer-aux-agriculteurs-ces-infrastructures-l-le-projet-du-tgv-alto-n-a-pas-d-bon-sens",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "jean-denis-garon",
+"role": "Invité"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -2084,7 +4306,12 @@
 "date": "2026-11-25",
 "duree_min": 24,
 "url": "https://omny.fm/shows/la-revue-de-presse-de-paul-arcand/hausse-brutale-des-taxes-montr-al-le-pm-et-la-sq-et-le-ski-de-fond-est-il-une-activit-haut-risque",
-"participants": [],
+"participants": [
+{
+"id": "paul-arcand",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -2287,7 +4514,12 @@
 "date": "2026-11-24",
 "duree_min": 24,
 "url": "https://omny.fm/shows/la-revue-de-presse-de-paul-arcand/taxes-d-autres-villes-vont-imiter-montr-al-le-serment-au-roi-et-un-autre-de-cas-de-maltraitance-d-une-personne-g-e",
-"participants": [],
+"participants": [
+{
+"id": "paul-arcand",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -2298,7 +4530,20 @@
 "date": "2026-11-24",
 "duree_min": 17,
 "url": "https://omny.fm/shows/rizqy-villemure/la-solitude-subie-quivaut-fumer-15-cigarettes-par-jour",
-"participants": [],
+"participants": [
+{
+"id": "veronique-hivon",
+"role": "Invité"
+},
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -2309,7 +4554,20 @@
 "date": "2026-11-24",
 "duree_min": 5,
 "url": "https://omny.fm/shows/rizqy-villemure/40-000-cet-ancien-juge-a-t-reconnu-coupable",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+},
+{
+"id": "francois-david-bernier",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -2320,7 +4578,40 @@
 "date": "2026-11-24",
 "duree_min": 93,
 "url": "https://omny.fm/shows/rizqy-villemure/p-24-11-les-commer-ants-vont-ils-d-serter-mtl",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "pierre-j-dalphond",
+"role": "Invité"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+},
+{
+"id": "veronique-yvon",
+"role": "Invité"
+},
+{
+"id": "maxime-michaud",
+"role": "Invité"
+},
+{
+"id": "emmanuel-latraverse",
+"role": "Chroniqueur"
+},
+{
+"id": "martin-descarreaux",
+"role": "Invité"
+},
+{
+"id": "eugenie-levis",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -2331,7 +4622,36 @@
 "date": "2026-11-24",
 "duree_min": 41,
 "url": "https://omny.fm/shows/le-quebec-maintenant/est-ce-trop-dangereux-de-faire-du-ski-de-fond-l-cole",
-"participants": [],
+"participants": [
+{
+"id": "gino-chouinard",
+"role": "Animation"
+},
+{
+"id": "louis-garneau",
+"role": "Invité"
+},
+{
+"id": "kevin-gagnon",
+"role": "Invité"
+},
+{
+"id": "ericka-alneus",
+"role": "Invité"
+},
+{
+"id": "pierre-lavoie",
+"role": "Invité"
+},
+{
+"id": "patrick-renaud",
+"role": "Chroniqueur"
+},
+{
+"id": "claude-pinard",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -2342,7 +4662,20 @@
 "date": "2026-11-24",
 "duree_min": 13,
 "url": "https://omny.fm/shows/rizqy-villemure/voici-ce-qu-il-faut-faire-si-vous-avez-mal-au-dos",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "martin-descarreaux",
+"role": "Invité"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -2353,7 +4686,28 @@
 "date": "2026-11-24",
 "duree_min": 56,
 "url": "https://omny.fm/shows/lagace-le-matin/tous-les-d-put-s-lus-sont-daccord-avec-labolition-du-serment-au-roi-marie-claude-sarrazin",
-"participants": [],
+"participants": [
+{
+"id": "patrick-lagace",
+"role": "Animation"
+},
+{
+"id": "joel-arsenault",
+"role": "Invité"
+},
+{
+"id": "julie-bourdon",
+"role": "Invité"
+},
+{
+"id": "carl-marchand",
+"role": "Chroniqueur"
+},
+{
+"id": "marie-claude-sarrazin",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -2364,7 +4718,28 @@
 "date": "2026-11-24",
 "duree_min": 27,
 "url": "https://omny.fm/shows/rizqy-villemure/hausse-des-taxes-mtl-si-a-continue-comme-a-on-va-r-fl-chir-d-localiser-dit-cette-commercante",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+},
+{
+"id": "maxime-michaud",
+"role": "Invité"
+},
+{
+"id": "eugenie-levis",
+"role": "Invité"
+},
+{
+"id": "younes-el-moustir",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -2375,7 +4750,20 @@
 "date": "2026-11-24",
 "duree_min": 10,
 "url": "https://omny.fm/shows/rizqy-villemure/tellement-ridicule-cette-histoire-l-qs-devient-un-groupe-parlementaire-mais-avec-moins-d-argent",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "emmanuel-latraverse",
+"role": "Chroniqueur"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -2386,7 +4774,16 @@
 "date": "2026-11-24",
 "duree_min": 10,
 "url": "https://omny.fm/shows/la-chronique-politique/serment-au-roi-la-cour-sup-rieure-plonge-lassembl-e-nationale-dans-une-impasse",
-"participants": [],
+"participants": [
+{
+"id": "mathieu-boivin",
+"role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -2397,7 +4794,24 @@
 "date": "2026-11-24",
 "duree_min": 23,
 "url": "http://feeds.feedburner.com/radio-canada/aLaUne",
-"participants": [],
+"participants": [
+{
+"id": "mathieu-belhumeur",
+"role": "Animation"
+},
+{
+"id": "julie-jasmine-boudreau",
+"role": "Chroniqueur"
+},
+{
+"id": "olivier-pellerin",
+"role": "Chroniqueur"
+},
+{
+"id": "jean-philippe-robillard",
+"role": "Journaliste"
+}
+],
 "predictions": 0
 },
 {
@@ -2408,7 +4822,20 @@
 "date": "2026-11-24",
 "duree_min": 21,
 "url": "https://omny.fm/shows/rizqy-villemure/serment-du-roi-je-me-demande-si-on-n-est-pas-all-un-peu-vite-avance-cet-avocat",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+},
+{
+"id": "pierre-j-dalphond",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -2524,6 +4951,46 @@
 "predictions": 0
 },
 {
+"video_id": "rss_fb414822f50a",
+"titre": "Ép. 23/11 | On va gagner la coupe Stanley!!",
+"media": "QUB radio",
+"emission": "Rizqy-Villemure",
+"date": "2026-11-23",
+"duree_min": 93,
+"url": "https://omny.fm/shows/rizqy-villemure/p-23-11-on-va-gagner-la-coupe-stanley",
+"participants": [
+{
+"id": "eric-blais",
+"role": "Invité"
+},
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "michel-bergeron",
+"role": "Invité"
+},
+{
+"id": "emmanuel-latraverse",
+"role": "Chroniqueur"
+},
+{
+"id": "marie-claude-sarrazin",
+"role": "Invité"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+},
+{
+"id": "francois-david-bernier",
+"role": "Invité"
+}
+],
+"predictions": 0
+},
+{
 "video_id": "rss_f31505874457",
 "titre": "LA TAGUE EST INTERDITE dans cette école????",
 "media": "QUB radio",
@@ -2531,7 +4998,20 @@
 "date": "2026-11-23",
 "duree_min": 8,
 "url": "https://omny.fm/shows/rizqy-villemure/la-tague-est-interdite-dans-cette-cole",
-"participants": [],
+"participants": [
+{
+"id": "kathleen-legault",
+"role": "Invité"
+},
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -2542,7 +5022,20 @@
 "date": "2026-11-23",
 "duree_min": 11,
 "url": "https://omny.fm/shows/rizqy-villemure/jensen-huang-c-est-nvidia-et-les-march-s-viennent-de-nous-le-prouver-dit-ce-sp-cialiste",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "eric-blais",
+"role": "Invité"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -2553,7 +5046,32 @@
 "date": "2026-11-23",
 "duree_min": 61,
 "url": "https://omny.fm/shows/lagace-le-matin/hypertrucages-pornographiques-une-agression-num-rique-marie-claude-savard",
-"participants": [],
+"participants": [
+{
+"id": "mariana-mazza",
+"role": "Invité"
+},
+{
+"id": "marie-claude-savard",
+"role": "Invité"
+},
+{
+"id": "marie-eve-goyer",
+"role": "Invité"
+},
+{
+"id": "martin-mcguire",
+"role": "Journaliste"
+},
+{
+"id": "carl-marchand",
+"role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -2564,7 +5082,28 @@
 "date": "2026-11-23",
 "duree_min": 23,
 "url": "http://feeds.feedburner.com/radio-canada/aLaUne",
-"participants": [],
+"participants": [
+{
+"id": "mathieu-belhumeur",
+"role": "Animation"
+},
+{
+"id": "julie-jasmine-boudreau",
+"role": "Chroniqueur"
+},
+{
+"id": "jean-philippe-robillard",
+"role": "Journaliste"
+},
+{
+"id": "marie-michelle-bordua",
+"role": "Journaliste"
+},
+{
+"id": "lola-vallejo",
+"role": "Extrait"
+}
+],
 "predictions": 0
 },
 {
@@ -2575,7 +5114,20 @@
 "date": "2026-11-23",
 "duree_min": 9,
 "url": "https://omny.fm/shows/rizqy-villemure/deux-ex-policiers-accus-s-au-criminel-plaider-coupable-est-un-facteur-att-nuant-dit-me-bernier",
-"participants": [],
+"participants": [
+{
+"id": "marwah-rizqy",
+"role": "Animation"
+},
+{
+"id": "francois-david-bernier",
+"role": "Invité"
+},
+{
+"id": "remi-villemure",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -2717,7 +5269,16 @@
 "date": "2026-11-21",
 "duree_min": 20,
 "url": "http://feeds.feedburner.com/CaSExplique",
-"participants": [],
+"participants": [
+{
+"id": "stephanie-dupuis",
+"role": "Invité"
+},
+{
+"id": "alexis-de-lancer",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -2728,7 +5289,24 @@
 "date": "2026-11-20",
 "duree_min": 25,
 "url": "https://omny.fm/shows/la-revue-de-presse-de-paul-arcand/la-violence-conjugale-et-la-loi-du-silence-les-m-gacentres-de-donn-es-et-mise-en-garde-du-scrs-contre-les-pi-ges-sexuels",
-"participants": [],
+"participants": [
+{
+"id": "francois-fabianek",
+"role": "Invité"
+},
+{
+"id": "paul-arcand",
+"role": "Animation"
+},
+{
+"id": "fred-bastien",
+"role": "Chroniqueur"
+},
+{
+"id": "frederic-labelle",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -2739,7 +5317,32 @@
 "date": "2026-11-20",
 "duree_min": 56,
 "url": "https://omny.fm/shows/lagace-le-matin/espionnage-et-pot-de-miel-les-travailleurs-qu-b-cois-sont-ils-vuln-rables",
-"participants": [],
+"participants": [
+{
+"id": "jean-francois-lepine",
+"role": "Chroniqueur"
+},
+{
+"id": "vincent-larouche",
+"role": "Journaliste"
+},
+{
+"id": "carolee-chartry",
+"role": "Invité"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
+},
+{
+"id": "louis-philippe-aube",
+"role": "Invité"
+},
+{
+"id": "pierre-alexandre-aube",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -2750,7 +5353,36 @@
 "date": "2026-11-20",
 "duree_min": 45,
 "url": "https://omny.fm/shows/le-quebec-maintenant/32-millions-pour-des-r-novations-l-assembl-e-nationale",
-"participants": [],
+"participants": [
+{
+"id": "louis-lacroix",
+"role": "Journaliste"
+},
+{
+"id": "benoit-chartier",
+"role": "Chroniqueur"
+},
+{
+"id": "laurent-paquin",
+"role": "Chroniqueur"
+},
+{
+"id": "gino-chouinard",
+"role": "Animation"
+},
+{
+"id": "ravy-por",
+"role": "Invité"
+},
+{
+"id": "catherine-beauchamp",
+"role": "Panelliste"
+},
+{
+"id": "jessica-harnois",
+"role": "Chroniqueur"
+}
+],
 "predictions": 0
 },
 {
@@ -2781,7 +5413,28 @@
 "date": "2026-11-20",
 "duree_min": 23,
 "url": "http://feeds.feedburner.com/radio-canada/aLaUne",
-"participants": [],
+"participants": [
+{
+"id": "olivier-pellerin",
+"role": "Journaliste"
+},
+{
+"id": "jean-philippe-robillard",
+"role": "Journaliste"
+},
+{
+"id": "marie-michelle-bordua",
+"role": "Chroniqueur"
+},
+{
+"id": "veronique-merand",
+"role": "Chroniqueur"
+},
+{
+"id": "jean-sebastien-bernatchez",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -2872,7 +5525,32 @@
 "date": "2026-11-19",
 "duree_min": 41,
 "url": "https://omny.fm/shows/le-quebec-maintenant/gabriel-nadeau-dubois-n-est-plus-en-politique-mais-il-s-implique-toujours-pour-aider-les-jeunes",
-"participants": [],
+"participants": [
+{
+"id": "nathalie-normandeau",
+"role": "Chroniqueur"
+},
+{
+"id": "jean-jacques-conaboun",
+"role": "Invité"
+},
+{
+"id": "guillaume-pineault",
+"role": "Invité"
+},
+{
+"id": "gino-chouinard",
+"role": "Animation"
+},
+{
+"id": "fannie-lafontaine",
+"role": "Invité"
+},
+{
+"id": "gabriel-nadeau-dubois",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -2887,6 +5565,10 @@
 {
 "id": "mathieu-boivin",
 "role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -2899,7 +5581,16 @@
 "date": "2026-11-19",
 "duree_min": 25,
 "url": "https://omny.fm/shows/la-revue-de-presse-de-paul-arcand/sommet-trump-poutine-et-xi-toujours-des-records-de-temps-d-attente-dans-les-urgences-et-l-hiver-est-en-retard",
-"participants": [],
+"participants": [
+{
+"id": "paul-arcand",
+"role": "Animation"
+},
+{
+"id": "alain-crete",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -2910,7 +5601,32 @@
 "date": "2026-11-19",
 "duree_min": 23,
 "url": "http://feeds.feedburner.com/radio-canada/aLaUne",
-"participants": [],
+"participants": [
+{
+"id": "veronique-merand",
+"role": "Chroniqueur"
+},
+{
+"id": "jean-sebastien-bernatchez",
+"role": "Animation"
+},
+{
+"id": "olivier-pellerin",
+"role": "Journaliste"
+},
+{
+"id": "julie-jasmine-boudreau",
+"role": "Chroniqueur"
+},
+{
+"id": "jean-philippe-robillard",
+"role": "Journaliste"
+},
+{
+"id": "marie-michelle-bordua",
+"role": "Journaliste"
+}
+],
 "predictions": 0
 },
 {
@@ -2921,7 +5637,24 @@
 "date": "2026-11-19",
 "duree_min": 54,
 "url": "https://omny.fm/shows/lagace-le-matin/les-qu-b-cois-sont-plus-conservateurs-quon-le-pense-pierre-poilievre",
-"participants": [],
+"participants": [
+{
+"id": "patrick-lagace",
+"role": "Animation"
+},
+{
+"id": "paul-arcand",
+"role": "Journaliste"
+},
+{
+"id": "pierre-poilievre",
+"role": "Invité"
+},
+{
+"id": "carl-marchand",
+"role": "Chroniqueur"
+}
+],
 "predictions": 0
 },
 {
@@ -3268,7 +6001,32 @@
 "date": "2026-11-18",
 "duree_min": 53,
 "url": "https://omny.fm/shows/lagace-le-matin/trou-de-65-milliards-dans-les-infrastructures-on-a-flirt-avec-le-luxe-nicolas-marceau-ministre-des-finances",
-"participants": [],
+"participants": [
+{
+"id": "nicolas-marceau",
+"role": "Invité"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
+},
+{
+"id": "herve-doucet",
+"role": "Invité"
+},
+{
+"id": "danick-martineau",
+"role": "Invité"
+},
+{
+"id": "jean-philippe-decarie-mathieu",
+"role": "Invité"
+},
+{
+"id": "carl-marchand",
+"role": "Chroniqueur"
+}
+],
 "predictions": 0
 },
 {
@@ -3279,7 +6037,36 @@
 "date": "2026-11-18",
 "duree_min": 43,
 "url": "https://omny.fm/shows/le-quebec-maintenant/dith-perreault-laccident-qui-sest-av-r-tre-un-meurtre",
-"participants": [],
+"participants": [
+{
+"id": "paul-arcand",
+"role": "Animation"
+},
+{
+"id": "helene-laurendeau",
+"role": "Invité"
+},
+{
+"id": "joel-monze",
+"role": "Invité"
+},
+{
+"id": "alexandre-rollet",
+"role": "Chroniqueur"
+},
+{
+"id": "olivier-hernandez",
+"role": "Invité"
+},
+{
+"id": "gino-chouinard",
+"role": "Animation"
+},
+{
+"id": "edith-perreault",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -3526,6 +6313,10 @@
 {
 "id": "mathieu-boivin",
 "role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -3784,8 +6575,16 @@
 "url": "https://omny.fm/shows/la-chronique-politique/flou-autour-de-sant-qu-bec-ce-nest-pas-une-communication-r-ussie",
 "participants": [
 {
+"id": "marie-karlynn-laflamme",
+"role": "Extrait"
+},
+{
 "id": "patrick-lagace",
 "role": "Animation"
+},
+{
+"id": "mathieu-boivin",
+"role": "Chroniqueur"
 }
 ],
 "predictions": 0
@@ -4018,6 +6817,10 @@
 {
 "id": "mathieu-boivin",
 "role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -4262,6 +7065,10 @@
 {
 "id": "mathieu-boivin",
 "role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -4302,6 +7109,10 @@
 {
 "id": "mathieu-boivin",
 "role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -4426,6 +7237,10 @@
 {
 "id": "mathieu-boivin",
 "role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -4542,7 +7357,16 @@
 "date": "2026-11-03",
 "duree_min": 13,
 "url": "https://omny.fm/shows/la-chronique-politique/pspp-carney-on-nest-pas-dans-les-enjeux-br-lants",
-"participants": [],
+"participants": [
+{
+"id": "mathieu-boivin",
+"role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -4649,6 +7473,10 @@
 {
 "id": "mathieu-boivin",
 "role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -4775,6 +7603,10 @@
 "url": "https://omny.fm/shows/la-chronique-politique/chicane-pspp-carney-on-fait-du-poker-on-veut-juste-montrer-quil-y-a-un-nouveau-boss-qu-bec",
 "participants": [
 {
+"id": "patrick-lagace",
+"role": "Animation"
+},
+{
 "id": "mathieu-boivin",
 "role": "Chroniqueur"
 }
@@ -4832,7 +7664,7 @@
 "participants": [
 {
 "id": "catherine-gentilcourt",
-"role": "Extrait"
+"role": "Invité"
 },
 {
 "id": "mathieu-boivin",
@@ -4853,7 +7685,16 @@
 "date": "2026-10-23",
 "duree_min": 12,
 "url": "https://omny.fm/shows/la-chronique-politique/il-fait-son-entr-e-lassembl-e-nationale-ric-duhaime-sen-va-manger-le-lunch-de-la-caq",
-"participants": [],
+"participants": [
+{
+"id": "mathieu-boivin",
+"role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -4888,6 +7729,14 @@
 {
 "id": "ruba-gazal",
 "role": "Extrait"
+},
+{
+"id": "mathieu-boivin",
+"role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -4900,7 +7749,16 @@
 "date": "2026-10-20",
 "duree_min": 12,
 "url": "https://omny.fm/shows/la-chronique-politique/r-f-rendum-en-alberta-un-r-sultat-qui-pourrait-inspirer-le-qu-bec",
-"participants": [],
+"participants": [
+{
+"id": "mathieu-boivin",
+"role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -4915,6 +7773,10 @@
 {
 "id": "mathieu-boivin",
 "role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -4931,6 +7793,10 @@
 {
 "id": "mathieu-boivin",
 "role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -4947,6 +7813,10 @@
 {
 "id": "mathieu-boivin",
 "role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -4983,6 +7853,10 @@
 {
 "id": "mathieu-boivin",
 "role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -5018,7 +7892,15 @@
 "participants": [
 {
 "id": "bruno-marchand",
-"role": "Invité"
+"role": "Extrait"
+},
+{
+"id": "mathieu-boivin",
+"role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -5031,7 +7913,16 @@
 "date": "2026-10-07",
 "duree_min": 12,
 "url": "https://omny.fm/shows/la-chronique-politique/une-fusion-pcq-caq-ce-serait-le-pain-b-ni-pour-ric-duhaime",
-"participants": [],
+"participants": [
+{
+"id": "mathieu-boivin",
+"role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -5074,6 +7965,10 @@
 {
 "id": "mathieu-boivin",
 "role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -5086,7 +7981,16 @@
 "date": "2026-10-02",
 "duree_min": 12,
 "url": "https://omny.fm/shows/la-chronique-politique/ric-duhaime-et-lia-ce-qui-est-un-probl-me-cest-quil-ne-la-pas-dit-avant",
-"participants": [],
+"participants": [
+{
+"id": "mathieu-boivin",
+"role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -5177,7 +8081,16 @@
 "date": "2026-09-25",
 "duree_min": 9,
 "url": "https://omny.fm/shows/la-chronique-politique/lections-2026-la-strat-gie-du-sortir-le-vote-et-la-menace-de-contestations-judiciaires",
-"participants": [],
+"participants": [
+{
+"id": "mathieu-boivin",
+"role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -5210,7 +8123,11 @@
 "url": "https://omny.fm/shows/la-chronique-politique/amnistie-internationale-m-plamondon-ne-sera-pas-tr-s-content-aujourdhui",
 "participants": [
 {
-"id": "mathieu-bock-cote",
+"id": "patrick-lagace",
+"role": "Animation"
+},
+{
+"id": "mathieu-boivin",
 "role": "Chroniqueur"
 }
 ],
@@ -5228,6 +8145,10 @@
 {
 "id": "mathieu-boivin",
 "role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -5244,6 +8165,10 @@
 {
 "id": "mathieu-boivin",
 "role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -5260,6 +8185,14 @@
 {
 "id": "christine-frechette",
 "role": "Extrait"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
+},
+{
+"id": "mathieu-boivin",
+"role": "Chroniqueur"
 }
 ],
 "predictions": 0
@@ -5273,10 +8206,6 @@
 "duree_min": 10,
 "url": "https://omny.fm/shows/la-chronique-politique/deuxi-me-d-bat-des-chefs-de-la-campagne-je-nentends-pas-beaucoup-parler-de-cr-ation-de-richesse-et-a-magace-un-peu",
 "participants": [
-{
-"id": "christine-frechette",
-"role": "Extrait"
-},
 {
 "id": "patrick-lagace",
 "role": "Animation"
@@ -5300,6 +8229,10 @@
 {
 "id": "mathieu-boivin",
 "role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -5316,6 +8249,10 @@
 {
 "id": "mathieu-boivin",
 "role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -5332,6 +8269,10 @@
 {
 "id": "mathieu-boivin",
 "role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -5348,6 +8289,14 @@
 {
 "id": "soraya-martinez-ferrada",
 "role": "Extrait"
+},
+{
+"id": "mathieu-boivin",
+"role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -5364,6 +8313,10 @@
 {
 "id": "mathieu-boivin",
 "role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -5376,7 +8329,16 @@
 "date": "2026-09-09",
 "duree_min": 13,
 "url": "https://omny.fm/shows/la-chronique-politique/candidat-controvers-dans-l-quipe-d-ric-duhaime-dans-le-cas-d-ric-lanthier-on-a-limpression-quil-est-r-visionniste",
-"participants": [],
+"participants": [
+{
+"id": "mathieu-boivin",
+"role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -5391,6 +8353,10 @@
 {
 "id": "mathieu-boivin",
 "role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -5407,6 +8373,10 @@
 {
 "id": "mathieu-boivin",
 "role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -5423,6 +8393,10 @@
 {
 "id": "mathieu-boivin",
 "role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -5436,6 +8410,10 @@
 "duree_min": 13,
 "url": "https://omny.fm/shows/la-chronique-politique/transport-collectif-dans-l-est-de-montr-al-la-chambre-de-commerce-veut-un-engagement-clair",
 "participants": [
+{
+"id": "patrick-lagace",
+"role": "Animation"
+},
 {
 "id": "bernard-drinville",
 "role": "Extrait"
@@ -5459,6 +8437,10 @@
 {
 "id": "mathieu-boivin",
 "role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -5479,6 +8461,10 @@
 {
 "id": "mathieu-boivin",
 "role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -5495,6 +8481,10 @@
 {
 "id": "mathieu-boivin",
 "role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -5511,6 +8501,10 @@
 {
 "id": "mathieu-boivin",
 "role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -5531,6 +8525,10 @@
 {
 "id": "patrick-lagace",
 "role": "Animation"
+},
+{
+"id": "marie-josee-helie",
+"role": "Extrait"
 }
 ],
 "predictions": 0
@@ -5567,6 +8565,10 @@
 {
 "id": "mathieu-boivin",
 "role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -5607,6 +8609,10 @@
 {
 "id": "mathieu-boivin",
 "role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -5622,7 +8628,11 @@
 "participants": [
 {
 "id": "eric-girard",
-"role": "Invité"
+"role": "Extrait"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
 },
 {
 "id": "mathieu-boivin",
@@ -5683,6 +8693,10 @@
 {
 "id": "mathieu-boivin",
 "role": "Chroniqueur"
+},
+{
+"id": "patrick-lagace",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -5699,6 +8713,10 @@
 {
 "id": "philippe-leger",
 "role": "Chroniqueur"
+},
+{
+"id": "philippe-cantin",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -5715,6 +8733,10 @@
 {
 "id": "philippe-leger",
 "role": "Chroniqueur"
+},
+{
+"id": "philippe-cantin",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -5731,6 +8753,10 @@
 {
 "id": "philippe-leger",
 "role": "Chroniqueur"
+},
+{
+"id": "philippe-cantin",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -5744,6 +8770,10 @@
 "duree_min": 11,
 "url": "https://omny.fm/shows/la-chronique-politique/sondage-l-ger-une-sorte-de-brouillard-de-flou-dind-cision",
 "participants": [
+{
+"id": "philippe-cantin",
+"role": "Animation"
+},
 {
 "id": "philippe-leger",
 "role": "Chroniqueur"
@@ -5759,7 +8789,16 @@
 "date": "2026-08-10",
 "duree_min": 12,
 "url": "https://omny.fm/shows/la-chronique-politique/candidats-locaux-cette-tradition-l-pour-des-candidatures-cest-important",
-"participants": [],
+"participants": [
+{
+"id": "philippe-cantin",
+"role": "Animation"
+},
+{
+"id": "philippe-leger",
+"role": "Chroniqueur"
+}
+],
 "predictions": 0
 },
 {
@@ -5771,6 +8810,10 @@
 "duree_min": 9,
 "url": "https://omny.fm/shows/la-chronique-politique/oser-pour-vrai-philippe-l-ger-analyse-le-nouveau-slogan-d-ric-duhaime",
 "participants": [
+{
+"id": "philippe-cantin",
+"role": "Animation"
+},
 {
 "id": "philippe-leger",
 "role": "Chroniqueur"
@@ -5788,6 +8831,10 @@
 "url": "https://omny.fm/shows/la-chronique-politique/les-lections-approchent-la-balance-du-pouvoir-au-parti-conservateur-d-ric-duhaime",
 "participants": [
 {
+"id": "philippe-cantin",
+"role": "Animation"
+},
+{
 "id": "philippe-leger",
 "role": "Chroniqueur"
 }
@@ -5803,6 +8850,10 @@
 "duree_min": 12,
 "url": "https://omny.fm/shows/la-chronique-politique/le-plq-cherche-sa-voie-lautre-l-ment-assez-fondamental-cest-la-division-du-vote-f-d-raliste",
 "participants": [
+{
+"id": "philippe-cantin",
+"role": "Animation"
+},
 {
 "id": "philippe-leger",
 "role": "Chroniqueur"
@@ -5822,6 +8873,10 @@
 {
 "id": "philippe-leger",
 "role": "Chroniqueur"
+},
+{
+"id": "philippe-cantin",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -5838,6 +8893,10 @@
 {
 "id": "philippe-leger",
 "role": "Chroniqueur"
+},
+{
+"id": "philippe-cantin",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -5851,6 +8910,10 @@
 "duree_min": 12,
 "url": "https://omny.fm/shows/la-chronique-politique/taxe-netflix-deux-visions-oppos-es-entre-le-qu-bec-et-le-reste-du-canada",
 "participants": [
+{
+"id": "philippe-cantin",
+"role": "Animation"
+},
 {
 "id": "philippe-leger",
 "role": "Chroniqueur"
@@ -5874,6 +8937,10 @@
 {
 "id": "philippe-leger",
 "role": "Chroniqueur"
+},
+{
+"id": "philippe-cantin",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -5887,6 +8954,10 @@
 "duree_min": 13,
 "url": "https://omny.fm/shows/la-chronique-politique/candidatures-vedettes-au-pq-on-va-annoncer-de-tr-s-gros-noms-la-mi-ao-t",
 "participants": [
+{
+"id": "philippe-cantin",
+"role": "Animation"
+},
 {
 "id": "philippe-leger",
 "role": "Chroniqueur"
@@ -5928,8 +8999,8 @@
 "role": "Chroniqueur"
 },
 {
-"id": "christine-frechette",
-"role": "Extrait"
+"id": "philippe-cantin",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -5946,6 +9017,10 @@
 {
 "id": "philippe-leger",
 "role": "Chroniqueur"
+},
+{
+"id": "philippe-cantin",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -5960,8 +9035,360 @@
 "url": "https://omny.fm/shows/la-chronique-politique/pluie-dannonces-de-la-caq-avantage-indu-ou-campagne-bas-bruit",
 "participants": [
 {
+"id": "philippe-cantin",
+"role": "Animation"
+},
+{
 "id": "philippe-leger",
 "role": "Chroniqueur"
+}
+],
+"predictions": 0
+},
+{
+"video_id": "k2Q3pBMfqm4",
+"titre": "Le roi Charles III à Washington : Azeb Wolde-Giorghis et Valérie Beaudoin en discutent à 24•60",
+"media": "Radio-Canada Info",
+"emission": "",
+"date": "2026-04-29",
+"duree_min": 21,
+"url": "https://www.youtube.com/watch?v=k2Q3pBMfqm4",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "_lkVlfh2tfE",
+"titre": "Mise à jour économique du Canada : l'avis de l'économiste Sébastien Mc Mahon",
+"media": "Radio-Canada Info",
+"emission": "",
+"date": "2026-04-29",
+"duree_min": 5,
+"url": "https://www.youtube.com/watch?v=_lkVlfh2tfE",
+"participants": [
+{
+"id": "sebastien-mcmahon",
+"role": "Invité"
+},
+{
+"id": "patrice-roy",
+"role": "Animation"
+}
+],
+"predictions": 0
+},
+{
+"video_id": "LBUUc8qb_J0",
+"titre": "Formation des travailleurs : « On va aller chercher notre part », insiste Fréchette",
+"media": "Radio-Canada Info",
+"emission": "",
+"date": "2026-04-29",
+"duree_min": 22,
+"url": "https://www.youtube.com/watch?v=LBUUc8qb_J0",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "9Dpbbd3Anvo",
+"titre": "Les partisans des Sabres de Buffalo sauvent l’hymne canadien",
+"media": "Radio-Canada Info",
+"emission": "Mordus de politique",
+"date": "2026-04-29",
+"duree_min": 6,
+"url": "https://www.youtube.com/watch?v=9Dpbbd3Anvo",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "2zUZ-VPyH7Q",
+"titre": "Détroit d’Ormuz bloqué : menace de crise alimentaire",
+"media": "Radio-Canada Info",
+"emission": "Sur le terrain",
+"date": "2026-04-29",
+"duree_min": 7,
+"url": "https://www.youtube.com/watch?v=2zUZ-VPyH7Q",
+"participants": [],
+"predictions": 0
+},
+{
+"video_id": "qkGeXoM3A9A",
+"titre": "Christine Fréchette à Washington : l'avis de Martine Hébert, Julie White et Véronique Proulx",
+"media": "Radio-Canada Info",
+"emission": "24•60",
+"date": "2026-04-28",
+"duree_min": 11,
+"url": "https://www.youtube.com/watch?v=qkGeXoM3A9A",
+"participants": [
+{
+"id": "julie-white",
+"role": "Panelliste"
+},
+{
+"id": "veronique-proulx",
+"role": "Panelliste"
+},
+{
+"id": "martine-hebert",
+"role": "Panelliste"
+}
+],
+"predictions": 0
+},
+{
+"video_id": "oE57lWrDXuo",
+"titre": "Mise à jour économique : un déficit moins important que prévu",
+"media": "Radio-Canada Info",
+"emission": "",
+"date": "2026-04-28",
+"duree_min": 18,
+"url": "https://www.youtube.com/watch?v=oE57lWrDXuo",
+"participants": [
+{
+"id": "helene-buzzetti",
+"role": "Panelliste"
+},
+{
+"id": "charles-milliard",
+"role": "Extrait"
+},
+{
+"id": "alec-castonguay",
+"role": "Panelliste"
+},
+{
+"id": "paul-st-pierre-plamondon",
+"role": "Extrait"
+},
+{
+"id": "patrice-roy",
+"role": "Animation"
+},
+{
+"id": "michel-david",
+"role": "Panelliste"
+},
+{
+"id": "yves-francois-blanchet",
+"role": "Extrait"
+}
+],
+"predictions": 0
+},
+{
+"video_id": "mwzhPrFxw6Y",
+"titre": "L’opposition à Québec vit-elle dans l’ombre de Christine Fréchette?",
+"media": "Radio-Canada Info",
+"emission": "Mordus de politique",
+"date": "2026-04-28",
+"duree_min": 10,
+"url": "https://www.youtube.com/watch?v=mwzhPrFxw6Y",
+"participants": [
+{
+"id": "charles-milliard",
+"role": "Extrait"
+},
+{
+"id": "dimitri-soudas",
+"role": "Chroniqueur"
+},
+{
+"id": "sebastien-bovet",
+"role": "Animation"
+},
+{
+"id": "jean-francois-lisee",
+"role": "Chroniqueur"
+}
+],
+"predictions": 0
+},
+{
+"video_id": "gNUo6f7wSvA",
+"titre": "Un an depuis l’élection de Mark Carney : quoi en retenir?",
+"media": "Radio-Canada Info",
+"emission": "Zone Info",
+"date": "2026-04-28",
+"duree_min": 12,
+"url": "https://www.youtube.com/watch?v=gNUo6f7wSvA",
+"participants": [
+{
+"id": "maika-sondarjee",
+"role": "Panelliste"
+},
+{
+"id": "mark-carney",
+"role": "Extrait"
+},
+{
+"id": "alain-rayes",
+"role": "Panelliste"
+}
+],
+"predictions": 0
+},
+{
+"video_id": "MZCfjfKSE6w",
+"titre": "Fonds souverain : « Est-ce qu’on en a vraiment besoin ? » dit un économiste",
+"media": "Radio-Canada Info",
+"emission": "Zone économie",
+"date": "2026-04-28",
+"duree_min": 8,
+"url": "https://www.youtube.com/watch?v=MZCfjfKSE6w",
+"participants": [
+{
+"id": "louis-levesque",
+"role": "Invité"
+},
+{
+"id": "gerald-fillion",
+"role": "Animation"
+}
+],
+"predictions": 0
+},
+{
+"video_id": "9AM8A02ugGo",
+"titre": "Vladimir Poutine et la guerre contre l'Iran : entrevue avec l'expert Justin Massie",
+"media": "Radio-Canada Info",
+"emission": "Première ligne",
+"date": "2026-04-28",
+"duree_min": 5,
+"url": "https://www.youtube.com/watch?v=9AM8A02ugGo",
+"participants": [
+{
+"id": "justin-massie",
+"role": "Invité"
+},
+{
+"id": "catherine-gauthier",
+"role": "Animation"
+}
+],
+"predictions": 0
+},
+{
+"video_id": "rBod_wefKZ4",
+"titre": "Fonds souverain du Canada : l'avis d'Hélène Buzzetti, Chantal Hébert et Paul Journet",
+"media": "Radio-Canada Info",
+"emission": "",
+"date": "2026-04-27",
+"duree_min": 23,
+"url": "https://www.youtube.com/watch?v=rBod_wefKZ4",
+"participants": [
+{
+"id": "alexandre-boulerice",
+"role": "Extrait"
+},
+{
+"id": "pierre-poilievre",
+"role": "Extrait"
+},
+{
+"id": "christine-frechette",
+"role": "Extrait"
+},
+{
+"id": "helene-buzzetti",
+"role": "Chroniqueur"
+},
+{
+"id": "chantal-hebert",
+"role": "Chroniqueur"
+},
+{
+"id": "paul-journet",
+"role": "Chroniqueur"
+}
+],
+"predictions": 0
+},
+{
+"video_id": "crMKARH0X5s",
+"titre": "Réseaux sociaux et agents d’IA : le Manitoba veut interdire l’accès aux jeunes",
+"media": "Radio-Canada Info",
+"emission": "Zone Info",
+"date": "2026-04-27",
+"duree_min": 10,
+"url": "https://www.youtube.com/watch?v=crMKARH0X5s",
+"participants": [
+{
+"id": "juliette-straet",
+"role": "Journaliste"
+},
+{
+"id": "tasha-kheiriddin",
+"role": "Chroniqueur"
+},
+{
+"id": "patrick-mathieu",
+"role": "Invité"
+},
+{
+"id": "jacques-letourneau",
+"role": "Chroniqueur"
+}
+],
+"predictions": 0
+},
+{
+"video_id": "KfE_cV6Kdqs",
+"titre": "Christine Fréchette à Washington : peut-elle faire des gains pour le Québec?",
+"media": "Radio-Canada Info",
+"emission": "Mordus de politique",
+"date": "2026-04-27",
+"duree_min": 9,
+"url": "https://www.youtube.com/watch?v=KfE_cV6Kdqs",
+"participants": [
+{
+"id": "michelle-courchesne",
+"role": "Panelliste"
+},
+{
+"id": "sebastien-bovet",
+"role": "Animation"
+},
+{
+"id": "jean-francois-lisee",
+"role": "Panelliste"
+},
+{
+"id": "dimitri-soudas",
+"role": "Panelliste"
+}
+],
+"predictions": 0
+},
+{
+"video_id": "JdwMgmk3IYo",
+"titre": "La retraite « assurée » n’est pas gratuite, prévient Pierre-Yves McSween",
+"media": "Radio-Canada Info",
+"emission": "Première ligne",
+"date": "2026-04-27",
+"duree_min": 6,
+"url": "https://www.youtube.com/watch?v=JdwMgmk3IYo",
+"participants": [
+{
+"id": "pierre-yves-mcsween",
+"role": "Chroniqueur"
+},
+{
+"id": "catherine-gauthier",
+"role": "Animation"
+}
+],
+"predictions": 0
+},
+{
+"video_id": "4t2h0DzfI80",
+"titre": "Tirs lors d’un gala à Washington : la sécurité de Donald Trump est-elle suffisante?",
+"media": "Radio-Canada Info",
+"emission": "",
+"date": "2026-04-26",
+"duree_min": 7,
+"url": "https://www.youtube.com/watch?v=4t2h0DzfI80",
+"participants": [
+{
+"id": "rafael-jacob",
+"role": "Invité"
 }
 ],
 "predictions": 0
@@ -5991,6 +9418,66 @@
 "predictions": 0
 },
 {
+"video_id": "dQUftKmj1ks",
+"titre": "Guerre contre l'Iran : Washington envoie ses négociateurs au Pakistan",
+"media": "Radio-Canada Info",
+"emission": "",
+"date": "2026-04-24",
+"duree_min": 19,
+"url": "https://www.youtube.com/watch?v=dQUftKmj1ks",
+"participants": [
+{
+"id": "caroline-levit",
+"role": "Extrait"
+},
+{
+"id": "valerie-beaudoin",
+"role": "Panelliste"
+},
+{
+"id": "rafael-jacob",
+"role": "Panelliste"
+},
+{
+"id": "sebastien-bovet",
+"role": "Animation"
+},
+{
+"id": "michel-c-auger",
+"role": "Chroniqueur"
+},
+{
+"id": "donald-trump",
+"role": "Extrait"
+}
+],
+"predictions": 0
+},
+{
+"video_id": "QpRKw_R7WNA",
+"titre": "Tchernobyl, 40 ans plus tard : la peur du nucléaire est-elle derrière nous? Reportage et entrevue",
+"media": "Radio-Canada Info",
+"emission": "",
+"date": "2026-04-24",
+"duree_min": 10,
+"url": "https://www.youtube.com/watch?v=QpRKw_R7WNA",
+"participants": [
+{
+"id": "olivier-bachand",
+"role": "Journaliste"
+},
+{
+"id": "jean-marc-carpentier",
+"role": "Invité"
+},
+{
+"id": "francois-bouleau",
+"role": "Animation"
+}
+],
+"predictions": 0
+},
+{
 "video_id": "8JTlTBuwSE4",
 "titre": "Poursuite de 600 000 $ : l'ex-conjointe d'un hockeyeur veut être compensée",
 "media": "Radio-Canada Info",
@@ -6006,6 +9493,22 @@
 {
 "id": "pascal-robidas",
 "role": "Animation"
+}
+],
+"predictions": 0
+},
+{
+"video_id": "4spUfiiIFH4",
+"titre": "Pourquoi la bourse touche des records alors que la confiance chute?",
+"media": "Radio-Canada Info",
+"emission": "Zone économie",
+"date": "2026-04-24",
+"duree_min": 7,
+"url": "https://www.youtube.com/watch?v=4spUfiiIFH4",
+"participants": [
+{
+"id": "simon-plante",
+"role": "Invité"
 }
 ],
 "predictions": 0
@@ -16022,28 +19525,38 @@
 }
 ],
 "personnes": {
+"adil-haroud": "Adil Haroud",
 "agnes-levallois": "Agnès Levallois",
 "alain-crete": "Alain Crête",
 "alain-franquin": "Alain Franquin",
 "alain-rayes": "Alain Rayes",
 "alain-therrien": "Alain Therrien",
 "alan-carter": "Alan Carter",
+"alan-desousa": "Alan DeSousa",
+"alberto-nunez-feijo": "Alberto Núñez Feijo",
 "alec-castonguay": "Alec Castonguay",
+"alex-carignan": "Alex Carignan",
+"alexandre-boulerice": "Alexandre Boulerice",
 "alexandre-couture-gagnon": "Alexandre Couture-Gagnon",
 "alexandre-gascon": "Alexandre Gascon",
+"alexandre-rollet": "Alexandre Rollet",
 "alexandre-soubliere": "Alexandre Soublière",
+"alexis-de-lancer": "Alexis De Lancer",
 "alexis-levrier": "Alexis Lévrier",
 "amelie-bois": "Amélie Bois",
 "amelie-desmarais": "Amélie Desmarais",
 "andre-fortin": "André Fortin",
 "andre-gagne": "André Gagné",
+"andre-morin": "André Morin",
 "anne-julie-asselin": "Anne-Julie Asselin",
 "anne-marie-dussault": "Anne-Marie Dussault",
+"antoine-vezina": "Antoine Vézina",
 "antonine-yaccarini": "Antonine Yaccarini",
 "arthur-silve": "Arthur Silve",
 "azeb-wolde-giorghis": "Azeb Wolde-Giorghis",
 "benjamin-netanyahou": "Benjamin Netanyahou",
 "benoit-charette": "Benoit Charette",
+"benoit-chartier": "Benoît Chartier",
 "benoit-dutrisac": "Benoît Dutrisac",
 "benoit-hardy-chartrand": "Benoît Hardy-Chartrand",
 "bernard-drinville": "Bernard Drinville",
@@ -16052,30 +19565,44 @@
 "bruce-w-johnston": "Bruce W. Johnston",
 "bruno-guglielminetti": "Bruno Guglielminetti",
 "bruno-marchand": "Bruno Marchand",
+"benedicte-lebel": "Bénédicte Lebel",
+"camille-lefebvre": "Camille Lefebvre",
 "camille-marquis-bissonnette": "Camille Marquis Bissonnette",
 "carl-bouchard": "Carl Bouchard",
+"carl-marchand": "Carl Marchand",
+"carolee-chartry": "Carolee Chartry",
+"caroline-brown": "Caroline Brown",
+"caroline-levit": "Caroline Lévit",
 "caroline-simard": "Caroline Simard",
+"catherine-beauchamp": "Catherine Beauchamp",
 "catherine-brisson": "Catherine Brisson",
 "catherine-dupont-gagnon": "Catherine Dupont-Gagnon",
 "catherine-fournier": "Catherine Fournier",
 "catherine-gauthier": "Catherine Gauthier",
 "catherine-gentilcourt": "Catherine Gentilcourt",
 "catherine-loubier": "Catherine Loubier",
+"catherine-lussier": "Catherine Lussier",
 "catherine-moreau": "Catherine Moreau",
 "chantal-hebert": "Chantal Hébert",
 "chantal-rivest": "Chantal Rivest",
+"chantal-soucy": "Chantal Soucy",
+"chantal-vezina": "Chantal Vézina",
 "charles-milliard": "Charles Milliard",
 "charles-tisseyre": "Charles Tisseyre",
 "charles-philippe-david": "Charles-Philippe David",
 "christian-dufour": "Christian Dufour",
+"christian-larouche": "Christian Larouche",
 "christian-latreille": "Christian Latreille",
 "christine-frechette": "Christine Fréchette",
+"christine-roy": "Christine Roy",
 "christine-st-pierre": "Christine St-Pierre",
 "chuck-schumer": "Chuck Schumer",
 "claire-gomes": "Claire Gomes",
 "clara-poissant-lesperance": "Clara Poissant-Lespérance",
 "claude-gravel": "Claude Gravel",
+"claude-legault": "Claude Legault",
 "claude-pinard": "Claude Pinard",
+"claudia-beaudin": "Claudia Beaudin",
 "claudine-bourbonnais": "Claudine Bourbonnais",
 "claudine-thibaudeau": "Claudine Thibaudeau",
 "clement-gignac": "Clément Gignac",
@@ -16084,97 +19611,148 @@
 "celine-bilodeau": "Céline Bilodeau",
 "celine-galipeau": "Céline Galipeau",
 "celine-guadupo": "Céline Guadupo",
+"celine-lamy": "Céline Lamy",
 "damien-chevallier": "Damien Chevallier",
+"danick-martineau": "Danick Martineau",
 "daniel-renaud": "Daniel Renaud",
 "daniel-thibeault": "Daniel Thibeault",
 "danielle-smith": "Danielle Smith",
+"danny-st-pierre": "Danny St-Pierre",
+"david-goudreault": "David Goudreault",
 "david-heurtel": "David Heurtel",
 "david-morin": "David Morin",
 "david-proulx": "David Proulx",
 "david-shane": "David Shane",
+"daye-diallo": "Daye Diallo",
 "denis-charbit": "Denis Charbit",
 "denis-coderre": "Denis Coderre",
+"denise-robert": "Denise Robert",
 "diane-berard": "Diane Bérard",
 "dimitri-soudas": "Dimitri Soudas",
+"dominic-gagnon": "Dominic Gagnon",
 "dominic-leblanc": "Dominic LeBlanc",
+"dominique-brisson": "Dominique Brisson",
 "dominique-rouleau": "Dominique Rouleau",
 "dominique-trinquand": "Dominique Trinquand",
 "dominique-de-villepin": "Dominique de Villepin",
+"donald-proulx": "Donald Proulx",
 "donald-trump": "Donald Trump",
 "doug-ford": "Doug Ford",
+"dr-martin-laliberte": "Dr. Martin Laliberté",
 "elisabeth-gosselin-malo": "Elisabeth Gosselin-Malo",
+"elizabeth-warren": "Elizabeth Warren",
 "elon-musk": "Elon Musk",
+"emmanuel-latraverse": "Emmanuelle Latraverse",
 "emmanuelle-parent": "Emmanuelle Parent",
 "emna-braham": "Emna Braham",
 "ericka-alneus": "Ericka Alneus",
+"eugenie-levis": "Eugénie Lévis",
+"fadi-daguerre": "Fadi Daguerre",
+"fadoua-lapierre": "Fadoua Lapierre",
+"fady-dagher": "Fady Dagher",
 "fannie-lafontaine": "Fannie Lafontaine",
 "fannie-olivier": "Fannie Olivier",
 "farnell-morisset": "Farnell Morisset",
 "fernando-belton": "Fernando Belton",
 "ferry-de-kerckhove": "Ferry de Kerckhove",
+"florence-brouillard": "Florence Brouillard",
 "france-isabelle-langlois": "France-Isabelle Langlois",
+"francine-laplante": "Francine Laplante",
 "francis-coats": "Francis Coats",
 "francis-langlois": "Francis Langlois",
 "franck-galland": "Franck Galland",
+"francois-bouleau": "François Bouleau",
 "francois-brousseau": "François Brousseau",
+"francois-fabianek": "François Fabianek",
 "francois-furstenberg": "François Furstenberg",
 "francois-gariepy": "François Gariépy",
 "francois-lambert": "François Lambert",
 "francois-larochelle": "François Larochelle",
 "francois-legault": "François Legault",
+"francois-renaud": "François Renaud",
 "francois-david-bernier": "François-David Bernier",
 "francoise-boivin": "Françoise Boivin",
+"fred-bastien": "Fred Bastien",
 "fred-demers": "Fred Demers",
 "frederikke-ingemann": "Frederikke Ingemann",
 "frederic-boily": "Frédéric Boily",
 "frederic-berard": "Frédéric Bérard",
+"frederic-labelle": "Frédéric Labelle",
 "frederic-lasserre": "Frédéric Lasserre",
 "frederic-merand": "Frédéric Mérand",
 "frederic-pelletier": "Frédéric Pelletier",
 "frederick-gagnon": "Frédérick Gagnon",
+"gabriel-nadeau-dubois": "Gabriel Nadeau-Dubois",
+"gabrielle-gadouri": "Gabrielle Gadouri",
 "gabrielle-gauthier-veillette": "Gabrielle Gauthier-Veillette",
 "garret-martin": "Garret Martin",
+"genevieve-campos": "Geneviève Campos",
+"genevieve-charbonneau": "Geneviève Charbonneau",
+"genevieve-dubois": "Geneviève Dubois",
 "genevieve-dufour": "Geneviève Dufour",
 "genevieve-garon": "Geneviève Garon",
+"genevieve-pettersen": "Geneviève Pettersen",
 "genevieve-tellier": "Geneviève Tellier",
 "gilles-duceppe": "Gilles Duceppe",
 "gilles-rivard": "Gilles Rivard",
 "gino-chouinard": "Gino Chouinard",
+"gino-schwinner": "Gino Schwinner",
 "giuliano-da-empoli": "Giuliano da Empoli",
 "guillaume-ancel": "Guillaume Ancel",
 "guillaume-bourgault-cote": "Guillaume Bourgault-Côté",
 "guillaume-clich-rivard": "Guillaume Clich-Rivard",
+"guillaume-mathieu": "Guillaume Mathieu",
+"guillaume-pineault": "Guillaume Pineault",
+"guillaume-rousseau": "Guillaume Rousseau",
 "guy-saint-jacques": "Guy Saint-Jacques",
 "guylaine-bachand": "Guylaine Bachand",
 "gerald-fillion": "Gérald Fillion",
+"henry-arnaud": "HENRY ARNAUD",
 "hadrien-parizeau": "Hadrien Parizeau",
 "hanieh-ziaei": "Hanieh Ziaei",
+"herve-doucet": "Hervé Doucet",
 "hillary-clinton": "Hillary Clinton",
 "howard-lotnick": "Howard Lotnick",
 "helene-buzzetti": "Hélène Buzzetti",
+"helene-laurendeau": "Hélène Laurendeau",
 "isabelle-richer": "Isabelle Richer",
 "jacques-letourneau": "Jacques Létourneau",
 "jacques-roy": "Jacques Roy",
 "jamil-jivani": "Jamil Jivani",
 "janic-tremblay": "Janic Tremblay",
+"jason-arthur": "Jason Arthur",
 "jean-charest": "Jean Charest",
 "jean-daudelin": "Jean Daudelin",
 "jean-levesque": "Jean Lévesque",
 "jean-nolet": "Jean Nolet",
+"jean-pellerin": "Jean Pellerin",
 "jean-daniel-senat": "Jean-Daniel Sénat",
+"jean-denis-garon": "Jean-Denis Garon",
+"jean-francois-biron": "Jean-François Biron",
+"jean-francois-chicoine": "Jean-François Chicoine",
+"jean-francois-degagne": "Jean-François Degagné",
 "jean-francois-garchad": "Jean-François Garchad",
 "jean-francois-lisee": "Jean-François Lisée",
 "jean-francois-lepine": "Jean-François Lépine",
+"jean-francois-nadeau": "Jean-François Nadeau",
+"jean-jacques-conaboun": "Jean-Jacques Conaboun",
+"jean-joseph-conde": "Jean-Joseph Condé",
+"jean-luc-brassard": "Jean-Luc Brassard",
+"jean-marc-carpentier": "Jean-Marc Carpentier",
 "jean-marc-leger": "Jean-Marc Léger",
 "jean-michel-leprince": "Jean-Michel Leprince",
 "jean-pascal-van-ypersele": "Jean-Pascal Van Ypersele",
 "jean-patrick-balleux": "Jean-Patrick Balleux",
 "jean-philippe-decarie-mathieu": "Jean-Philippe Décarie-Mathieu",
 "jean-philippe-meloche": "Jean-Philippe Meloche",
+"jean-philippe-robillard": "Jean-Philippe Robillard",
+"jean-sebastien-bernatchez": "Jean-Sébastien Bernatchez",
 "jean-sebastien-trepanier": "Jean-Sébastien Trépanier",
 "jeremy-hansen": "Jeremy Hansen",
 "jerome-powell": "Jerome Powell",
+"jessica-harnois": "Jessica Harnois",
 "jocelyn-coulon": "Jocelyn Coulon",
+"joe-ortona": "Joe Ortona",
 "joe-rogan": "Joe Rogan",
 "joey-saputo": "Joey Saputo",
 "john-gradek": "John Gradek",
@@ -16186,66 +19764,119 @@
 "josee-legault": "Josée Legault",
 "joel-arsenault": "Joël Arsenault",
 "joel-lightbound": "Joël Lightbound",
+"joel-monze": "Joël Monzé",
+"joel-mosey": "Joël Mosey",
+"joel-etienne": "Joël Étienne",
 "joel-denis-bellavance": "Joël-Denis Bellavance",
+"julie-bourdon": "Julie Bourdon",
 "julie-drolet": "Julie Drolet",
 "julie-marceau": "Julie Marceau",
+"julie-miville-dechene": "Julie Miville-Dechêne",
+"julie-white": "Julie White",
+"julie-jasmine-boudreau": "Julie-Jasmine Boudreau",
+"julie-valerie-brousseau": "Julie-Valérie Brousseau",
 "julien-cavanagh": "Julien Cavanagh",
 "julien-tourreille": "Julien Tourreille",
+"juliette-straet": "Juliette Straet",
 "justin-lawaree": "Justin Lawarée",
 "justin-massie": "Justin Massie",
 "jeremie-bergeron": "Jérémie Bergeron",
+"jeremie-rainville": "Jérémie Rainville",
 "karim-jerbi": "Karim Jerbi",
 "karima-brikh": "Karima Brikh",
 "karine-giguere": "Karine Giguère",
 "karl-belanger": "Karl Bélanger",
 "karl-weiss": "Karl Weiss",
+"kathleen-legault": "Kathleen Legault",
 "katia-gagnon": "Katia Gagnon",
 "kevan-gafaiti": "Kevan Gafaïti",
+"kevin-crane-desmarais": "Kevin Crane-Desmarais",
+"kevin-gagnon": "Kevin Gagnon",
 "kit-starmer": "Kit Starmer",
 "kristina-michaud": "Kristina Michaud",
+"laura-comeau": "Laura Comeau",
 "laurence-martin": "Laurence Martin",
+"laurent-paquin": "Laurent Paquin",
 "lauri-idlout": "Lauri Idlout",
+"laurie-beaudonnet": "Laurie Beaudonnet",
 "lawrence-david": "Lawrence David",
 "lise-villeneuve": "Lise Villeneuve",
 "liza-frulla": "Liza Frulla",
+"lola-vallejo": "Lola Vallejo",
 "louis-aucoin": "Louis Aucoin",
 "louis-blouin": "Louis Blouin",
+"louis-garneau": "Louis Garneau",
+"louis-lacroix": "Louis Lacroix",
+"louis-levesque": "Louis Lévesque",
+"louis-philippe-aube": "Louis-Philippe Aubé",
 "louis-philippe-lampron": "Louis-Philippe Lampron",
 "louis-philippe-ouimet": "Louis-Philippe Ouimet",
 "louise-arbour": "Louise Arbour",
 "louise-blais": "Louise Blais",
 "luc-de-garie": "Luc De Garie",
+"luc-ferrandez": "Luc Ferrandez",
+"luc-godbout": "Luc Godbout",
+"luca-cianciulli": "Luca Cianciulli",
 "mahnaz-shirali": "Mahnaz Shirali",
 "marc-boudreau": "Marc Boudreau",
+"marc-brunet": "Marc Brunet",
 "marc-laurendeau": "Marc Laurendeau",
 "marc-tanguay": "Marc Tanguay",
+"marc-whiteman": "Marc Whiteman",
+"marc-andre-dard": "Marc-André Dard",
+"marc-andre-dowd": "Marc-André Dowd",
 "marc-andre-viau": "Marc-André Viau",
 "marc-olivier-fortin": "Marc-Olivier Fortin",
 "marcel-savard": "Marcel Savard",
 "marco-laverdiere": "Marco Laverdière",
+"marguerite-blais": "Marguerite Blais",
+"mariana-mazza": "Mariana Mazza",
+"marie-christine-bergeron": "Marie-Christine Bergeron",
+"marie-claude-sarrazin": "Marie-Claude Sarrazin",
+"marie-claude-savard": "Marie-Claude Savard",
+"marie-josee-helie": "Marie-Josée Hélie",
 "marie-josee-turcotte": "Marie-Josée Turcotte",
 "marie-karlynn-laflamme": "Marie-Karlynn Laflamme",
 "marie-louise-arsenault": "Marie-Louise Arsenault",
+"marie-michel-borduet": "Marie-Michel Borduet",
+"marie-michelle-bordua": "Marie-Michelle Bordua",
 "marie-michele-limoges": "Marie-Michèle Limoges",
 "marie-michele-sioui": "Marie-Michèle Sioui",
+"marie-eve-fournier": "Marie-Ève Fournier",
+"marie-eve-goyer": "Marie-Ève Goyer",
+"marie-eve-tremblay": "Marie-Ève Tremblay",
 "marilyn-gladu": "Marilyn Gladu",
+"marine-le-pen": "Marine Le Pen",
 "mark-carney": "Mark Carney",
+"martin-descarreaux": "Martin Descarreaux",
 "martin-leclerc": "Martin Leclerc",
+"martin-lesage": "Martin Lesage",
+"martin-mcguire": "Martin McGuire",
+"martin-saint-louis": "Martin Saint-Louis",
+"martine-gosselin": "Martine Gosselin",
 "martine-hebert": "Martine Hébert",
 "marwah-rizqy": "Marwah Rizqy",
+"marysol-canuel": "Marysol Canuel",
+"mathieu-belhumeur": "Mathieu Belhumeur",
 "mathieu-bock-cote": "Mathieu Bock-Côté",
 "mathieu-boivin": "Mathieu Boivin",
 "mathieu-dufour": "Mathieu Dufour",
 "mathieu-gohier": "Mathieu Gohier",
 "mathieu-taschereau-dumouchel": "Mathieu Taschereau-Dumouchel",
 "maxime-houde": "Maxime Houde",
+"maxime-laliberte": "Maxime Laliberté",
 "maxime-langlois": "Maxime Langlois",
+"maxime-michaud": "Maxime Michaud",
+"maxime-st-hilaire": "Maxime St-Hilaire",
 "maika-sondarjee": "Maïka Sondarjee",
+"megane-perry-melancon": "Megane Perry Mélançon",
 "mehran-ebrahimi": "Mehran Ebrahimi",
 "meryam-smires": "Meryam Smires",
 "meryem-abouamal": "Meryem Abouamal",
 "michael-fortier": "Michael Fortier",
 "michael-rousseau": "Michael Rousseau",
+"michael-vadnais": "Michael Vadnais",
+"michel-bergeron": "Michel Bergeron",
 "michel-c-auger": "Michel C. Auger",
 "michel-david": "Michel David",
 "michel-fayad": "Michel Fayad",
@@ -16255,30 +19886,46 @@
 "mikaa-blugeon-mered": "Mikaa Blugeon-Méred",
 "miloud-chennoufi": "Miloud Chennoufi",
 "minh-tri-truong": "Minh-Tri Truong",
+"miriam-morissette": "Miriam Morissette",
 "monique-clesca": "Monique Clesca",
+"myriam-desourdis": "Myriam Desourdis",
 "melania-trump": "Mélania Trump",
+"melanie-bergeron": "Mélanie Bergeron",
+"melanie-hubert": "Mélanie Hubert",
 "melanie-joly": "Mélanie Joly",
 "nada-boumeftah": "Nada Boumeftah",
 "nada-raphael": "Nada Raphaël",
+"nancy-audet": "Nancy Audet",
 "nathalie-normandeau": "Nathalie Normandeau",
 "nathalie-ouellet": "Nathalie Ouellet",
 "nicolas-bouzou": "Nicolas Bouzou",
 "nicolas-duvernois": "Nicolas Duvernois",
+"nicolas-girard": "Nicolas Girard",
 "nicolas-marceau": "Nicolas Marceau",
 "nicolas-ryan": "Nicolas Ryan",
 "nicole-bacharan": "Nicole Bacharan",
+"nima-machouf": "Nimâ Machouf",
+"olivier-bachand": "Olivier Bachand",
 "olivier-bourque": "Olivier Bourque",
+"olivier-hernandez": "Olivier Hernandez",
+"olivier-pellerin": "Olivier Pellerin",
 "olivier-piton": "Olivier Piton",
+"patrick-senecal": "PATRICK SÉNÉCAL",
 "partisans-vox-pop": "Partisans (vox pop)",
 "pascal-boniface": "Pascal Boniface",
 "pascal-paradis": "Pascal Paradis",
 "pascal-robidas": "Pascal Robidas",
 "pascale-dery": "Pascale Déry",
+"patrice-lecuyer": "Patrice Lecuyer",
 "patrice-roy": "Patrice Roy",
 "patrick-gonzalez": "Patrick Gonzalez",
+"patrick-huard": "Patrick Huard",
 "patrick-lagace": "Patrick Lagacé",
 "patrick-masbourian": "Patrick Masbourian",
+"patrick-mathieu": "Patrick Mathieu",
+"patrick-renaud": "Patrick Renaud",
 "patrick-taillon": "Patrick Taillon",
+"paul-arcand": "Paul Arcand",
 "paul-gogo": "Paul Gogo",
 "paul-journet": "Paul Journet",
 "paul-st-pierre-plamondon": "Paul St-Pierre Plamondon",
@@ -16288,16 +19935,22 @@
 "pete-hegseth": "Pete Hegseth",
 "philippe-cantin": "Philippe Cantin",
 "philippe-j-fournier": "Philippe J. Fournier",
+"philippe-lampron": "Philippe Lampron",
 "philippe-leger": "Philippe Léger",
 "philippe-rheault": "Philippe Rheault",
+"philippe-trudel": "Philippe Trudel",
 "pierre-gince": "Pierre Gince",
 "pierre-houde": "Pierre Houde",
+"pierre-j-dalphond": "Pierre J. Dalphond",
+"pierre-lavoie": "Pierre Lavoie",
 "pierre-martin": "Pierre Martin",
 "pierre-pahlavi": "Pierre Pahlavi",
 "pierre-poilievre": "Pierre Poilievre",
 "pierre-rainville": "Pierre Rainville",
 "pierre-tabah": "Pierre Tabah",
+"pierre-alexandre-aube": "Pierre-Alexandre Aubé",
 "pierre-benoit-gauthier": "Pierre-Benoît Gauthier",
+"pierre-luc-belrose": "Pierre-Luc Belrose",
 "pierre-olivier-pineau": "Pierre-Olivier Pineau",
 "pierre-yves-bourduas": "Pierre-Yves Bourduas",
 "pierre-yves-mcsween": "Pierre-Yves McSween",
@@ -16307,11 +19960,15 @@
 "raphael-bouvier-auclair": "Raphaël Bouvier-Auclair",
 "raphael-clement": "Raphaël Clément",
 "rashad-antonius": "Rashad Antonius",
+"ravy-por": "Ravy Por",
 "ray-lalonde": "Ray Lalonde",
 "raymond-bachand": "Raymond Bachand",
 "raymond-chretien": "Raymond Chrétien",
+"renaud-labrecque": "Renaud Labrecque",
+"rene-arseneault": "René Arseneault",
 "rene-levesque": "René Lévesque",
 "rene-verret": "René Verret",
+"richard-hetu": "Richard Hétu",
 "richard-ouellet": "Richard Ouellet",
 "richard-werly": "Richard Werly",
 "robert-lamontagne": "Robert Lamontagne",
@@ -16319,31 +19976,44 @@
 "rosemary-barton": "Rosemary Barton",
 "roxanne-cloutier-peace": "Roxanne Cloutier-Peace",
 "ruba-gazal": "Ruba Gazal",
+"rejeanne-prud-homme": "Réjeanne Prud'homme",
 "remi-bourget": "Rémi Bourget",
 "remi-rabasa-lhoret": "Rémi Rabasa-Lhoret",
 "remi-villemure": "Rémi Villemure",
 "remy-trudel": "Rémy Trudel",
+"sabrina-ferguson": "Sabrina Ferguson",
 "salim-idrissi": "Salim Idrissi",
 "sandy-lachapelle": "Sandy Lachapelle",
 "sarah-mclachlan": "Sarah McLachlan",
 "siavosh-ghazi": "Siavosh Ghazi",
 "simon-jolin-barrette": "Simon Jolin-Barrette",
+"simon-legault": "Simon Legault",
 "simon-plante": "Simon Plante",
 "sonny-scarfone": "Sonny Scarfone",
 "sophie-langlois": "Sophie Langlois",
 "soraya-martinez-ferrada": "Soraya Martinez Ferrada",
 "stephen-dreyfuss": "Stephen Dreyfuss",
 "steven-mackinnon": "Steven MacKinnon",
+"stephane-boyer": "Stéphane Boyer",
 "stephane-dion": "Stéphane Dion",
+"stephane-gamache": "Stéphane Gamache",
+"stephane-paquette": "Stéphane Paquette",
 "stephane-roussel": "Stéphane Roussel",
+"stephanie-dupuis": "Stéphanie Dupuis",
+"suzy-roy": "Suzy Roy",
 "sylvain-audette": "Sylvain Audette",
+"sylvain-bouchard": "Sylvain Bouchard",
+"sylvain-charlebois": "Sylvain Charlebois",
 "sylvain-levesque": "Sylvain Lévesque",
+"sylvie-demers": "Sylvie Demers",
 "sebastien-bovet": "Sébastien Bovet",
 "sebastien-mcmahon": "Sébastien McMahon",
+"tommy-gagne-dube": "TOMMY GAGNÉ-DUBÉ",
 "tasha-kheiriddin": "Tasha Kheiriddin",
 "thierry-breton": "Thierry Breton",
 "thomas-juneau": "Thomas Juneau",
 "theodore-doucet": "Théodore Doucet",
+"therese-guillemette": "Thérèse Guillemette",
 "tim-kaine": "Tim Kaine",
 "timothy-naftali": "Timothy Naftali",
 "todd-blanche": "Todd Blanche",
@@ -16351,11 +20021,17 @@
 "valerie-beaudoin": "Valérie Beaudoin",
 "valerie-gaudreau": "Valérie Gaudreau",
 "valerie-lapointe-gagnon": "Valérie Lapointe-Gagnon",
+"valerie-leboeuf": "Valérie Leboeuf",
+"vincent-champagne": "Vincent Champagne",
 "vincent-hugeux": "Vincent Hugeux",
+"vincent-larouche": "Vincent Larouche",
+"veronique-cloutier": "Véronique Cloutier",
 "veronique-darveau": "Véronique Darveau",
 "veronique-hivon": "Véronique Hivon",
+"veronique-merand": "Véronique Mérand",
 "veronique-prince": "Véronique Prince",
 "veronique-proulx": "Véronique Proulx",
+"veronique-yvon": "Véronique Yvon",
 "wab-kinew": "Wab Kinew",
 "xavier-savard-fournier": "Xavier Savard-Fournier",
 "xavier-tytelman": "Xavier Tytelman",
@@ -16363,14 +20039,20 @@
 "yann-roche": "Yann Roche",
 "yann-simon": "Yann Simon",
 "youcef-ghellache": "Youcef Ghellache",
+"younes-el-moustir": "Younes El Moustir",
 "yvan-cliche": "Yvan Cliche",
 "yves-malo": "Yves Malo",
+"yves-poirier": "Yves Poirier",
 "yves-francois-blanchet": "Yves-François Blanchet",
 "zohran-mamdani": "Zohran Mamdani",
 "edith-drouin": "Édith Drouin",
+"edith-perreault": "Édith Perreault",
+"eliane-scofield-lamarche": "Éliane Scofield Lamarche",
 "emile-asselin": "Émile Asselin",
 "emilie-foster": "Émilie Foster",
+"emilie-mathieu": "Émilie Mathieu",
 "emilie-nicolas": "Émilie Nicolas",
+"eric-blais": "Éric Blais",
 "eric-duhaime": "Éric Duhaime",
 "eric-girard": "Éric Girard",
 "eric-sauve": "Éric Sauvé",
@@ -16378,7 +20060,7 @@
 "etienne-leblanc": "Étienne Leblanc"
 },
 "metadata": {
-"updated_at": "2026-12-11T11:00:10+00:00",
+"updated_at": "2026-12-12T16:30:58+00:00",
 "source_label": "Fabric · lakehouse youtube (Silver) et ref_predictometre"
 }
 }
