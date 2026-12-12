@@ -84,8 +84,8 @@
 "type_prediction": "Qualitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0005",
@@ -142,8 +142,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0007",
@@ -171,8 +171,8 @@
 "type_prediction": "Qualitative",
 "date_debut_fenetre": "2026-09-01",
 "date_fin_fenetre": "2026-09-30",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0009",
@@ -200,8 +200,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "2026-01-08",
 "date_fin_fenetre": "2028-12-31",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0012",
@@ -374,8 +374,8 @@
 "type_prediction": "Qualitative",
 "date_debut_fenetre": "2026-03-01",
 "date_fin_fenetre": "2026-04-30",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0022",
@@ -403,8 +403,8 @@
 "type_prediction": "Qualitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0024",
@@ -461,8 +461,8 @@
 "type_prediction": "Qualitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0028",
@@ -577,8 +577,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0032",
@@ -608,35 +608,6 @@
 "date_fin_fenetre": "",
 "date_modification": "2026-12-09",
 "verification": "Vérifiée"
-},
-{
-"prediction_id": "PRED-0033",
-"source_id": "SRC-U8Bx0UHHx60",
-"intervenant_id": "tasha-kheiriddin",
-"media_id": "rcinfo",
-"date_prediction": "2026-01-22",
-"prediction_originale": "Il va gagner, j'imagine, une deuxième fois et peut-être une majorité.",
-"prediction_normalisee": "Donald Trump gagnera une deuxième fois l'élection présidentielle aux États-Unis (horizon non précisé).",
-"sujet": "Politique étrangère et géopolitique",
-"territoire_prediction": "États-Unis",
-"categorie_geographique": "États-Unis",
-"date_echeance": "",
-"type_echeance": "Non précisée",
-"condition_declenchement": "",
-"critere_verification": "Résultats officiels de l'élection présidentielle américaine rapportés par les autorités électorales et les grands médias internationaux.",
-"metrique": "",
-"seuil_prevu": "",
-"unite": "",
-"probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
-"statut_publication": "Brouillon",
-"note_contexte": "Proposition IA, dite en ondes par Tasha Kheiriddin · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=U8Bx0UHHx60&t=232s",
-"attribution_verifiee": "Non",
-"type_prediction": "Qualitative",
-"date_debut_fenetre": "",
-"date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
 },
 {
 "prediction_id": "PRED-0034",
@@ -693,8 +664,8 @@
 "type_prediction": "Qualitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0036",
@@ -813,35 +784,6 @@
 "verification": "Vérifiée"
 },
 {
-"prediction_id": "PRED-0042",
-"source_id": "SRC-h7MjTNwqR3k",
-"intervenant_id": "olivier-piton",
-"media_id": "rcinfo",
-"date_prediction": "2026-01-28",
-"prediction_originale": "il y a environ, on parle de 1500 à 2000 plaignants potentiels",
-"prediction_normalisee": "Si la plaignante remportait le procès à Los Angeles, environ 1500 à 2000 plaignants déposeraient des poursuites contre les grandes plateformes aux États-Unis.",
-"sujet": "Justice et droit",
-"territoire_prediction": "États-Unis",
-"categorie_geographique": "États-Unis",
-"date_echeance": "",
-"type_echeance": "Non précisée",
-"condition_declenchement": "si la plaignante remportait le procès à Los Angeles",
-"critere_verification": "Vérifier les dépôts publics de plaintes fédérales ou d'État aux États-Unis et compter le nombre de plaignants déposant des actions liées aux mêmes faits.",
-"metrique": "nombre de plaignants déposant une plainte",
-"seuil_prevu": "1500",
-"unite": "plaignants",
-"probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
-"statut_publication": "Brouillon",
-"note_contexte": "Proposition IA, dite en ondes par Olivier Piton · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=h7MjTNwqR3k&t=460s",
-"attribution_verifiee": "Non",
-"type_prediction": "Quantitative",
-"date_debut_fenetre": "",
-"date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
-},
-{
 "prediction_id": "PRED-0044",
 "source_id": "SRC-KcDmoZPX7NI",
 "intervenant_id": "frederic-boily",
@@ -896,8 +838,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0046",
@@ -925,8 +867,8 @@
 "type_prediction": "Qualitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0047",
@@ -1012,8 +954,8 @@
 "type_prediction": "Quantitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0050",
@@ -1099,8 +1041,8 @@
 "type_prediction": "Qualitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0053",
@@ -1128,8 +1070,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "2026-02-03",
 "date_fin_fenetre": "2026-04-03",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0054",
@@ -1188,35 +1130,6 @@
 "date_fin_fenetre": "",
 "date_modification": "2026-12-09",
 "verification": "Vérifiée"
-},
-{
-"prediction_id": "PRED-0057",
-"source_id": "SRC-XU1TM7jNFG0",
-"intervenant_id": "nada-boumeftah",
-"media_id": "rcinfo",
-"date_prediction": "2026-02-04",
-"prediction_originale": "qui amènera à des développements.",
-"prediction_normalisee": "Si des accusations sont déposées dans ce dossier, des débats judiciaires auront lieu en cour criminelle et cela conduira à des développements juridiques au Canada.",
-"sujet": "Justice et droit",
-"territoire_prediction": "Canada",
-"categorie_geographique": "Canada",
-"date_echeance": "",
-"type_echeance": "Événement",
-"condition_declenchement": "si des accusations sont déposées",
-"critere_verification": "Consultation des dossiers publics des tribunaux canadiens et des comptes rendus judiciaires pour vérifier la tenue de débats en cour criminelle et l'apparition de développements juridiques liés à ces affaires.",
-"metrique": "",
-"seuil_prevu": "",
-"unite": "",
-"probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
-"statut_publication": "Brouillon",
-"note_contexte": "Proposition IA, dite en ondes par Nada Boumeftah · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=XU1TM7jNFG0&t=180s",
-"attribution_verifiee": "Non",
-"type_prediction": "Binaire",
-"date_debut_fenetre": "",
-"date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
 },
 {
 "prediction_id": "PRED-0058",
@@ -1360,8 +1273,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0066",
@@ -1389,8 +1302,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0067",
@@ -1447,37 +1360,8 @@
 "type_prediction": "Qualitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
-},
-{
-"prediction_id": "PRED-0069",
-"source_id": "SRC-z-xjMZR5sII",
-"intervenant_id": "thomas-juneau",
-"media_id": "rcinfo",
-"date_prediction": "2026-02-18",
-"prediction_originale": "il pourrait très simplement lancer une attaque à petite ou grande échelle.",
-"prediction_normalisee": "Le président Donald Trump lancera une attaque contre l'Iran d'ici 2026-03-18 si, selon lui, les négociations n'avancent pas comme il le souhaite.",
-"sujet": "Politique étrangère et géopolitique",
-"territoire_prediction": "Iran",
-"categorie_geographique": "Iran",
-"date_echeance": "2026-03-18",
-"type_echeance": "Fenêtre",
-"condition_declenchement": "si le président considère que les négociations n'avancent pas comme il le souhaite",
-"critere_verification": "Des annonces officielles ou des comptes rendus médiatiques faisant état d'une attaque militaire des États-Unis contre des cibles en Iran pendant la fenêtre indiquée.",
-"metrique": "",
-"seuil_prevu": "",
-"unite": "",
-"probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
-"statut_publication": "Brouillon",
-"note_contexte": "Proposition IA, dite en ondes par Thomas Juneau · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=z-xjMZR5sII&t=190s",
-"attribution_verifiee": "Non",
-"type_prediction": "Binaire",
-"date_debut_fenetre": "2026-02-18",
-"date_fin_fenetre": "2026-03-18",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0070",
@@ -1563,8 +1447,8 @@
 "type_prediction": "Qualitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0073",
@@ -1592,8 +1476,8 @@
 "type_prediction": "Qualitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0074",
@@ -1621,8 +1505,8 @@
 "type_prediction": "Qualitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0075",
@@ -1795,8 +1679,8 @@
 "type_prediction": "Quantitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0085",
@@ -1853,8 +1737,8 @@
 "type_prediction": "Qualitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0087",
@@ -1882,8 +1766,8 @@
 "type_prediction": "Qualitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0088",
@@ -1911,8 +1795,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0089",
@@ -1940,8 +1824,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0090",
@@ -2027,8 +1911,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "2026-03-03",
 "date_fin_fenetre": "2026-03-06",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0093",
@@ -2056,8 +1940,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0094",
@@ -2143,8 +2027,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0097",
@@ -2172,8 +2056,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "2026-03-03",
 "date_fin_fenetre": "2076-03-03",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0098",
@@ -2317,8 +2201,8 @@
 "type_prediction": "Qualitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0104",
@@ -2433,8 +2317,8 @@
 "type_prediction": "Qualitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0108",
@@ -2462,8 +2346,8 @@
 "type_prediction": "Qualitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0112",
@@ -2520,8 +2404,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0114",
@@ -2636,8 +2520,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0118",
@@ -2665,8 +2549,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0120",
@@ -2752,8 +2636,8 @@
 "type_prediction": "Qualitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0126",
@@ -2810,8 +2694,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0129",
@@ -2868,8 +2752,8 @@
 "type_prediction": "Qualitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0131",
@@ -2897,8 +2781,8 @@
 "type_prediction": "Qualitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0132",
@@ -3071,8 +2955,8 @@
 "type_prediction": "Qualitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0139",
@@ -3100,8 +2984,8 @@
 "type_prediction": "Qualitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0142",
@@ -3158,8 +3042,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0144",
@@ -3216,8 +3100,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0146",
@@ -3245,8 +3129,8 @@
 "type_prediction": "Qualitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0147",
@@ -3274,8 +3158,8 @@
 "type_prediction": "Qualitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0148",
@@ -3303,8 +3187,8 @@
 "type_prediction": "Qualitative",
 "date_debut_fenetre": "2027-01-20",
 "date_fin_fenetre": "2029-01-20",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0149",
@@ -3361,8 +3245,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0151",
@@ -3419,8 +3303,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0154",
@@ -3448,8 +3332,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "2026-11-10",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0155",
@@ -3477,8 +3361,8 @@
 "type_prediction": "Qualitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0156",
@@ -3622,8 +3506,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "2027-01-03",
 "date_fin_fenetre": "2027-01-31",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0162",
@@ -3738,8 +3622,8 @@
 "type_prediction": "Qualitative",
 "date_debut_fenetre": "2031-11-18",
 "date_fin_fenetre": "2036-11-18",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0171",
@@ -3796,8 +3680,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "2026-11-19",
 "date_fin_fenetre": "2028-11-19",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0173",
@@ -3912,8 +3796,8 @@
 "type_prediction": "Qualitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0178",
@@ -3970,8 +3854,8 @@
 "type_prediction": "Qualitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0181",
@@ -4032,42 +3916,13 @@
 "verification": "Vérifiée"
 },
 {
-"prediction_id": "PRED-0183",
-"source_id": "SRC-di2FgemJRYI",
-"intervenant_id": "claude-pinard",
-"media_id": "",
-"date_prediction": "2026-11-25",
-"prediction_originale": "s'il fallait que je la prenne en 2029, l'année des élections, je la prendrais parce que c'est la bonne décision au bon moment.",
-"prediction_normalisee": "Si la décision de hausser les taxes devait être prise en 2029, Claude Pinard déclarera qu'il la prendrait à ce moment-là.",
-"sujet": "Politique québécoise",
-"territoire_prediction": "Montréal",
-"categorie_geographique": "Montréal",
-"date_echeance": "",
-"type_echeance": "Événement",
-"condition_declenchement": "si la décision devait être prise en 2029",
-"critere_verification": "Vérifier les archives publiques et annonces officielles de 2029 pour constater si Claude Pinard a pris ou déclaré qu'il aurait pris une décision équivalente concernant la hausse des taxes.",
-"metrique": "",
-"seuil_prevu": "",
-"unite": "",
-"probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
-"statut_publication": "Brouillon",
-"note_contexte": "Proposition IA, dite en ondes par Claude Pinard · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=di2FgemJRYI&t=326s",
-"attribution_verifiee": "Non",
-"type_prediction": "Binaire",
-"date_debut_fenetre": "",
-"date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
-},
-{
 "prediction_id": "PRED-0184",
 "source_id": "SRC-lEIwdaSFni8",
 "intervenant_id": "chantal-hebert",
 "media_id": "rcinfo",
 "date_prediction": "2026-11-25",
 "prediction_originale": "M. Carney va réapparaître aux communes aujourd'hui.",
-"prediction_normalisee": "Mark Carney will reappear in the House of Commons on 2026-11-25.",
+"prediction_normalisee": "Mark Carney réapparaîtra à la Chambre des communes le 2026-11-25.",
 "sujet": "Politique fédérale",
 "territoire_prediction": "Canada",
 "categorie_geographique": "Canada",
@@ -4086,8 +3941,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0185",
@@ -4119,35 +3974,6 @@
 "verification": "Vérifiée"
 },
 {
-"prediction_id": "PRED-0186",
-"source_id": "SRC-XrGQza5kxSc",
-"intervenant_id": "david-proulx",
-"media_id": "qub",
-"date_prediction": "2026-11-30",
-"prediction_originale": "Donc on va voir sa sortie en fin de semaine.",
-"prediction_normalisee": "Jasmine Sun (journaliste au New York Times) will lose her job by the end of the weekend following 2026-11-30.",
-"sujet": "Médias",
-"territoire_prediction": "États-Unis",
-"categorie_geographique": "États-Unis",
-"date_echeance": "2026-12-06",
-"type_echeance": "Fenêtre",
-"condition_declenchement": "",
-"critere_verification": "Annonce publique de licenciement ou de démission par le New York Times ou par Jasmine Sun publiée sur un média réputé d'ici la date de fin de la fenêtre.",
-"metrique": "",
-"seuil_prevu": "",
-"unite": "",
-"probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
-"statut_publication": "Brouillon",
-"note_contexte": "Proposition IA, dite en ondes par David Proulx · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=XrGQza5kxSc&t=267s",
-"attribution_verifiee": "Non",
-"type_prediction": "Binaire",
-"date_debut_fenetre": "2026-11-30",
-"date_fin_fenetre": "2026-12-06",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
-},
-{
 "prediction_id": "PRED-0187",
 "source_id": "SRC-lDxDgAvEYLU",
 "intervenant_id": "jean-michel-leprince",
@@ -4173,8 +3999,8 @@
 "type_prediction": "Qualitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0188",
@@ -4202,8 +4028,8 @@
 "type_prediction": "Qualitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0189",
@@ -4289,37 +4115,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "2026-01-15",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
-},
-{
-"prediction_id": "PRED-0192",
-"source_id": "SRC-zVMxSWQhBPo",
-"intervenant_id": "chantal-hebert",
-"media_id": "rcinfo",
-"date_prediction": "2026-01-19",
-"prediction_originale": "Mark Carney ne peut pas se retrouver sur la voie d'une collision avec Donald Trump",
-"prediction_normalisee": "Mark Carney se retrouvera en conflit avec Donald Trump sur la question du Groenland",
-"sujet": "Politique étrangère et géopolitique",
-"territoire_prediction": "Canada",
-"categorie_geographique": "Canada",
-"date_echeance": "",
-"type_echeance": "Non précisée",
-"condition_declenchement": "",
-"critere_verification": "déclarations officielles ou incidents diplomatiques entre le Canada et les États-Unis rapportés par les médias et communiqués gouvernementaux",
-"metrique": "",
-"seuil_prevu": "",
-"unite": "",
-"probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
-"statut_publication": "Brouillon",
-"note_contexte": "Proposition IA, dite en ondes par Chantal Hébert · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=zVMxSWQhBPo&t=137s",
-"attribution_verifiee": "Non",
-"type_prediction": "Qualitative",
-"date_debut_fenetre": "",
-"date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0196",
@@ -4376,8 +4173,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0201",
@@ -4434,8 +4231,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0203",
@@ -4521,8 +4318,8 @@
 "type_prediction": "Qualitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0207",
@@ -4550,8 +4347,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0208",
@@ -4579,8 +4376,8 @@
 "type_prediction": "Quantitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0209",
@@ -4608,37 +4405,8 @@
 "type_prediction": "Quantitative",
 "date_debut_fenetre": "2026-02-03",
 "date_fin_fenetre": "2026-04-03",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
-},
-{
-"prediction_id": "PRED-0210",
-"source_id": "SRC-XU1TM7jNFG0",
-"intervenant_id": "nada-boumeftah",
-"media_id": "rcinfo",
-"date_prediction": "2026-02-04",
-"prediction_originale": "Alors si ça prend le chemin, ça devrait aboutir à un résultat et peut-être même des débats judiciaires dans une salle criminelle qui amènera à des développements.",
-"prediction_normalisee": "Si des accusations pour achat de services sexuels sont déposées au Canada, cela devrait aboutir à des débats judiciaires en salle criminelle et conduire à des développements juridiques.",
-"sujet": "Justice et droit",
-"territoire_prediction": "Canada",
-"categorie_geographique": "Canada",
-"date_echeance": "",
-"type_echeance": "Non précisée",
-"condition_declenchement": "si des accusations sont déposées",
-"critere_verification": "comptes-rendus judiciaires, décisions de cours et archives judiciaires sur les affaires d'achat de services sexuels",
-"metrique": "",
-"seuil_prevu": "",
-"unite": "",
-"probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
-"statut_publication": "Brouillon",
-"note_contexte": "Proposition IA, dite en ondes par Nada Boumeftah · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=XU1TM7jNFG0&t=180s",
-"attribution_verifiee": "Non",
-"type_prediction": "Qualitative",
-"date_debut_fenetre": "",
-"date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0211",
@@ -4666,8 +4434,8 @@
 "type_prediction": "Qualitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0212",
@@ -4695,8 +4463,8 @@
 "type_prediction": "Qualitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0213",
@@ -4753,8 +4521,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0217",
@@ -4782,8 +4550,8 @@
 "type_prediction": "Qualitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0218",
@@ -4811,8 +4579,8 @@
 "type_prediction": "Qualitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0219",
@@ -4869,8 +4637,8 @@
 "type_prediction": "Qualitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0223",
@@ -4927,8 +4695,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0225",
@@ -4956,8 +4724,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0226",
@@ -5014,8 +4782,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0232",
@@ -5074,35 +4842,6 @@
 "date_fin_fenetre": "",
 "date_modification": "2026-12-09",
 "verification": "Vérifiée"
-},
-{
-"prediction_id": "PRED-0235",
-"source_id": "SRC-ZqFMlxXtgAs",
-"intervenant_id": "rafael-jacob",
-"media_id": "rcinfo",
-"date_prediction": "2026-11-13",
-"prediction_originale": "il va y avoir des enquêtes.",
-"prediction_normalisee": "Après que les démocrates prendront le contrôle des deux chambres du Congrès le 3 janvier 2027, les démocrates ouvriront des enquêtes sur l'administration Trump.",
-"sujet": "Politique étrangère et géopolitique",
-"territoire_prediction": "États-Unis",
-"categorie_geographique": "États-Unis",
-"date_echeance": "2027-01-03",
-"type_echeance": "Date précise",
-"condition_declenchement": "si les démocrates prennent le contrôle des deux chambres du Congrès",
-"critere_verification": "Ouverture d'enquêtes officielles documentées par les commissions du Congrès et les publications du Congrès des États-Unis",
-"metrique": "",
-"seuil_prevu": "",
-"unite": "",
-"probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
-"statut_publication": "Brouillon",
-"note_contexte": "Proposition IA, dite en ondes par Rafael Jacob · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=ZqFMlxXtgAs&t=94s",
-"attribution_verifiee": "Non",
-"type_prediction": "Binaire",
-"date_debut_fenetre": "",
-"date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
 },
 {
 "prediction_id": "PRED-0236",
@@ -5188,8 +4927,8 @@
 "type_prediction": "Qualitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0242",
@@ -5217,8 +4956,8 @@
 "type_prediction": "Qualitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-09",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0245",
@@ -5275,8 +5014,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "2026-09-01",
 "date_fin_fenetre": "2026-09-30",
-"date_modification": "2026-12-10",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0247",
@@ -5797,8 +5536,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-10",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0267",
@@ -6000,8 +5739,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-10",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0276",
@@ -6232,8 +5971,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-11",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0285",
@@ -6261,8 +6000,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-11",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0286",
@@ -6290,8 +6029,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-11",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0287",
@@ -6319,8 +6058,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-11",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0288",
@@ -6348,8 +6087,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-11",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0289",
@@ -6377,8 +6116,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-11",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0290",
@@ -6406,8 +6145,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-11",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0291",
@@ -6435,8 +6174,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "2026-03-19",
 "date_fin_fenetre": "2030-03-19",
-"date_modification": "2026-12-11",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0292",
@@ -6493,8 +6232,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-11",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0294",
@@ -6522,8 +6261,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-11",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0295",
@@ -6551,8 +6290,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-11",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0296",
@@ -6580,8 +6319,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-11",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0297",
@@ -6609,8 +6348,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-11",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0298",
@@ -6638,8 +6377,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-11",
-"verification": "À vérifier"
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0299",
@@ -6668,7 +6407,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-12",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0300",
@@ -6697,7 +6436,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-12",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0301",
@@ -6726,7 +6465,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-12",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0302",
@@ -6755,7 +6494,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-12",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0303",
@@ -6784,7 +6523,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-12",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0304",
@@ -6793,7 +6532,7 @@
 "media_id": "rcinfo",
 "date_prediction": "2026-03-31",
 "prediction_originale": "ça va être soit la CAQ de Christine Fréchette, soit la CAQ de Bernard Brinville.",
-"prediction_normalisee": "La CAQ sera dirigée par Christine Fréchette ou Bernard Brinville lors de l'élection générale québécoise de 2026.",
+"prediction_normalisee": "La CAQ sera dirigée par Christine Fréchette ou Bernard Drainville lors de l'élection générale québécoise de 2026.",
 "sujet": "Politique québécoise",
 "territoire_prediction": "Québec",
 "categorie_geographique": "Québec",
@@ -6813,7 +6552,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-12",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0305",
@@ -6842,7 +6581,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-12",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0306",
@@ -6871,7 +6610,1341 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-12",
+"verification": "Vérifiée"
+},
+{
+"prediction_id": "PRED-0307",
+"source_id": "SRC-6o-fp-sdNqc",
+"intervenant_id": "sebastien-bovet",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-02",
+"prediction_originale": "Donc, lui-même va prononcer un discours.",
+"prediction_normalisee": "François Legault prononcera un discours à l'Assemblée nationale du Québec demain.",
+"sujet": "Politique québécoise",
+"territoire_prediction": "Québec",
+"categorie_geographique": "Québec",
+"date_echeance": "2026-04-03",
+"type_echeance": "Date précise",
+"condition_declenchement": "",
+"critere_verification": "Journal des débats de l’Assemblée nationale du Québec ou couverture médiatique du 2026-04-03 confirmant le discours.",
+"metrique": "",
+"seuil_prevu": "",
+"unite": "",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Sébastien Bovet · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=6o-fp-sdNqc&t=868s",
+"attribution_verifiee": "Non",
+"type_prediction": "Binaire",
+"date_debut_fenetre": "",
+"date_fin_fenetre": "",
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
+},
+{
+"prediction_id": "PRED-0308",
+"source_id": "SRC-DP47OgYgL9g",
+"intervenant_id": "charles-philippe-david",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-02",
+"prediction_originale": "Le prix de la pompe à essence ne va pas du tout diminuer, au contraire, va augmenter encore, donc pour au moins deux, trois semaines.",
+"prediction_normalisee": "Le prix moyen de l’essence aux États-Unis augmentera pendant au moins deux à trois semaines à partir du 2026-04-02.",
+"sujet": "Économie",
+"territoire_prediction": "États-Unis",
+"categorie_geographique": "États-Unis",
+"date_echeance": "2026-04-23",
+"type_echeance": "Durée relative",
+"condition_declenchement": "",
+"critere_verification": "Comparer le prix moyen national de l’essence publié par l’EIA et constater une hausse continue pendant au moins deux semaines à partir du 2026-04-02.",
+"metrique": "",
+"seuil_prevu": "",
+"unite": "",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Charles-Philippe David · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=DP47OgYgL9g&t=90s",
+"attribution_verifiee": "Non",
+"type_prediction": "Binaire",
+"date_debut_fenetre": "2026-04-02",
+"date_fin_fenetre": "2026-04-23",
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
+},
+{
+"prediction_id": "PRED-0309",
+"source_id": "SRC-FvoV1dNZkFA",
+"intervenant_id": "yves-malo",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-05",
+"prediction_originale": "vont fort probablement rester libéraux.",
+"prediction_normalisee": "Le Parti libéral du Canada gagnera les élections partielles à Scarborough-Sud-Ouest et à University–Rosedale.",
+"sujet": "Politique fédérale",
+"territoire_prediction": "Canada",
+"categorie_geographique": "Canada",
+"date_echeance": "2027-04-05",
+"type_echeance": "Durée relative",
+"condition_declenchement": "",
+"critere_verification": "Résultats officiels d'Élections Canada pour les partielles de Scarborough–Sud-Ouest et University–Rosedale.",
+"metrique": "",
+"seuil_prevu": "",
+"unite": "",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Yves Malo · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=FvoV1dNZkFA&t=394s",
+"attribution_verifiee": "Non",
+"type_prediction": "Binaire",
+"date_debut_fenetre": "",
+"date_fin_fenetre": "",
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
+},
+{
+"prediction_id": "PRED-0310",
+"source_id": "SRC-2Ks8M_Prjow",
+"intervenant_id": "dimitri-soudas",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-08",
+"prediction_originale": "Non seulement il aura sa majorité, mais sa majorité maintenant devient de plus en plus confortable.",
+"prediction_normalisee": "Le Parti libéral du Canada aura une majorité à la Chambre des communes du Canada.",
+"sujet": "Politique fédérale",
+"territoire_prediction": "Canada",
+"categorie_geographique": "Canada",
+"date_echeance": "2027-04-08",
+"type_echeance": "Durée relative",
+"condition_declenchement": "",
+"critere_verification": "Vérifier si le Parti libéral du Canada détient une majorité des sièges à la Chambre des communes (Élections Canada) à l’échéance.",
+"metrique": "",
+"seuil_prevu": "",
+"unite": "",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Dimitri Soudas · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=2Ks8M_Prjow&t=4s",
+"attribution_verifiee": "Non",
+"type_prediction": "Binaire",
+"date_debut_fenetre": "",
+"date_fin_fenetre": "",
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
+},
+{
+"prediction_id": "PRED-0311",
+"source_id": "SRC-2Ks8M_Prjow",
+"intervenant_id": "francoise-boivin",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-08",
+"prediction_originale": "Radio-Canada peut annoncer à une heure, à midi 35, que Mark Carney sera à la tête d'un gouvernement majoritaire sans même risque de se tromper à ce moment-ci.",
+"prediction_normalisee": "Le gouvernement de Mark Carney sera majoritaire au Canada.",
+"sujet": "Politique fédérale",
+"territoire_prediction": "Canada",
+"categorie_geographique": "Canada",
+"date_echeance": "2027-04-08",
+"type_echeance": "Durée relative",
+"condition_declenchement": "",
+"critere_verification": "Composition officielle de la Chambre des communes: le gouvernement dirigé par Mark Carney détient une majorité de sièges.",
+"metrique": "",
+"seuil_prevu": "",
+"unite": "",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Françoise Boivin · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=2Ks8M_Prjow&t=190s",
+"attribution_verifiee": "Non",
+"type_prediction": "Binaire",
+"date_debut_fenetre": "",
+"date_fin_fenetre": "",
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
+},
+{
+"prediction_id": "PRED-0312",
+"source_id": "SRC-Tcnrj6x14_k",
+"intervenant_id": "robert-lamontagne",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-08",
+"prediction_originale": "Ils vont arriver à la Terre en vendredi.",
+"prediction_normalisee": "L’équipage d’Artemis II arrivera près de la Terre vendredi.",
+"sujet": "Autre",
+"territoire_prediction": "Monde",
+"categorie_geographique": "Monde",
+"date_echeance": "2026-04-10",
+"type_echeance": "Date précise",
+"condition_declenchement": "",
+"critere_verification": "Confirmer la date d’arrivée auprès des communiqués et mises à jour de mission de la NASA.",
+"metrique": "",
+"seuil_prevu": "",
+"unite": "",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Robert Lamontagne · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=Tcnrj6x14_k&t=268s",
+"attribution_verifiee": "Non",
+"type_prediction": "Binaire",
+"date_debut_fenetre": "",
+"date_fin_fenetre": "",
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
+},
+{
+"prediction_id": "PRED-0313",
+"source_id": "SRC-j_5yYSwJaaQ",
+"intervenant_id": "piotr-smolar",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-08",
+"prediction_originale": "ça me paraît absolument impossible que ce droit de passage soit instauré",
+"prediction_normalisee": "Le droit de passage universel pour les navires dans le détroit d’Hormuz ne sera pas instauré.",
+"sujet": "Politique étrangère et géopolitique",
+"territoire_prediction": "Détroit d’Hormuz",
+"categorie_geographique": "Détroit d’Hormuz",
+"date_echeance": "2027-04-08",
+"type_echeance": "Durée relative",
+"condition_declenchement": "",
+"critere_verification": "Vérifier d’ici 12 mois l’absence d’annonce officielle d’un péage universel obligatoire pour tous les navires au détroit d’Hormuz (communiqués iraniens/omanais, avis maritimes, AIEA/OMI, médias de référence).",
+"metrique": "",
+"seuil_prevu": "",
+"unite": "",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Piotr Smolar · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=j_5yYSwJaaQ&t=1321s",
+"attribution_verifiee": "Non",
+"type_prediction": "Binaire",
+"date_debut_fenetre": "",
+"date_fin_fenetre": "",
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
+},
+{
+"prediction_id": "PRED-0314",
+"source_id": "SRC-wzu-iKrXfBM",
+"intervenant_id": "guylaine-bachand",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-08",
+"prediction_originale": "Ça, ça va aller jusqu'à la Cour suprême s'il veut parler de ça.",
+"prediction_normalisee": "Si Gilbert Rozon conteste la constitutionnalité du nouvel article du Code civil du Québec en appel, le dossier ira jusqu'à la Cour suprême du Canada.",
+"sujet": "Justice et droit",
+"territoire_prediction": "Canada",
+"categorie_geographique": "Canada",
+"date_echeance": "2027-04-08",
+"type_echeance": "Durée relative",
+"condition_declenchement": "Si Gilbert Rozon soulève la question constitutionnelle du nouvel article du Code civil en appel.",
+"critere_verification": "Registre de la Cour suprême du Canada: dépôt et traitement d'un pourvoi ou d'une demande d'autorisation d'appel sur cette question dans le dossier civil Rozon.",
+"metrique": "",
+"seuil_prevu": "",
+"unite": "",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Guylaine Bachand · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=wzu-iKrXfBM&t=237s",
+"attribution_verifiee": "Non",
+"type_prediction": "Binaire",
+"date_debut_fenetre": "",
+"date_fin_fenetre": "",
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
+},
+{
+"prediction_id": "PRED-0315",
+"source_id": "SRC-9cTIaS7LHR0",
+"intervenant_id": "dimitri-soudas",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-09",
+"prediction_originale": "Mais non, ça n'arrivera pas.",
+"prediction_normalisee": "François Blanchet ne se joindra pas au gouvernement de Mark Carney au Canada.",
+"sujet": "Politique fédérale",
+"territoire_prediction": "Canada",
+"categorie_geographique": "Canada",
+"date_echeance": "2027-04-09",
+"type_echeance": "Durée relative",
+"condition_declenchement": "",
+"critere_verification": "Aucune annonce publique ou nomination officielle indiquant que François Blanchet se joint au gouvernement fédéral de Mark Carney d’ici l’échéance.",
+"metrique": "",
+"seuil_prevu": "",
+"unite": "",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Dimitri Soudas · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=9cTIaS7LHR0&t=89s",
+"attribution_verifiee": "Non",
+"type_prediction": "Binaire",
+"date_debut_fenetre": "",
+"date_fin_fenetre": "",
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
+},
+{
+"prediction_id": "PRED-0316",
+"source_id": "SRC-MdGLeqGhtWk",
+"intervenant_id": "emilie-nicolas",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-09",
+"prediction_originale": "d'ici lundi, on a un gouvernement majoritaire.",
+"prediction_normalisee": "Le gouvernement libéral de Mark Carney aura une majorité à la Chambre des communes d’ici lundi.",
+"sujet": "Politique fédérale",
+"territoire_prediction": "Canada",
+"categorie_geographique": "Canada",
+"date_echeance": "2026-04-13",
+"type_echeance": "Date précise",
+"condition_declenchement": "",
+"critere_verification": "Vérifier au 2026-04-13 si le PLC détient au moins 170 sièges selon Élections Canada ou la Chambre des communes.",
+"metrique": "",
+"seuil_prevu": "",
+"unite": "",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Émilie Nicolas · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=MdGLeqGhtWk&t=93s",
+"attribution_verifiee": "Non",
+"type_prediction": "Binaire",
+"date_debut_fenetre": "",
+"date_fin_fenetre": "",
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
+},
+{
+"prediction_id": "PRED-0317",
+"source_id": "SRC-MdGLeqGhtWk",
+"intervenant_id": "josee-legault",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-09",
+"prediction_originale": "Je ne pense pas qu'il va se rendre aux prochaines élections",
+"prediction_normalisee": "Pierre Poilievre ne sera pas chef du PCC aux prochaines élections fédérales canadiennes.",
+"sujet": "Politique fédérale",
+"territoire_prediction": "Canada",
+"categorie_geographique": "Canada",
+"date_echeance": "",
+"type_echeance": "Événement",
+"condition_declenchement": "",
+"critere_verification": "Vérifier si Pierre Poilievre est chef du PCC au déclenchement du prochain scrutin fédéral (site du PCC, avis officiels d’Élections Canada).",
+"metrique": "",
+"seuil_prevu": "",
+"unite": "",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Josée Legault · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=MdGLeqGhtWk&t=163s",
+"attribution_verifiee": "Non",
+"type_prediction": "Binaire",
+"date_debut_fenetre": "",
+"date_fin_fenetre": "",
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
+},
+{
+"prediction_id": "PRED-0318",
+"source_id": "SRC-MdGLeqGhtWk",
+"intervenant_id": "christian-dufour",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-09",
+"prediction_originale": "Et pour lui, il va avoir sa majorité de toute évidence sans avoir à déclencher une autre élection.",
+"prediction_normalisee": "Le Parti libéral du Canada obtiendra la majorité des sièges à la Chambre des communes sans déclencher une autre élection.",
+"sujet": "Politique fédérale",
+"territoire_prediction": "Canada",
+"categorie_geographique": "Canada",
+"date_echeance": "2027-04-09",
+"type_echeance": "Durée relative",
+"condition_declenchement": "",
+"critere_verification": "Vérifier, avant la prochaine dissolution de la Chambre, si le PLC atteint la majorité des sièges (≥170) sans élection générale; sources: site de la Chambre des communes et grands médias.",
+"metrique": "",
+"seuil_prevu": "",
+"unite": "",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Christian Dufour · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=MdGLeqGhtWk&t=268s",
+"attribution_verifiee": "Non",
+"type_prediction": "Binaire",
+"date_debut_fenetre": "",
+"date_fin_fenetre": "",
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
+},
+{
+"prediction_id": "PRED-0319",
+"source_id": "SRC-NYJgmi5FPcU",
+"intervenant_id": "robert-lamontagne",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-09",
+"prediction_originale": "elle va atteindre une vitesse de 40 000 km à l'heure lorsqu'elle va revenir sur Terre.",
+"prediction_normalisee": "La capsule Orion atteindra 40 000 km/h lors de son retour vers la Terre.",
+"sujet": "Autre",
+"territoire_prediction": "Terre",
+"categorie_geographique": "Terre",
+"date_echeance": "2027-04-09",
+"type_echeance": "Durée relative",
+"condition_declenchement": "",
+"critere_verification": "Données télémétriques de la NASA publiées pour Artemis II lors de la rentrée; la vitesse maximale rapportée sera comparée au seuil annoncé.",
+"metrique": "vitesse de la capsule Orion lors du retour",
+"seuil_prevu": "40000",
+"unite": "km/h",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Robert Lamontagne · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=NYJgmi5FPcU&t=1159s",
+"attribution_verifiee": "Non",
+"type_prediction": "Quantitative",
+"date_debut_fenetre": "",
+"date_fin_fenetre": "",
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
+},
+{
+"prediction_id": "PRED-0320",
+"source_id": "SRC-bFE9bsyY-_o",
+"intervenant_id": "louise-blais",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-09",
+"prediction_originale": "On ne va pas lever les sanctions, on ne va pas retourner en arrière.",
+"prediction_normalisee": "Les sanctions contre l’Iran ne seront pas levées.",
+"sujet": "Politique étrangère et géopolitique",
+"territoire_prediction": "Iran",
+"categorie_geographique": "Iran",
+"date_echeance": "2027-04-09",
+"type_echeance": "Durée relative",
+"condition_declenchement": "",
+"critere_verification": "Vérifier, 12 mois après le 2026-04-09, l’absence d’annonce officielle de levée de sanctions contre l’Iran par des gouvernements ou institutions multilatérales (États-Unis, UE, ONU).",
+"metrique": "",
+"seuil_prevu": "",
+"unite": "",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Louise Blais · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=bFE9bsyY-_o&t=591s",
+"attribution_verifiee": "Non",
+"type_prediction": "Binaire",
+"date_debut_fenetre": "",
+"date_fin_fenetre": "",
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
+},
+{
+"prediction_id": "PRED-0321",
+"source_id": "SRC-bFE9bsyY-_o",
+"intervenant_id": "thomas-juneau",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-09",
+"prediction_originale": "La population iranienne va revenir à la rue, j'ai aucun doute.",
+"prediction_normalisee": "La population iranienne reviendra manifester dans les rues en Iran.",
+"sujet": "Politique étrangère et géopolitique",
+"territoire_prediction": "Iran",
+"categorie_geographique": "Iran",
+"date_echeance": "2027-04-09",
+"type_echeance": "Durée relative",
+"condition_declenchement": "",
+"critere_verification": "Constater l’apparition de nouvelles manifestations en Iran rapportées par des sources d’information internationales reconnues avant l’échéance.",
+"metrique": "",
+"seuil_prevu": "",
+"unite": "",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Thomas Juneau · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=bFE9bsyY-_o&t=668s",
+"attribution_verifiee": "Non",
+"type_prediction": "Binaire",
+"date_debut_fenetre": "",
+"date_fin_fenetre": "",
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
+},
+{
+"prediction_id": "PRED-0322",
+"source_id": "SRC-8nZb6D-ZWCE",
+"intervenant_id": "michel-david",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-10",
+"prediction_originale": "M. Carney, il va l'avoir, sa majorité, au moment des partiels.",
+"prediction_normalisee": "Mark Carney obtiendra une majorité parlementaire lors des élections partielles du 2026-04-13 au Canada.",
+"sujet": "Politique fédérale",
+"territoire_prediction": "Canada",
+"categorie_geographique": "Canada",
+"date_echeance": "2026-04-13",
+"type_echeance": "Date précise",
+"condition_declenchement": "",
+"critere_verification": "Élections Canada confirmera que le PLC détient au moins 170 sièges après le dépouillement des partielles du 2026-04-13.",
+"metrique": "",
+"seuil_prevu": "",
+"unite": "",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Michel David · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=8nZb6D-ZWCE&t=128s",
+"attribution_verifiee": "Non",
+"type_prediction": "Binaire",
+"date_debut_fenetre": "",
+"date_fin_fenetre": "",
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
+},
+{
+"prediction_id": "PRED-0323",
+"source_id": "SRC-8nZb6D-ZWCE",
+"intervenant_id": "josee-legault",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-10",
+"prediction_originale": "je suis persuadée que M. Poiliev ne se rendra pas jusqu'aux prochaines élections.",
+"prediction_normalisee": "Pierre Poilievre ne restera pas chef du Parti conservateur du Canada jusqu'aux prochaines élections fédérales.",
+"sujet": "Politique fédérale",
+"territoire_prediction": "Canada",
+"categorie_geographique": "Canada",
+"date_echeance": "2029-10-15",
+"type_echeance": "Événement",
+"condition_declenchement": "",
+"critere_verification": "À la date des prochaines élections fédérales, vérifier si Pierre Poilievre est toujours chef du PCC (site du PCC, communiqués officiels ou médias nationaux).",
+"metrique": "",
+"seuil_prevu": "",
+"unite": "",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Josée Legault · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=8nZb6D-ZWCE&t=567s",
+"attribution_verifiee": "Non",
+"type_prediction": "Binaire",
+"date_debut_fenetre": "",
+"date_fin_fenetre": "",
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
+},
+{
+"prediction_id": "PRED-0324",
+"source_id": "SRC-8nZb6D-ZWCE",
+"intervenant_id": "michel-david",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-10",
+"prediction_originale": "Mais je pense qu'en bout de ligne, Mme Fréchette va l'emporter.",
+"prediction_normalisee": "Mme Fréchette remportera la chefferie de la CAQ lors du vote du 2026-04-12 au Québec.",
+"sujet": "Politique québécoise",
+"territoire_prediction": "Québec",
+"categorie_geographique": "Québec",
+"date_echeance": "2026-04-12",
+"type_echeance": "Date précise",
+"condition_declenchement": "",
+"critere_verification": "Annonce officielle du résultat de la course à la chefferie de la CAQ par le parti le 2026-04-12.",
+"metrique": "",
+"seuil_prevu": "",
+"unite": "",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Michel David · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=8nZb6D-ZWCE&t=735s",
+"attribution_verifiee": "Non",
+"type_prediction": "Qualitative",
+"date_debut_fenetre": "",
+"date_fin_fenetre": "",
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
+},
+{
+"prediction_id": "PRED-0325",
+"source_id": "SRC-A7IcLPEL3js",
+"intervenant_id": "alexandre-couture-gagnon",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-10",
+"prediction_originale": "Donc finalement, ça ne va pas être utilisé parce que le vice-président des États-Unis ne va jamais faire ça.",
+"prediction_normalisee": "Le 25e amendement ne sera pas utilisé pour écarter Donald Trump de ses fonctions aux États-Unis.",
+"sujet": "Politique étrangère et géopolitique",
+"territoire_prediction": "États-Unis",
+"categorie_geographique": "États-Unis",
+"date_echeance": "2027-04-10",
+"type_echeance": "Durée relative",
+"condition_declenchement": "",
+"critere_verification": "Vérifier l'absence d'invocation du 25e amendement visant Donald Trump et de transfert de pouvoirs au vice-président dans l'horizon, selon les communiqués officiels de la Maison-Blanche et médias de référence.",
+"metrique": "",
+"seuil_prevu": "",
+"unite": "",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Alexandre Couture-Gagnon · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=A7IcLPEL3js&t=76s",
+"attribution_verifiee": "Non",
+"type_prediction": "Binaire",
+"date_debut_fenetre": "",
+"date_fin_fenetre": "",
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
+},
+{
+"prediction_id": "PRED-0326",
+"source_id": "SRC-XD1Vy7mPDFs",
+"intervenant_id": "michelle-courchesne",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-10",
+"prediction_originale": "Absolument certain d'en gagner deux.",
+"prediction_normalisee": "Aux élections partielles fédérales du 2026-04-13, le Parti libéral du Canada gagnera au moins deux des trois sièges.",
+"sujet": "Politique fédérale",
+"territoire_prediction": "Canada",
+"categorie_geographique": "Canada",
+"date_echeance": "2026-04-13",
+"type_echeance": "Date précise",
+"condition_declenchement": "",
+"critere_verification": "Résultats officiels d’Élections Canada confirmant que le PLC remporte au moins deux des trois sièges en jeu le 2026-04-13.",
+"metrique": "sièges remportés par le PLC",
+"seuil_prevu": "2",
+"unite": "sièges",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Michelle Courchesne · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=XD1Vy7mPDFs&t=51s",
+"attribution_verifiee": "Non",
+"type_prediction": "Quantitative",
+"date_debut_fenetre": "",
+"date_fin_fenetre": "",
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
+},
+{
+"prediction_id": "PRED-0327",
+"source_id": "SRC-XD1Vy7mPDFs",
+"intervenant_id": "alain-therrien",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-10",
+"prediction_originale": "Je pense qu'elle va gagner.",
+"prediction_normalisee": "Mme Fréchette gagnera la course à la direction de la CAQ au Québec dimanche.",
+"sujet": "Politique québécoise",
+"territoire_prediction": "Québec",
+"categorie_geographique": "Québec",
+"date_echeance": "2026-04-12",
+"type_echeance": "Date précise",
+"condition_declenchement": "",
+"critere_verification": "Annonce officielle des résultats de la course à la direction de la CAQ le 2026-04-12.",
+"metrique": "",
+"seuil_prevu": "",
+"unite": "",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Alain Therrien · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=XD1Vy7mPDFs&t=1296s",
+"attribution_verifiee": "Non",
+"type_prediction": "Qualitative",
+"date_debut_fenetre": "",
+"date_fin_fenetre": "",
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
+},
+{
+"prediction_id": "PRED-0328",
+"source_id": "SRC-sOHHf2LDhmg",
+"intervenant_id": "antonine-yaccarini",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-10",
+"prediction_originale": "Je pense que moi, je mettrais un 75 % de chance du côté de Mme Fréchette, mais quand même un 25 % de chance du côté de M. Drinville pour vos paris à la maison.",
+"prediction_normalisee": "Christine Fréchette gagnera la chefferie de la CAQ dimanche.",
+"sujet": "Politique québécoise",
+"territoire_prediction": "Québec",
+"categorie_geographique": "Québec",
+"date_echeance": "2026-04-12",
+"type_echeance": "Date précise",
+"condition_declenchement": "",
+"critere_verification": "Annonce officielle des résultats de la chefferie par la CAQ le 2026-04-12; vérifier si Christine Fréchette est déclarée gagnante.",
+"metrique": "",
+"seuil_prevu": "",
+"unite": "",
+"probabilite_annoncee": "0.75",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Antonine Yaccarini · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=sOHHf2LDhmg&t=254s",
+"attribution_verifiee": "Non",
+"type_prediction": "Qualitative",
+"date_debut_fenetre": "",
+"date_fin_fenetre": "",
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
+},
+{
+"prediction_id": "PRED-0329",
+"source_id": "SRC-yl6W_KKOxHk",
+"intervenant_id": "rafael-jacob",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-10",
+"prediction_originale": "ça passera pas.",
+"prediction_normalisee": "Le 25e amendement ne sera pas appliqué avec succès pour démettre Donald Trump de ses fonctions aux États-Unis.",
+"sujet": "Justice et droit",
+"territoire_prediction": "États-Unis",
+"categorie_geographique": "États-Unis",
+"date_echeance": "2027-04-10",
+"type_echeance": "Durée relative",
+"condition_declenchement": "",
+"critere_verification": "Vérifier d’ici l’échéance qu’aucune procédure aboutie en vertu du 25e amendement n’a démis Donald Trump; sources: archives du Congrès américain et annonces officielles de la Maison-Blanche.",
+"metrique": "",
+"seuil_prevu": "",
+"unite": "",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Rafael Jacob · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=yl6W_KKOxHk&t=436s",
+"attribution_verifiee": "Non",
+"type_prediction": "Binaire",
+"date_debut_fenetre": "",
+"date_fin_fenetre": "",
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
+},
+{
+"prediction_id": "PRED-0330",
+"source_id": "SRC-yl6W_KKOxHk",
+"intervenant_id": "michel-c-auger",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-10",
+"prediction_originale": "Ça n'arrivera pas.",
+"prediction_normalisee": "Le 25e amendement ne sera pas appliqué pour démettre Donald Trump de ses fonctions aux États-Unis.",
+"sujet": "Politique fédérale",
+"territoire_prediction": "États-Unis",
+"categorie_geographique": "États-Unis",
+"date_echeance": "2027-04-10",
+"type_echeance": "Durée relative",
+"condition_declenchement": "",
+"critere_verification": "Vérifier d’ici 12 mois l’absence d’application du 25e amendement pour destituer Donald Trump dans les registres du Congrès, communiqués officiels et médias de référence.",
+"metrique": "",
+"seuil_prevu": "",
+"unite": "",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Michel C. Auger · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=yl6W_KKOxHk&t=587s",
+"attribution_verifiee": "Non",
+"type_prediction": "Binaire",
+"date_debut_fenetre": "",
+"date_fin_fenetre": "",
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
+},
+{
+"prediction_id": "PRED-0331",
+"source_id": "SRC-Aa83beuvkQg",
+"intervenant_id": "marie-michele-limoges",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-11",
+"prediction_originale": "9 minutes, ils devraient avoir touché cet océan.",
+"prediction_normalisee": "La capsule Orion amerrira dans l’océan Pacifique au large de San Diego dans 9 minutes.",
+"sujet": "Autre",
+"territoire_prediction": "États-Unis",
+"categorie_geographique": "États-Unis",
+"date_echeance": "",
+"type_echeance": "Durée relative",
+"condition_declenchement": "",
+"critere_verification": "Annonce et télémétrie de la NASA confirmant l’amerrissage environ 9 minutes après l’énoncé en direct.",
+"metrique": "",
+"seuil_prevu": "",
+"unite": "",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Marie-Michèle Limoges · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=Aa83beuvkQg&t=1743s",
+"attribution_verifiee": "Non",
+"type_prediction": "Binaire",
+"date_debut_fenetre": "",
+"date_fin_fenetre": "",
+"date_modification": "2026-12-12",
 "verification": "À vérifier"
+},
+{
+"prediction_id": "PRED-0332",
+"source_id": "SRC-UPFjDTvo6Zc",
+"intervenant_id": "charles-tisseyre",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-11",
+"prediction_originale": "En fait, ça va être une mission orbitale où on va tester les atterrisseurs.",
+"prediction_normalisee": "La mission Artemis prévue en 2028 sera une mission orbitale qui testera des atterrisseurs.",
+"sujet": "Autre",
+"territoire_prediction": "États-Unis",
+"categorie_geographique": "États-Unis",
+"date_echeance": "2028-12-31",
+"type_echeance": "Fin d'année",
+"condition_declenchement": "",
+"critere_verification": "Confirmer qu’en 2028 la mission Artemis menée par la NASA est orbitale et inclut des tests d’atterrisseurs dans la description officielle de la mission.",
+"metrique": "",
+"seuil_prevu": "",
+"unite": "",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Charles Tisseyre · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=UPFjDTvo6Zc&t=383s",
+"attribution_verifiee": "Non",
+"type_prediction": "Binaire",
+"date_debut_fenetre": "",
+"date_fin_fenetre": "",
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
+},
+{
+"prediction_id": "PRED-0333",
+"source_id": "SRC-UPFjDTvo6Zc",
+"intervenant_id": "charles-tisseyre",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-11",
+"prediction_originale": "le deuxième atterrissage se fera à l'unissage, se fera à la fin de 2028.",
+"prediction_normalisee": "Le deuxième atterrissage lunaire du programme Artemis aura lieu à la fin de 2028.",
+"sujet": "Autre",
+"territoire_prediction": "États-Unis",
+"categorie_geographique": "États-Unis",
+"date_echeance": "2028-12-31",
+"type_echeance": "Fin d'année",
+"condition_declenchement": "",
+"critere_verification": "Vérifier, d’ici le 31 décembre 2028, qu’un deuxième atterrissage lunaire Artemis a eu lieu selon les communiqués et le site de la NASA.",
+"metrique": "",
+"seuil_prevu": "",
+"unite": "",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Charles Tisseyre · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=UPFjDTvo6Zc&t=394s",
+"attribution_verifiee": "Non",
+"type_prediction": "Binaire",
+"date_debut_fenetre": "",
+"date_fin_fenetre": "",
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
+},
+{
+"prediction_id": "PRED-0334",
+"source_id": "SRC-pf5YR1iLJSk",
+"intervenant_id": "fred-demers",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-11",
+"prediction_originale": "Je pense qu'on va avoir encore une année qui va être entre 2 et 3 % de croissance économique aux États-Unis.",
+"prediction_normalisee": "La croissance du PIB réel des États-Unis sera comprise entre 2 % et 3 % en 2026.",
+"sujet": "Économie",
+"territoire_prediction": "États-Unis",
+"categorie_geographique": "États-Unis",
+"date_echeance": "2026-12-31",
+"type_echeance": "Fin d'année",
+"condition_declenchement": "",
+"critere_verification": "Bureau of Economic Analysis (BEA) : vérifier que la croissance annuelle réelle du PIB 2026 est ≥2 % et ≤3 %.",
+"metrique": "",
+"seuil_prevu": "",
+"unite": "",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Fred Demers · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=pf5YR1iLJSk&t=152s",
+"attribution_verifiee": "Non",
+"type_prediction": "Binaire",
+"date_debut_fenetre": "",
+"date_fin_fenetre": "",
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
+},
+{
+"prediction_id": "PRED-0335",
+"source_id": "SRC-pf5YR1iLJSk",
+"intervenant_id": "fred-demers",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-11",
+"prediction_originale": "Et je pense que ça va être des négociations difficiles qui vont ralentir malheureusement l'investissement des entreprises et potentiellement l'embauche aussi des entreprises.",
+"prediction_normalisee": "Les négociations de renégociation de l’ACEUM ralentiront l’investissement des entreprises au Canada et potentiellement l’embauche.",
+"sujet": "Économie",
+"territoire_prediction": "Canada",
+"categorie_geographique": "Canada",
+"date_echeance": "2027-04-11",
+"type_echeance": "Durée relative",
+"condition_declenchement": "",
+"critere_verification": "Banque du Canada et Statistique Canada : constater un ralentissement de l’investissement des entreprises et des embauches au Canada durant l’horizon retenu, lié à l’incertitude des négociations ACEUM.",
+"metrique": "",
+"seuil_prevu": "",
+"unite": "",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Fred Demers · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=pf5YR1iLJSk&t=279s",
+"attribution_verifiee": "Non",
+"type_prediction": "Binaire",
+"date_debut_fenetre": "",
+"date_fin_fenetre": "",
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
+},
+{
+"prediction_id": "PRED-0336",
+"source_id": "SRC-3bydc7KyJnA",
+"intervenant_id": "alec-castonguay",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-13",
+"prediction_originale": "Mais élection à court terme, non, je vois pas ça du tout.",
+"prediction_normalisee": "Le gouvernement libéral fédéral ne déclenchera pas d’élection générale à court terme au Canada.",
+"sujet": "Politique fédérale",
+"territoire_prediction": "Canada",
+"categorie_geographique": "Canada",
+"date_echeance": "2027-04-13",
+"type_echeance": "Durée relative",
+"condition_declenchement": "",
+"critere_verification": "Vérifier s'il y a eu déclenchement d'une élection générale fédérale dans les 12 mois suivant le 2026-04-13 (Élections Canada).",
+"metrique": "",
+"seuil_prevu": "",
+"unite": "",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Alec Castonguay · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=3bydc7KyJnA&t=649s",
+"attribution_verifiee": "Non",
+"type_prediction": "Binaire",
+"date_debut_fenetre": "",
+"date_fin_fenetre": "",
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
+},
+{
+"prediction_id": "PRED-0337",
+"source_id": "SRC-Y-KERp67xCY",
+"intervenant_id": "michelle-courchesne",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-13",
+"prediction_originale": "Et à mon avis, elle doit et elle va en prendre cette semaine.",
+"prediction_normalisee": "Christine Fréchette prendra des premières décisions cette semaine au Québec.",
+"sujet": "Politique québécoise",
+"territoire_prediction": "Québec",
+"categorie_geographique": "Québec",
+"date_echeance": "2026-04-19",
+"type_echeance": "Fenêtre",
+"condition_declenchement": "",
+"critere_verification": "Vérifier d'ici le 2026-04-19 s'il y a au moins une décision gouvernementale annoncée publiquement par Christine Fréchette comme première ministre (communiqués officiels du gouvernement du Québec, points de presse).",
+"metrique": "",
+"seuil_prevu": "",
+"unite": "",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Michelle Courchesne · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=Y-KERp67xCY&t=87s",
+"attribution_verifiee": "Non",
+"type_prediction": "Binaire",
+"date_debut_fenetre": "2026-04-13",
+"date_fin_fenetre": "2026-04-19",
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
+},
+{
+"prediction_id": "PRED-0338",
+"source_id": "SRC-xhFaAWNzKcY",
+"intervenant_id": "paul-journet",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-13",
+"prediction_originale": "Ça n'arrivera pas pour deux raisons.",
+"prediction_normalisee": "Le projet de loi constitutionnel envisagé par le gouvernement de la CAQ ne sera pas adopté à l’Assemblée nationale du Québec.",
+"sujet": "Indépendance et fédéralisme",
+"territoire_prediction": "Québec",
+"categorie_geographique": "Québec",
+"date_echeance": "2027-04-13",
+"type_echeance": "Durée relative",
+"condition_declenchement": "",
+"critere_verification": "Vérifier, dans la liste des lois adoptées par l’Assemblée nationale du Québec, l’absence d’une loi modifiant la Constitution du Québec proposée par le gouvernement pendant la période considérée.",
+"metrique": "",
+"seuil_prevu": "",
+"unite": "",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Paul Journet · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=xhFaAWNzKcY&t=355s",
+"attribution_verifiee": "Non",
+"type_prediction": "Binaire",
+"date_debut_fenetre": "",
+"date_fin_fenetre": "",
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
+},
+{
+"prediction_id": "PRED-0339",
+"source_id": "SRC-V7Krn53hB1s",
+"intervenant_id": "helene-buzzetti",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-15",
+"prediction_originale": "Il ne sera pas le chef conservateur à la prochaine élection.",
+"prediction_normalisee": "Pierre Poilievre ne sera pas le chef du Parti conservateur du Canada à la prochaine élection fédérale.",
+"sujet": "Politique fédérale",
+"territoire_prediction": "Canada",
+"categorie_geographique": "Canada",
+"date_echeance": "",
+"type_echeance": "Événement",
+"condition_declenchement": "",
+"critere_verification": "Vérifier l’identité du chef du PCC au déclenchement de la prochaine élection fédérale (site du PCC, Élections Canada).",
+"metrique": "",
+"seuil_prevu": "",
+"unite": "",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Hélène Buzzetti · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=V7Krn53hB1s&t=695s",
+"attribution_verifiee": "Non",
+"type_prediction": "Binaire",
+"date_debut_fenetre": "",
+"date_fin_fenetre": "",
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
+},
+{
+"prediction_id": "PRED-0340",
+"source_id": "SRC-Q0hZrXK6AP0",
+"intervenant_id": "alain-therrien",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-16",
+"prediction_originale": "Je dis pas traverser, mais minimumment qui vont tomber indépendants, qui vont quitter les conservateurs.",
+"prediction_normalisee": "Des députés conservateurs fédéraux du Québec deviendront indépendants.",
+"sujet": "Politique fédérale",
+"territoire_prediction": "Canada",
+"categorie_geographique": "Canada",
+"date_echeance": "2027-04-16",
+"type_echeance": "Durée relative",
+"condition_declenchement": "",
+"critere_verification": "Vérifier si au moins un député conservateur fédéral élu au Québec quitte le PCC pour siéger comme indépendant d’ici un an (site de la Chambre des communes, communiqués officiels).",
+"metrique": "",
+"seuil_prevu": "",
+"unite": "",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Alain Therrien · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=Q0hZrXK6AP0&t=1023s",
+"attribution_verifiee": "Non",
+"type_prediction": "Binaire",
+"date_debut_fenetre": "",
+"date_fin_fenetre": "",
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
+},
+{
+"prediction_id": "PRED-0341",
+"source_id": "SRC-ichsJH2W8ZI",
+"intervenant_id": "chantal-hebert",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-17",
+"prediction_originale": "Et le chef du Parti conservateur va être chef de l'opposition officielle pour les 36 prochains mois.",
+"prediction_normalisee": "Le chef du Parti conservateur du Canada restera chef de l'opposition officielle à la Chambre des communes du Canada pendant les 36 prochains mois à compter du 2026-04-17.",
+"sujet": "Politique fédérale",
+"territoire_prediction": "Canada",
+"categorie_geographique": "Canada",
+"date_echeance": "2029-04-17",
+"type_echeance": "Durée relative",
+"condition_declenchement": "",
+"critere_verification": "Vérifier la liste officielle des chefs de l'opposition de la Chambre des communes du Canada; il doit occuper le poste sans interruption du 2026-04-17 au 2029-04-17.",
+"metrique": "",
+"seuil_prevu": "",
+"unite": "",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Chantal Hébert · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=ichsJH2W8ZI&t=337s",
+"attribution_verifiee": "Non",
+"type_prediction": "Binaire",
+"date_debut_fenetre": "2026-04-17",
+"date_fin_fenetre": "2029-04-17",
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
+},
+{
+"prediction_id": "PRED-0342",
+"source_id": "SRC-iIr_WzjKjt8",
+"intervenant_id": "dimitri-soudas",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-20",
+"prediction_originale": "Milliard plie devant la communauté anglophone, il va être chef de l'opposition officielle au mois d'octobre.",
+"prediction_normalisee": "Si Charles Milliard plie devant la communauté anglophone, le Parti libéral du Québec formera l’opposition officielle en octobre 2026 au Québec.",
+"sujet": "Politique québécoise",
+"territoire_prediction": "Québec",
+"categorie_geographique": "Québec",
+"date_echeance": "2026-10-31",
+"type_echeance": "Fenêtre",
+"condition_declenchement": "Charles Milliard plie devant la communauté anglophone.",
+"critere_verification": "À l’issue des élections générales québécoises d’octobre 2026, vérifier sur Élections Québec si le PLQ est désigné opposition officielle (deuxième en sièges).",
+"metrique": "",
+"seuil_prevu": "",
+"unite": "",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Dimitri Soudas · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=iIr_WzjKjt8&t=509s",
+"attribution_verifiee": "Non",
+"type_prediction": "Binaire",
+"date_debut_fenetre": "2026-10-01",
+"date_fin_fenetre": "2026-10-31",
+"date_modification": "2026-12-12",
+"verification": "À vérifier"
+},
+{
+"prediction_id": "PRED-0343",
+"source_id": "SRC-BYCvJnrrBeo",
+"intervenant_id": "clement-gignac",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-21",
+"prediction_originale": "Oui,",
+"prediction_normalisee": "La Banque du Canada maintiendra probablement son taux directeur inchangé pour le reste de l’année 2026.",
+"sujet": "Économie",
+"territoire_prediction": "Canada",
+"categorie_geographique": "Canada",
+"date_echeance": "2026-12-31",
+"type_echeance": "Fin d'année",
+"condition_declenchement": "",
+"critere_verification": "Vérifier toutes les annonces de la Banque du Canada jusqu’au 2026-12-31 : le taux cible du financement à un jour demeure au même niveau qu’au 2026-04-21.",
+"metrique": "",
+"seuil_prevu": "",
+"unite": "",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Clément Gignac · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=BYCvJnrrBeo&t=308s",
+"attribution_verifiee": "Non",
+"type_prediction": "Binaire",
+"date_debut_fenetre": "",
+"date_fin_fenetre": "",
+"date_modification": "2026-12-12",
+"verification": "À vérifier"
+},
+{
+"prediction_id": "PRED-0344",
+"source_id": "SRC-BYCvJnrrBeo",
+"intervenant_id": "clement-gignac",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-21",
+"prediction_originale": "Là, le fédéral n'aura pas le choix, selon moi, d'avoir une politique fiscale très expansionniste, d'autoriser quand les entreprises investissent, qu'ils peuvent déduire 100 % de leurs investissements la première année.",
+"prediction_normalisee": "Si l’ACEUM est aboli et que des tarifs de 10 à 15 % sont imposés, le gouvernement du Canada autorisera l’amortissement fiscal à 100 % des investissements des entreprises la première année.",
+"sujet": "Économie",
+"territoire_prediction": "Canada",
+"categorie_geographique": "Canada",
+"date_echeance": "2027-04-21",
+"type_echeance": "Durée relative",
+"condition_declenchement": "Fin de l’ACEUM et imposition de tarifs de 10 à 15 %.",
+"critere_verification": "Dans les 12 mois suivant la fin de l’ACEUM avec tarifs de 10–15 %, existence d’une mesure fédérale permettant la déduction immédiate (100 %) des investissements des entreprises la première année (texte budgétaire ou loi).",
+"metrique": "",
+"seuil_prevu": "",
+"unite": "",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Clément Gignac · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=BYCvJnrrBeo&t=393s",
+"attribution_verifiee": "Non",
+"type_prediction": "Binaire",
+"date_debut_fenetre": "",
+"date_fin_fenetre": "",
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
+},
+{
+"prediction_id": "PRED-0345",
+"source_id": "SRC-hv2w7_WhwzI",
+"intervenant_id": "paul-journet",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-21",
+"prediction_originale": "j'ai de la difficulté à imaginer que Jean-François Roberge gardera ce ministère",
+"prediction_normalisee": "Jean-François Roberge ne conservera pas le ministère de l'Immigration lors de l'annonce du Conseil des ministres de Christine Fréchette.",
+"sujet": "Politique québécoise",
+"territoire_prediction": "Québec",
+"categorie_geographique": "Québec",
+"date_echeance": "",
+"type_echeance": "Événement",
+"condition_declenchement": "",
+"critere_verification": "Liste officielle du Conseil des ministres publiée par le gouvernement du Québec; vérifier si Jean-François Roberge y est ministre de l'Immigration.",
+"metrique": "",
+"seuil_prevu": "",
+"unite": "",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Paul Journet · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=hv2w7_WhwzI&t=58s",
+"attribution_verifiee": "Non",
+"type_prediction": "Binaire",
+"date_debut_fenetre": "",
+"date_fin_fenetre": "",
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
+},
+{
+"prediction_id": "PRED-0346",
+"source_id": "SRC-vWmnlunOsDs",
+"intervenant_id": "john-gradek",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-22",
+"prediction_originale": "L'Europe, l'Asie, maintenant, passent à travers une période où ils auront un manque de kérosène pour leurs avions d'ici quatre à six semaines.",
+"prediction_normalisee": "Il y aura un manque de kérosène pour les avions en Europe et en Asie d’ici quatre à six semaines.",
+"sujet": "Économie",
+"territoire_prediction": "Europe et Asie",
+"categorie_geographique": "Europe et Asie",
+"date_echeance": "2026-06-03",
+"type_echeance": "Fenêtre",
+"condition_declenchement": "",
+"critere_verification": "Annonces ou rapports d’autorités aéroportuaires et de compagnies aériennes en Europe et en Asie confirmant des pénuries de kérosène dans cette fenêtre temporelle.",
+"metrique": "",
+"seuil_prevu": "",
+"unite": "",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par John Gradek · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=vWmnlunOsDs&t=183s",
+"attribution_verifiee": "Non",
+"type_prediction": "Binaire",
+"date_debut_fenetre": "2026-04-22",
+"date_fin_fenetre": "2026-06-03",
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
+},
+{
+"prediction_id": "PRED-0347",
+"source_id": "SRC-EthJYOg58sI",
+"intervenant_id": "jean-charest",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-23",
+"prediction_originale": "il ne s'attendait pas à ce qu'on conclue une entente le 1er juillet prochain, puis c'est exactement ça que nous croyons du côté canadien.",
+"prediction_normalisee": "Aucun accord de révision de l’ACEUM ne sera conclu le 1er juillet 2026.",
+"sujet": "Politique étrangère et géopolitique",
+"territoire_prediction": "Canada-États-Unis",
+"categorie_geographique": "Canada-États-Unis",
+"date_echeance": "2026-07-01",
+"type_echeance": "Date précise",
+"condition_declenchement": "",
+"critere_verification": "Vérifier au 1er juillet 2026 si Ottawa et Washington annoncent un accord conclu dans le cadre de la révision de l’ACEUM.",
+"metrique": "",
+"seuil_prevu": "",
+"unite": "",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Jean Charest · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=EthJYOg58sI&t=94s",
+"attribution_verifiee": "Non",
+"type_prediction": "Binaire",
+"date_debut_fenetre": "",
+"date_fin_fenetre": "",
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
+},
+{
+"prediction_id": "PRED-0348",
+"source_id": "SRC-aB1tT_pgeDY",
+"intervenant_id": "kristina-michaud",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-23",
+"prediction_originale": "Moi, je n'ai pas l'impression qu'il peut rester bien longtemps encore.",
+"prediction_normalisee": "Steven Guilbeault ne restera pas longtemps dans le caucus du Parti libéral du Canada.",
+"sujet": "Politique fédérale",
+"territoire_prediction": "Canada",
+"categorie_geographique": "Canada",
+"date_echeance": "2027-04-23",
+"type_echeance": "Durée relative",
+"condition_declenchement": "",
+"critere_verification": "Vérifier, d’ici un an après la date de diffusion, s’il est encore membre du caucus PLC (communiqués officiels du PLC, registres parlementaires).",
+"metrique": "",
+"seuil_prevu": "",
+"unite": "",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Kristina Michaud · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=aB1tT_pgeDY&t=612s",
+"attribution_verifiee": "Non",
+"type_prediction": "Binaire",
+"date_debut_fenetre": "",
+"date_fin_fenetre": "",
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
+},
+{
+"prediction_id": "PRED-0349",
+"source_id": "SRC-mm2mjlvQuPk",
+"intervenant_id": "michelle-courchesne",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-23",
+"prediction_originale": "Je vous annonce qu'il y aura d'autres annonces sur l'hôpital Maisonneuve-Rosemont.",
+"prediction_normalisee": "Le gouvernement du Québec fera au moins une autre annonce publique sur l’hôpital Maisonneuve-Rosemont à Montréal dans les 12 prochains mois.",
+"sujet": "Politique québécoise",
+"territoire_prediction": "Québec",
+"categorie_geographique": "Québec",
+"date_echeance": "2027-04-23",
+"type_echeance": "Durée relative",
+"condition_declenchement": "",
+"critere_verification": "Vérifier les communiqués et conférences de presse officiels du gouvernement du Québec; au moins une annonce concernant HMR avant l’échéance.",
+"metrique": "",
+"seuil_prevu": "",
+"unite": "",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Michelle Courchesne · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=mm2mjlvQuPk&t=80s",
+"attribution_verifiee": "Non",
+"type_prediction": "Binaire",
+"date_debut_fenetre": "",
+"date_fin_fenetre": "",
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
+},
+{
+"prediction_id": "PRED-0350",
+"source_id": "SRC-JdwMgmk3IYo",
+"intervenant_id": "pierre-yves-mcsween",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-27",
+"prediction_originale": "Oui, ça va être à 2,25 %, probablement maintenu mercredi.",
+"prediction_normalisee": "La Banque du Canada maintiendra le taux directeur à 2,25 % mercredi.",
+"sujet": "Économie",
+"territoire_prediction": "Canada",
+"categorie_geographique": "Canada",
+"date_echeance": "2026-04-29",
+"type_echeance": "Date précise",
+"condition_declenchement": "",
+"critere_verification": "Annonce du taux directeur de la Banque du Canada le 2026-04-29; le taux demeure à 2,25 %.",
+"metrique": "taux directeur de la Banque du Canada",
+"seuil_prevu": "2.25",
+"unite": "%",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Pierre-Yves McSween · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=JdwMgmk3IYo&t=346s",
+"attribution_verifiee": "Non",
+"type_prediction": "Quantitative",
+"date_debut_fenetre": "",
+"date_fin_fenetre": "",
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
+},
+{
+"prediction_id": "PRED-0351",
+"source_id": "SRC-crMKARH0X5s",
+"intervenant_id": "tasha-kheiriddin",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-27",
+"prediction_originale": "ils vont ensuite cesser, ils vont restreindre l'accès.",
+"prediction_normalisee": "Les plateformes de réseaux sociaux restreindront l’accès des mineurs de moins de 16 ans au Canada si des amendes et des poursuites leur sont imposées.",
+"sujet": "Technologie et IA",
+"territoire_prediction": "Canada",
+"categorie_geographique": "Canada",
+"date_echeance": "2027-04-27",
+"type_echeance": "Durée relative",
+"condition_declenchement": "si des amendes et des poursuites sont imposées aux plateformes",
+"critere_verification": "Constater, via les politiques officielles et contrôles d’âge des principales plateformes au Canada, qu’elles bloquent l’ouverture ou l’usage de comptes par des moins de 16 ans.",
+"metrique": "",
+"seuil_prevu": "",
+"unite": "",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Tasha Kheiriddin · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=crMKARH0X5s&t=572s",
+"attribution_verifiee": "Non",
+"type_prediction": "Binaire",
+"date_debut_fenetre": "",
+"date_fin_fenetre": "",
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
+},
+{
+"prediction_id": "PRED-0352",
+"source_id": "SRC-gNUo6f7wSvA",
+"intervenant_id": "maika-sondarjee",
+"media_id": "rcinfo",
+"date_prediction": "2026-04-28",
+"prediction_originale": "Il y a de fortes chances qu'on va renégocier l'entente.",
+"prediction_normalisee": "Les parties à l’ACEUM renégocieront l’accord d’ici le 1er juillet 2026.",
+"sujet": "Politique étrangère et géopolitique",
+"territoire_prediction": "Amérique du Nord",
+"categorie_geographique": "Amérique du Nord",
+"date_echeance": "2026-07-01",
+"type_echeance": "Date précise",
+"condition_declenchement": "",
+"critere_verification": "Annonce officielle d'ouverture de renégociation de l’ACEUM par les gouvernements du Canada, des États-Unis ou du Mexique au plus tard le 2026-07-01.",
+"metrique": "",
+"seuil_prevu": "",
+"unite": "",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Maïka Sondarjee · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=gNUo6f7wSvA&t=472s",
+"attribution_verifiee": "Non",
+"type_prediction": "Binaire",
+"date_debut_fenetre": "",
+"date_fin_fenetre": "",
+"date_modification": "2026-12-12",
+"verification": "Vérifiée"
 }
 ],
 "evaluations": [
@@ -8336,15 +9409,6 @@
 "langue": "fr"
 },
 {
-"source_id": "SRC-h7MjTNwqR3k",
-"media_id": "rcinfo",
-"titre": "Lawsuit in Los Angeles against Meta, YouTube, and TikTok: Are social media an addiction? | 24•60",
-"url": "https://www.youtube.com/watch?v=h7MjTNwqR3k",
-"type_contenu": "Vidéo",
-"date_publication": "2026-01-28",
-"langue": "fr"
-},
-{
 "source_id": "SRC-KcDmoZPX7NI",
 "media_id": "rcinfo",
 "titre": "Do Alberta separatists really want to be the 51st state of the United States? | 24•60",
@@ -8426,15 +9490,6 @@
 "langue": "fr"
 },
 {
-"source_id": "SRC-XU1TM7jNFG0",
-"media_id": "rcinfo",
-"titre": "Paid sexual services for people with disabilities: a lawyer's opinion | Isabelle Richer",
-"url": "https://www.youtube.com/watch?v=XU1TM7jNFG0",
-"type_contenu": "Vidéo",
-"date_publication": "2026-02-04",
-"langue": "fr"
-},
-{
 "source_id": "SRC-uIoJ2-FmIfc",
 "media_id": "rcinfo",
 "titre": "Is the Quebec government still functioning with the leadership races underway? | The Agenda",
@@ -8486,15 +9541,6 @@
 "url": "https://www.youtube.com/watch?v=mxYnSOFmf8A",
 "type_contenu": "Vidéo",
 "date_publication": "2026-02-17",
-"langue": "fr"
-},
-{
-"source_id": "SRC-z-xjMZR5sII",
-"media_id": "rcinfo",
-"titre": "Are the United States and Iran moving closer to an agreement? Interview with Thomas Juneau",
-"url": "https://www.youtube.com/watch?v=z-xjMZR5sII",
-"type_contenu": "Vidéo",
-"date_publication": "2026-02-18",
 "langue": "fr"
 },
 {
@@ -9056,15 +10102,6 @@
 "langue": "fr"
 },
 {
-"source_id": "SRC-XrGQza5kxSc",
-"media_id": "qub",
-"titre": "Claude est-il WOKE???? Cette IA ne veut pas trier selon l’âge, la race et le comportement…",
-"url": "https://www.youtube.com/watch?v=XrGQza5kxSc",
-"type_contenu": "Vidéo",
-"date_publication": "2026-11-30",
-"langue": "fr"
-},
-{
 "source_id": "SRC-NMH8ISSPacA",
 "media_id": "rcinfo",
 "titre": "Anger is simmering in the streets of Minneapolis: Rafael Jacob's analysis",
@@ -9080,15 +10117,6 @@
 "url": "https://www.youtube.com/watch?v=xF7WNtP4XXc",
 "type_contenu": "Vidéo",
 "date_publication": "2026-01-15",
-"langue": "fr"
-},
-{
-"source_id": "SRC-zVMxSWQhBPo",
-"media_id": "rcinfo",
-"titre": "La position du Canada face aux menaces de Donald Trump au Groenland : l’avis de Chantal Hébert",
-"url": "https://www.youtube.com/watch?v=zVMxSWQhBPo",
-"type_contenu": "Vidéo",
-"date_publication": "2026-01-19",
 "langue": "fr"
 },
 {
@@ -9123,6 +10151,15 @@
 "media_id": "rcinfo",
 "titre": "Donald Trump and ICE in Minneapolis: Interview by Céline Galipeau with Julien Tourreille",
 "url": "https://www.youtube.com/watch?v=UPJqZNiAFsg",
+"type_contenu": "Vidéo",
+"date_publication": "2026-01-28",
+"langue": "fr"
+},
+{
+"source_id": "SRC-h7MjTNwqR3k",
+"media_id": "rcinfo",
+"titre": "Lawsuit in Los Angeles against Meta, YouTube, and TikTok: Are social media an addiction? | 24•60",
+"url": "https://www.youtube.com/watch?v=h7MjTNwqR3k",
 "type_contenu": "Vidéo",
 "date_publication": "2026-01-28",
 "langue": "fr"
@@ -9368,6 +10405,321 @@
 "url": "https://www.youtube.com/watch?v=W5l3BM5Cd5s",
 "type_contenu": "Vidéo",
 "date_publication": "2026-04-01",
+"langue": "fr"
+},
+{
+"source_id": "SRC-6o-fp-sdNqc",
+"media_id": "rcinfo",
+"titre": "Mission Artemis II: On the road to the Moon, 50 years later",
+"url": "https://www.youtube.com/watch?v=6o-fp-sdNqc",
+"type_contenu": "Vidéo",
+"date_publication": "2026-04-02",
+"langue": "fr"
+},
+{
+"source_id": "SRC-DP47OgYgL9g",
+"media_id": "rcinfo",
+"titre": "Donald Trump's speech on the war against Iran, as seen by Charles-Philippe David and Justin Massie",
+"url": "https://www.youtube.com/watch?v=DP47OgYgL9g",
+"type_contenu": "Vidéo",
+"date_publication": "2026-04-02",
+"langue": "fr"
+},
+{
+"source_id": "SRC-FvoV1dNZkFA",
+"media_id": "rcinfo",
+"titre": "Politics first | François Legault bows out",
+"url": "https://www.youtube.com/watch?v=FvoV1dNZkFA",
+"type_contenu": "Vidéo",
+"date_publication": "2026-04-05",
+"langue": "fr"
+},
+{
+"source_id": "SRC-2Ks8M_Prjow",
+"media_id": "rcinfo",
+"titre": "Autre transfuge conservatrice : Pierre Poilievre doit-il quitter? | Mordus de politique",
+"url": "https://www.youtube.com/watch?v=2Ks8M_Prjow",
+"type_contenu": "Vidéo",
+"date_publication": "2026-04-08",
+"langue": "fr"
+},
+{
+"source_id": "SRC-Tcnrj6x14_k",
+"media_id": "rcinfo",
+"titre": "Artemis II: An astrophysicist looks back on the important events of the mission",
+"url": "https://www.youtube.com/watch?v=Tcnrj6x14_k",
+"type_contenu": "Vidéo",
+"date_publication": "2026-04-08",
+"langue": "fr"
+},
+{
+"source_id": "SRC-j_5yYSwJaaQ",
+"media_id": "rcinfo",
+"titre": "Donald Trump announces a two-week reprieve: our panel's opinion | 24•60",
+"url": "https://www.youtube.com/watch?v=j_5yYSwJaaQ",
+"type_contenu": "Vidéo",
+"date_publication": "2026-04-08",
+"langue": "fr"
+},
+{
+"source_id": "SRC-wzu-iKrXfBM",
+"media_id": "rcinfo",
+"titre": "Will Gilbert Rozon appeal his conviction? | Isabelle Richer",
+"url": "https://www.youtube.com/watch?v=wzu-iKrXfBM",
+"type_contenu": "Vidéo",
+"date_publication": "2026-04-08",
+"langue": "fr"
+},
+{
+"source_id": "SRC-9cTIaS7LHR0",
+"media_id": "rcinfo",
+"titre": "Is Mark Carney willing to accept any MP to secure a majority? | Politics Fanatics",
+"url": "https://www.youtube.com/watch?v=9cTIaS7LHR0",
+"type_contenu": "Vidéo",
+"date_publication": "2026-04-09",
+"langue": "fr"
+},
+{
+"source_id": "SRC-MdGLeqGhtWk",
+"media_id": "rcinfo",
+"titre": "A 5th defector in Ottawa: the opinion of Emilie Nicolas, Josée Legault and Christian Dufour",
+"url": "https://www.youtube.com/watch?v=MdGLeqGhtWk",
+"type_contenu": "Vidéo",
+"date_publication": "2026-04-09",
+"langue": "fr"
+},
+{
+"source_id": "SRC-NYJgmi5FPcU",
+"media_id": "rcinfo",
+"titre": "Mark Carney calls the Artemis II astronauts: an expert's conversation and analysis | 24•60",
+"url": "https://www.youtube.com/watch?v=NYJgmi5FPcU",
+"type_contenu": "Vidéo",
+"date_publication": "2026-04-09",
+"langue": "fr"
+},
+{
+"source_id": "SRC-bFE9bsyY-_o",
+"media_id": "rcinfo",
+"titre": "Ceasefire in Iran: Analysis by Louise Blais, Thomas Juneau and Rafael Jacob",
+"url": "https://www.youtube.com/watch?v=bFE9bsyY-_o",
+"type_contenu": "Vidéo",
+"date_publication": "2026-04-09",
+"langue": "fr"
+},
+{
+"source_id": "SRC-8nZb6D-ZWCE",
+"media_id": "rcinfo",
+"titre": "Marilyn Gladu, a risky bet for Mark Carney? The opinion of Michel David, Josée Legault and Paul W...",
+"url": "https://www.youtube.com/watch?v=8nZb6D-ZWCE",
+"type_contenu": "Vidéo",
+"date_publication": "2026-04-10",
+"langue": "fr"
+},
+{
+"source_id": "SRC-A7IcLPEL3js",
+"media_id": "rcinfo",
+"titre": "Could Donald Trump be impeached? Experts weigh in | Politics Fanatics",
+"url": "https://www.youtube.com/watch?v=A7IcLPEL3js",
+"type_contenu": "Vidéo",
+"date_publication": "2026-04-10",
+"langue": "fr"
+},
+{
+"source_id": "SRC-XD1Vy7mPDFs",
+"media_id": "rcinfo",
+"titre": "Defectors: Can Pierre Poilievre remain leader of the Conservative Party of Canada?",
+"url": "https://www.youtube.com/watch?v=XD1Vy7mPDFs",
+"type_contenu": "Vidéo",
+"date_publication": "2026-04-10",
+"langue": "fr"
+},
+{
+"source_id": "SRC-sOHHf2LDhmg",
+"media_id": "rcinfo",
+"titre": "Moins de 48 heures avant de connaître le nouveau premier ministre du Québec | Zone Info",
+"url": "https://www.youtube.com/watch?v=sOHHf2LDhmg",
+"type_contenu": "Vidéo",
+"date_publication": "2026-04-10",
+"langue": "fr"
+},
+{
+"source_id": "SRC-yl6W_KKOxHk",
+"media_id": "rcinfo",
+"titre": "Iran-US negotiations: the opinion of Catherine Loubier, Rafael Jacob and Michel C. Auger",
+"url": "https://www.youtube.com/watch?v=yl6W_KKOxHk",
+"type_contenu": "Vidéo",
+"date_publication": "2026-04-10",
+"langue": "fr"
+},
+{
+"source_id": "SRC-Aa83beuvkQg",
+"media_id": "rcinfo",
+"titre": "Successful splashdown for Artemis II | 24•60",
+"url": "https://www.youtube.com/watch?v=Aa83beuvkQg",
+"type_contenu": "Vidéo",
+"date_publication": "2026-04-11",
+"langue": "fr"
+},
+{
+"source_id": "SRC-UPFjDTvo6Zc",
+"media_id": "rcinfo",
+"titre": "Mission accomplished for Artemis II: Charles Tisseyre's analysis",
+"url": "https://www.youtube.com/watch?v=UPFjDTvo6Zc",
+"type_contenu": "Vidéo",
+"date_publication": "2026-04-11",
+"langue": "fr"
+},
+{
+"source_id": "SRC-pf5YR1iLJSk",
+"media_id": "rcinfo",
+"titre": "US inflation: \"The economy can absorb the shock,\" according to an expert | Economy Zone",
+"url": "https://www.youtube.com/watch?v=pf5YR1iLJSk",
+"type_contenu": "Vidéo",
+"date_publication": "2026-04-11",
+"langue": "fr"
+},
+{
+"source_id": "SRC-3bydc7KyJnA",
+"media_id": "rcinfo",
+"titre": "Liberals close to a majority and the challenges facing the new CAQ leader | Behind the scenes of ...",
+"url": "https://www.youtube.com/watch?v=3bydc7KyJnA",
+"type_contenu": "Vidéo",
+"date_publication": "2026-04-13",
+"langue": "fr"
+},
+{
+"source_id": "SRC-Y-KERp67xCY",
+"media_id": "rcinfo",
+"titre": "Can Christine Fréchette revive the CAQ? | Politics Fanatics",
+"url": "https://www.youtube.com/watch?v=Y-KERp67xCY",
+"type_contenu": "Vidéo",
+"date_publication": "2026-04-13",
+"langue": "fr"
+},
+{
+"source_id": "SRC-xhFaAWNzKcY",
+"media_id": "rcinfo",
+"titre": "Christine Fréchette holds her first press conference as premier",
+"url": "https://www.youtube.com/watch?v=xhFaAWNzKcY",
+"type_contenu": "Vidéo",
+"date_publication": "2026-04-13",
+"langue": "fr"
+},
+{
+"source_id": "SRC-V7Krn53hB1s",
+"media_id": "rcinfo",
+"titre": "Federal gas tax suspended: the opinion of Hélène Buzzetti, Michel David and Alec Castonguay",
+"url": "https://www.youtube.com/watch?v=V7Krn53hB1s",
+"type_contenu": "Vidéo",
+"date_publication": "2026-04-15",
+"langue": "fr"
+},
+{
+"source_id": "SRC-Q0hZrXK6AP0",
+"media_id": "rcinfo",
+"titre": "Will there be defectors in Quebec City as well?",
+"url": "https://www.youtube.com/watch?v=Q0hZrXK6AP0",
+"type_contenu": "Vidéo",
+"date_publication": "2026-04-16",
+"langue": "fr"
+},
+{
+"source_id": "SRC-ichsJH2W8ZI",
+"media_id": "rcinfo",
+"titre": "Will Pierre Poilievre face another vote of confidence? | Agenda",
+"url": "https://www.youtube.com/watch?v=ichsJH2W8ZI",
+"type_contenu": "Vidéo",
+"date_publication": "2026-04-17",
+"langue": "fr"
+},
+{
+"source_id": "SRC-iIr_WzjKjt8",
+"media_id": "rcinfo",
+"titre": "Charles Milliard and Bill 96: Will Anglophones Turn Their Backs on the Liberal Party of Quebec? |...",
+"url": "https://www.youtube.com/watch?v=iIr_WzjKjt8",
+"type_contenu": "Vidéo",
+"date_publication": "2026-04-20",
+"langue": "fr"
+},
+{
+"source_id": "SRC-BYCvJnrrBeo",
+"media_id": "rcinfo",
+"titre": "Gasoline, food, and inflation: an interview with Clément Gignac | Economy Zone",
+"url": "https://www.youtube.com/watch?v=BYCvJnrrBeo",
+"type_contenu": "Vidéo",
+"date_publication": "2026-04-21",
+"langue": "fr"
+},
+{
+"source_id": "SRC-hv2w7_WhwzI",
+"media_id": "rcinfo",
+"titre": "Ministers in Christine Fréchette's government: the opinions of Chantal Hébert, Hélène Buzzetti an...",
+"url": "https://www.youtube.com/watch?v=hv2w7_WhwzI",
+"type_contenu": "Vidéo",
+"date_publication": "2026-04-21",
+"langue": "fr"
+},
+{
+"source_id": "SRC-vWmnlunOsDs",
+"media_id": "rcinfo",
+"titre": "Flights cancelled due to kerosene prices: interview with expert John Gradek | News Zone",
+"url": "https://www.youtube.com/watch?v=vWmnlunOsDs",
+"type_contenu": "Vidéo",
+"date_publication": "2026-04-22",
+"langue": "fr"
+},
+{
+"source_id": "SRC-EthJYOg58sI",
+"media_id": "rcinfo",
+"titre": "Donald Trump and his \"entrance fee\": Gérald Fillion's interview with Jean Charest | Economy Zone",
+"url": "https://www.youtube.com/watch?v=EthJYOg58sI",
+"type_contenu": "Vidéo",
+"date_publication": "2026-04-23",
+"langue": "fr"
+},
+{
+"source_id": "SRC-aB1tT_pgeDY",
+"media_id": "rcinfo",
+"titre": "Alberta Pipeline: Will Steven Guilbeault stay in Mark Carney's caucus? | L'agenda",
+"url": "https://www.youtube.com/watch?v=aB1tT_pgeDY",
+"type_contenu": "Vidéo",
+"date_publication": "2026-04-23",
+"langue": "fr"
+},
+{
+"source_id": "SRC-mm2mjlvQuPk",
+"media_id": "rcinfo",
+"titre": "Quebec and hospitals: the opinion of Michelle Courchesne, Jean-François Lisée and Michael Fortier",
+"url": "https://www.youtube.com/watch?v=mm2mjlvQuPk",
+"type_contenu": "Vidéo",
+"date_publication": "2026-04-23",
+"langue": "fr"
+},
+{
+"source_id": "SRC-JdwMgmk3IYo",
+"media_id": "rcinfo",
+"titre": "A \"guaranteed\" retirement is not free, warns Pierre-Yves McSween | Frontline",
+"url": "https://www.youtube.com/watch?v=JdwMgmk3IYo",
+"type_contenu": "Vidéo",
+"date_publication": "2026-04-27",
+"langue": "fr"
+},
+{
+"source_id": "SRC-crMKARH0X5s",
+"media_id": "rcinfo",
+"titre": "Social media and AI agents: Manitoba wants to ban access for young people | News Zone",
+"url": "https://www.youtube.com/watch?v=crMKARH0X5s",
+"type_contenu": "Vidéo",
+"date_publication": "2026-04-27",
+"langue": "fr"
+},
+{
+"source_id": "SRC-gNUo6f7wSvA",
+"media_id": "rcinfo",
+"titre": "One year since Mark Carney's election: what can we learn from it? | Zone Info",
+"url": "https://www.youtube.com/watch?v=gNUo6f7wSvA",
+"type_contenu": "Vidéo",
+"date_publication": "2026-04-28",
 "langue": "fr"
 }
 ],
@@ -10405,6 +11757,16 @@
 "actif": "Oui"
 },
 {
+"intervenant_id": "antonine-yaccarini",
+"nom_public": "Antonine Yaccarini",
+"type_intervenant": "Commentateur",
+"fonction": "",
+"organisation": "",
+"pays": "",
+"notes": "",
+"actif": "Oui"
+},
+{
 "intervenant_id": "benoit-charette",
 "nom_public": "Benoit Charette",
 "type_intervenant": "Intervenant",
@@ -10465,6 +11827,16 @@
 "actif": "Oui"
 },
 {
+"intervenant_id": "charles-tisseyre",
+"nom_public": "Charles Tisseyre",
+"type_intervenant": "Intervenant",
+"fonction": "",
+"organisation": "",
+"pays": "",
+"notes": "",
+"actif": "Oui"
+},
+{
 "intervenant_id": "christian-dufour",
 "nom_public": "Christian Dufour",
 "type_intervenant": "Commentateur",
@@ -10517,16 +11889,6 @@
 {
 "intervenant_id": "david-heurtel",
 "nom_public": "David Heurtel",
-"type_intervenant": "Commentateur",
-"fonction": "",
-"organisation": "",
-"pays": "",
-"notes": "",
-"actif": "Oui"
-},
-{
-"intervenant_id": "david-proulx",
-"nom_public": "David Proulx",
 "type_intervenant": "Commentateur",
 "fonction": "",
 "organisation": "",
@@ -10615,6 +11977,16 @@
 "actif": "Oui"
 },
 {
+"intervenant_id": "fred-demers",
+"nom_public": "Fred Demers",
+"type_intervenant": "Intervenant",
+"fonction": "",
+"organisation": "",
+"pays": "",
+"notes": "",
+"actif": "Oui"
+},
+{
 "intervenant_id": "frederic-boily",
 "nom_public": "Frédéric Boily",
 "type_intervenant": "Intervenant",
@@ -10685,6 +12057,16 @@
 "actif": "Oui"
 },
 {
+"intervenant_id": "guylaine-bachand",
+"nom_public": "Guylaine Bachand",
+"type_intervenant": "Intervenant",
+"fonction": "",
+"organisation": "",
+"pays": "",
+"notes": "",
+"actif": "Oui"
+},
+{
 "intervenant_id": "helene-buzzetti",
 "nom_public": "Hélène Buzzetti",
 "type_intervenant": "Commentateur",
@@ -10698,6 +12080,16 @@
 "intervenant_id": "jacques-letourneau",
 "nom_public": "Jacques Létourneau",
 "type_intervenant": "Commentateur",
+"fonction": "",
+"organisation": "",
+"pays": "",
+"notes": "",
+"actif": "Oui"
+},
+{
+"intervenant_id": "jean-charest",
+"nom_public": "Jean Charest",
+"type_intervenant": "Intervenant",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -10825,8 +12217,28 @@
 "actif": "Oui"
 },
 {
+"intervenant_id": "kristina-michaud",
+"nom_public": "Kristina Michaud",
+"type_intervenant": "Intervenant",
+"fonction": "",
+"organisation": "",
+"pays": "",
+"notes": "",
+"actif": "Oui"
+},
+{
 "intervenant_id": "liza-frulla",
 "nom_public": "Liza Frulla",
+"type_intervenant": "Intervenant",
+"fonction": "",
+"organisation": "",
+"pays": "",
+"notes": "",
+"actif": "Oui"
+},
+{
+"intervenant_id": "louise-blais",
+"nom_public": "Louise Blais",
 "type_intervenant": "Intervenant",
 "fonction": "",
 "organisation": "",
@@ -10848,6 +12260,16 @@
 "intervenant_id": "maika-sondarjee",
 "nom_public": "Maïka Sondarjee",
 "type_intervenant": "Commentateur",
+"fonction": "",
+"organisation": "",
+"pays": "",
+"notes": "",
+"actif": "Oui"
+},
+{
+"intervenant_id": "marie-michele-limoges",
+"nom_public": "Marie-Michèle Limoges",
+"type_intervenant": "Intervenant",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -10879,6 +12301,16 @@
 "nom_public": "Michael Fortier",
 "type_intervenant": "Commentateur",
 "fonction": "Vice-président de RBC Marchés des capitaux (depuis 2010) ; ancien sénateur et ministre conservateur (Travaux publics 2006-2008, Commerce international 2008)",
+"organisation": "",
+"pays": "",
+"notes": "",
+"actif": "Oui"
+},
+{
+"intervenant_id": "michel-c-auger",
+"nom_public": "Michel C. Auger",
+"type_intervenant": "Commentateur",
+"fonction": "Analyste politique à Radio-Canada ; ancien président de la FPJQ ; ancien chroniqueur (Journal de Montréal, Le Soleil)",
 "organisation": "",
 "pays": "",
 "notes": "",
@@ -10927,16 +12359,6 @@
 {
 "intervenant_id": "minh-tri-truong",
 "nom_public": "Minh-Tri Truong",
-"type_intervenant": "Intervenant",
-"fonction": "",
-"organisation": "",
-"pays": "",
-"notes": "",
-"actif": "Oui"
-},
-{
-"intervenant_id": "nada-boumeftah",
-"nom_public": "Nada Boumeftah",
 "type_intervenant": "Intervenant",
 "fonction": "",
 "organisation": "",
@@ -11045,6 +12467,16 @@
 "actif": "Oui"
 },
 {
+"intervenant_id": "piotr-smolar",
+"nom_public": "Piotr Smolar",
+"type_intervenant": "Intervenant",
+"fonction": "",
+"organisation": "",
+"pays": "",
+"notes": "",
+"actif": "Oui"
+},
+{
 "intervenant_id": "rafael-jacob",
 "nom_public": "Rafael Jacob",
 "type_intervenant": "Intervenant",
@@ -11078,6 +12510,26 @@
 "intervenant_id": "richard-ouellet",
 "nom_public": "Richard Ouellet",
 "type_intervenant": "Commentateur",
+"fonction": "",
+"organisation": "",
+"pays": "",
+"notes": "",
+"actif": "Oui"
+},
+{
+"intervenant_id": "robert-lamontagne",
+"nom_public": "Robert Lamontagne",
+"type_intervenant": "Intervenant",
+"fonction": "",
+"organisation": "",
+"pays": "",
+"notes": "",
+"actif": "Oui"
+},
+{
+"intervenant_id": "sebastien-bovet",
+"nom_public": "Sébastien Bovet",
+"type_intervenant": "Animateur",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -11227,15 +12679,6 @@
 ],
 "media": [
 {
-"media_id": "qub",
-"nom_media": "QUB",
-"site_web": "https://www.youtube.com/@qub_radio",
-"pays": "Canada",
-"langue_principale": "fr",
-"type_media": "Chaîne YouTube",
-"actif": "Oui"
-},
-{
 "media_id": "rcinfo",
 "nom_media": "Radio-Canada Info",
 "site_web": "https://www.youtube.com/@RadioCanadaInfo",
@@ -11246,7 +12689,7 @@
 }
 ],
 "metadata": {
-"updated_at": "2026-12-12T17:30:21+00:00",
+"updated_at": "2026-12-12T21:20:16+00:00",
 "source_label": "Fabric · ref_predictometre",
 "filtre": "validées + à vérifier"
 }
