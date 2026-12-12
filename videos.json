@@ -33014,12 +33014,20 @@
 "url": "https://www.youtube.com/watch?v=YrhFtnngxmY",
 "participants": [
 {
-"id": "marwah-rizqy",
-"role": "Extrait"
+"id": "patrice-roy",
+"role": "Animation"
 },
 {
 "id": "helene-buzzetti",
 "role": "Panelliste"
+},
+{
+"id": "michel-david",
+"role": "Panelliste"
+},
+{
+"id": "marwah-rizqy",
+"role": "Extrait"
 },
 {
 "id": "bernard-drinville",
@@ -33036,14 +33044,6 @@
 {
 "id": "alec-castonguay",
 "role": "Panelliste"
-},
-{
-"id": "michel-david",
-"role": "Panelliste"
-},
-{
-"id": "patrice-roy",
-"role": "Animation"
 }
 ],
 "predictions": 4
@@ -33378,6 +33378,14 @@
 "url": "https://www.youtube.com/watch?v=KcDmoZPX7NI",
 "participants": [
 {
+"id": "frederic-boily",
+"role": "Invité"
+},
+{
+"id": "anne-marie-dussault",
+"role": "Animation"
+},
+{
 "id": "valerie-lapointe-gagnon",
 "role": "Invité"
 },
@@ -33388,14 +33396,6 @@
 {
 "id": "doug-ford",
 "role": "Extrait"
-},
-{
-"id": "frederic-boily",
-"role": "Invité"
-},
-{
-"id": "anne-marie-dussault",
-"role": "Animation"
 }
 ],
 "predictions": 2
@@ -37017,7 +37017,7 @@
 "etienne-leblanc": "Étienne Leblanc"
 },
 "metadata": {
-"updated_at": "2026-12-12T21:20:18+00:00",
+"updated_at": "2026-12-12T22:16:40+00:00",
 "source_label": "Fabric · lakehouse youtube (Silver) et ref_predictometre"
 }
 }
