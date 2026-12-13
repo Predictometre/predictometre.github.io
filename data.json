@@ -8001,37 +8001,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-12",
-"verification": "À vérifier"
-},
-{
-"prediction_id": "PRED-0355",
-"source_id": "SRC-_lkVlfh2tfE",
-"intervenant_id": "",
-"media_id": "rcinfo",
-"date_prediction": "2026-04-29",
-"prediction_originale": "en septembre, il va y avoir un sommet financier.",
-"prediction_normalisee": "Un sommet financier aura lieu au Canada en septembre 2026.",
-"sujet": "Économie",
-"territoire_prediction": "Canada",
-"categorie_geographique": "Canada",
-"date_echeance": "2026-09-30",
-"type_echeance": "Fenêtre",
-"condition_declenchement": "",
-"critere_verification": "Vérifier si un sommet financier organisé par le gouvernement fédéral s’est tenu au Canada entre le 1er et le 30 septembre 2026 (communiqués officiels/agenda de Finances Canada).",
-"metrique": "",
-"seuil_prevu": "",
-"unite": "",
-"probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
-"statut_publication": "Brouillon",
-"note_contexte": "Proposition IA, dite en ondes par Sébastien McMahon · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://www.youtube.com/watch?v=_lkVlfh2tfE&t=282s",
-"attribution_verifiee": "Non",
-"type_prediction": "Binaire",
-"date_debut_fenetre": "2026-09-01",
-"date_fin_fenetre": "2026-09-30",
-"date_modification": "2026-12-12",
-"verification": "À vérifier"
+"date_modification": "2026-12-13",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0356",
@@ -8059,8 +8030,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "2026-08-27",
 "date_fin_fenetre": "2026-08-28",
-"date_modification": "2026-12-12",
-"verification": "À vérifier"
+"date_modification": "2026-12-13",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0357",
@@ -8117,8 +8088,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "2026-08-27",
 "date_fin_fenetre": "2026-08-28",
-"date_modification": "2026-12-12",
-"verification": "À vérifier"
+"date_modification": "2026-12-13",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0359",
@@ -8146,8 +8117,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-12",
-"verification": "À vérifier"
+"date_modification": "2026-12-13",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0360",
@@ -8175,8 +8146,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-12",
-"verification": "À vérifier"
+"date_modification": "2026-12-13",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0361",
@@ -8233,8 +8204,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-12",
-"verification": "À vérifier"
+"date_modification": "2026-12-13",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0363",
@@ -8262,8 +8233,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-12",
-"verification": "À vérifier"
+"date_modification": "2026-12-13",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0364",
@@ -8291,8 +8262,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-12",
-"verification": "À vérifier"
+"date_modification": "2026-12-13",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0365",
@@ -8349,8 +8320,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-12",
-"verification": "À vérifier"
+"date_modification": "2026-12-13",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0367",
@@ -8407,95 +8378,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-12",
-"verification": "À vérifier"
-},
-{
-"prediction_id": "PRED-0369",
-"source_id": "SRC-rss_89b4922b0491",
-"intervenant_id": "mathieu-boivin",
-"media_id": "985-chroniques",
-"date_prediction": "2026-08-27",
-"prediction_originale": "lance sa campagne à Québec et s'en va ensuite dans le bas du fleuve.",
-"prediction_normalisee": "Christine Fréchette lancera sa campagne à Québec puis se rendra dans le Bas-du-Fleuve.",
-"sujet": "Politique québécoise",
-"territoire_prediction": "Québec",
-"categorie_geographique": "Québec",
-"date_echeance": "2027-08-27",
-"type_echeance": "Durée relative",
-"condition_declenchement": "",
-"critere_verification": "Vérifier l’itinéraire public de la CAQ et les reportages du 27 août 2026.",
-"metrique": "",
-"seuil_prevu": "",
-"unite": "",
-"probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
-"statut_publication": "Brouillon",
-"note_contexte": "Proposition IA, dite en ondes par Mathieu Boivin · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://traffic.omny.fm/d/clips/71f91b22-0f54-48f2-9bd7-aa5c001f5faa/a7cecb7e-471b-4b97-af6d-b1ed00ed7652/d048d69e-07d8-4571-9bbe-b4b300bb5e56/audio.mp3?utm_source=Podcast&in_playlist=cb1402ba-6f41-457e-8bdc-b1ed00ed77de#t=585",
-"attribution_verifiee": "Non",
-"type_prediction": "Binaire",
-"date_debut_fenetre": "",
-"date_fin_fenetre": "",
-"date_modification": "2026-12-12",
-"verification": "À vérifier"
-},
-{
-"prediction_id": "PRED-0370",
-"source_id": "SRC-rss_89b4922b0491",
-"intervenant_id": "mathieu-boivin",
-"media_id": "985-chroniques",
-"date_prediction": "2026-08-27",
-"prediction_originale": "Paul-Saint-Pierre Plamondon va être dans sa circonscription, Camille-Lorraine, donc région de Montréal, et ensuite va aller faire un tour dans la Naudière, Repentigny notamment",
-"prediction_normalisee": "Paul St-Pierre Plamondon sera dans Camille-Laurin puis se rendra à Repentigny.",
-"sujet": "Politique québécoise",
-"territoire_prediction": "Québec",
-"categorie_geographique": "Québec",
-"date_echeance": "2027-08-27",
-"type_echeance": "Durée relative",
-"condition_declenchement": "",
-"critere_verification": "Itinéraire public du PQ et couverture médiatique du 27 août 2026.",
-"metrique": "",
-"seuil_prevu": "",
-"unite": "",
-"probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
-"statut_publication": "Brouillon",
-"note_contexte": "Proposition IA, dite en ondes par Mathieu Boivin · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://traffic.omny.fm/d/clips/71f91b22-0f54-48f2-9bd7-aa5c001f5faa/a7cecb7e-471b-4b97-af6d-b1ed00ed7652/d048d69e-07d8-4571-9bbe-b4b300bb5e56/audio.mp3?utm_source=Podcast&in_playlist=cb1402ba-6f41-457e-8bdc-b1ed00ed77de#t=626",
-"attribution_verifiee": "Non",
-"type_prediction": "Binaire",
-"date_debut_fenetre": "",
-"date_fin_fenetre": "",
-"date_modification": "2026-12-12",
-"verification": "À vérifier"
-},
-{
-"prediction_id": "PRED-0371",
-"source_id": "SRC-rss_89b4922b0491",
-"intervenant_id": "mathieu-boivin",
-"media_id": "985-chroniques",
-"date_prediction": "2026-08-27",
-"prediction_originale": "Éric Duhaime, lui, va lancer sa campagne dans Bellechasse, sur la rive sud de Québec, son propre comté, et va revenir après un discours militant soirée vers Québec.",
-"prediction_normalisee": "Éric Duhaime lancera sa campagne dans Bellechasse puis reviendra vers Québec après un discours militant en soirée.",
-"sujet": "Politique québécoise",
-"territoire_prediction": "Québec",
-"categorie_geographique": "Québec",
-"date_echeance": "2027-08-27",
-"type_echeance": "Durée relative",
-"condition_declenchement": "",
-"critere_verification": "Itinéraire public du PCQ et reportages du 27 août 2026.",
-"metrique": "",
-"seuil_prevu": "",
-"unite": "",
-"probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
-"statut_publication": "Brouillon",
-"note_contexte": "Proposition IA, dite en ondes par Mathieu Boivin · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://traffic.omny.fm/d/clips/71f91b22-0f54-48f2-9bd7-aa5c001f5faa/a7cecb7e-471b-4b97-af6d-b1ed00ed7652/d048d69e-07d8-4571-9bbe-b4b300bb5e56/audio.mp3?utm_source=Podcast&in_playlist=cb1402ba-6f41-457e-8bdc-b1ed00ed77de#t=646",
-"attribution_verifiee": "Non",
-"type_prediction": "Binaire",
-"date_debut_fenetre": "",
-"date_fin_fenetre": "",
-"date_modification": "2026-12-12",
-"verification": "À vérifier"
+"date_modification": "2026-12-13",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0372",
@@ -8581,8 +8465,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-12",
-"verification": "À vérifier"
+"date_modification": "2026-12-13",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0375",
@@ -8668,37 +8552,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-12",
-"verification": "À vérifier"
-},
-{
-"prediction_id": "PRED-0378",
-"source_id": "SRC-rss_92b5f0058bba",
-"intervenant_id": "",
-"media_id": "985-chroniques",
-"date_prediction": "2026-09-14",
-"prediction_originale": "Et il est apparu dans les heures suivantes que non, le Parti québécois se faisait fort de le déposer, en fait, demain, mardi, avant le débat de TVA.",
-"prediction_normalisee": "Le Parti québécois déposera son cadre financier le 2026-09-15 avant le débat de TVA.",
-"sujet": "Politique québécoise",
-"territoire_prediction": "Québec",
-"categorie_geographique": "Québec",
-"date_echeance": "2026-09-15",
-"type_echeance": "Date précise",
-"condition_declenchement": "",
-"critere_verification": "Annonce officielle du Parti québécois et couverture médiatique du dépôt avant le débat de TVA le 2026-09-15.",
-"metrique": "",
-"seuil_prevu": "",
-"unite": "",
-"probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
-"statut_publication": "Brouillon",
-"note_contexte": "Proposition IA, dite en ondes par Mathieu Boivin · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://traffic.omny.fm/d/clips/71f91b22-0f54-48f2-9bd7-aa5c001f5faa/a7cecb7e-471b-4b97-af6d-b1ed00ed7652/08be86fb-e385-440d-aca1-b4c500bd1586/audio.mp3?utm_source=Podcast&in_playlist=cb1402ba-6f41-457e-8bdc-b1ed00ed77de#t=227",
-"attribution_verifiee": "Non",
-"type_prediction": "Binaire",
-"date_debut_fenetre": "",
-"date_fin_fenetre": "",
-"date_modification": "2026-12-12",
-"verification": "À vérifier"
+"date_modification": "2026-12-13",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0379",
@@ -8726,37 +8581,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-12",
-"verification": "À vérifier"
-},
-{
-"prediction_id": "PRED-0380",
-"source_id": "SRC-rss_072947fb2792",
-"intervenant_id": "mathieu-boivin",
-"media_id": "985-chroniques",
-"date_prediction": "2026-09-18",
-"prediction_originale": "va appuyer la campagne de M. Duhaime et sa plateforme régionale.",
-"prediction_normalisee": "Gilles Lehouillier endossera la campagne d’Éric Duhaime à Berthier-sur-Mer le 2026-09-18 à 07:45.",
-"sujet": "Politique québécoise",
-"territoire_prediction": "Québec",
-"categorie_geographique": "Québec",
-"date_echeance": "2026-09-18",
-"type_echeance": "Date précise",
-"condition_declenchement": "",
-"critere_verification": "Vérifier un point de presse ou un communiqué à 07:45 à Berthier-sur-Mer confirmant l’endossement de Gilles Lehouillier (couverture médiatique et comptes officiels du PCQ et des intéressés).",
-"metrique": "",
-"seuil_prevu": "",
-"unite": "",
-"probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
-"statut_publication": "Brouillon",
-"note_contexte": "Proposition IA, dite en ondes par Mathieu Boivin · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://traffic.omny.fm/d/clips/71f91b22-0f54-48f2-9bd7-aa5c001f5faa/a7cecb7e-471b-4b97-af6d-b1ed00ed7652/b7dce3e0-e396-42ca-b17e-b4c900bcd5cc/audio.mp3?utm_source=Podcast&in_playlist=cb1402ba-6f41-457e-8bdc-b1ed00ed77de#t=485",
-"attribution_verifiee": "Non",
-"type_prediction": "Binaire",
-"date_debut_fenetre": "",
-"date_fin_fenetre": "",
-"date_modification": "2026-12-12",
-"verification": "À vérifier"
+"date_modification": "2026-12-13",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0381",
@@ -8784,8 +8610,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-12",
-"verification": "À vérifier"
+"date_modification": "2026-12-13",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0382",
@@ -8813,8 +8639,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-12",
-"verification": "À vérifier"
+"date_modification": "2026-12-13",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0383",
@@ -8871,8 +8697,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-12",
-"verification": "À vérifier"
+"date_modification": "2026-12-13",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0385",
@@ -8900,8 +8726,8 @@
 "type_prediction": "Qualitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-12",
-"verification": "À vérifier"
+"date_modification": "2026-12-13",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0386",
@@ -8929,8 +8755,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-12",
-"verification": "À vérifier"
+"date_modification": "2026-12-13",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0387",
@@ -8958,8 +8784,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-12",
-"verification": "À vérifier"
+"date_modification": "2026-12-13",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0388",
@@ -8987,8 +8813,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-12",
-"verification": "À vérifier"
+"date_modification": "2026-12-13",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0389",
@@ -9016,37 +8842,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-12",
-"verification": "À vérifier"
-},
-{
-"prediction_id": "PRED-0390",
-"source_id": "SRC-rss_be902f8be787",
-"intervenant_id": "",
-"media_id": "985-chroniques",
-"date_prediction": "2026-10-13",
-"prediction_originale": "Donc, le 21 octobre, annonce du prochain cabinet ministériel du gouvernement du Québec.",
-"prediction_normalisee": "Le gouvernement du Québec annoncera la composition du cabinet ministériel le 2026-10-21.",
-"sujet": "Politique québécoise",
-"territoire_prediction": "Québec",
-"categorie_geographique": "Québec",
-"date_echeance": "2026-10-21",
-"type_echeance": "Date précise",
-"condition_declenchement": "",
-"critere_verification": "Annonce publique du cabinet par le gouvernement ou le Conseil exécutif du Québec le 2026-10-21.",
-"metrique": "",
-"seuil_prevu": "",
-"unite": "",
-"probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
-"statut_publication": "Brouillon",
-"note_contexte": "Proposition IA, dite en ondes par Mathieu Boivin · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://traffic.omny.fm/d/clips/71f91b22-0f54-48f2-9bd7-aa5c001f5faa/a7cecb7e-471b-4b97-af6d-b1ed00ed7652/781a115b-9f52-4e01-921d-b4e200bcf0b5/audio.mp3?utm_source=Podcast&in_playlist=cb1402ba-6f41-457e-8bdc-b1ed00ed77de#t=232",
-"attribution_verifiee": "Non",
-"type_prediction": "Binaire",
-"date_debut_fenetre": "",
-"date_fin_fenetre": "",
-"date_modification": "2026-12-12",
-"verification": "À vérifier"
+"date_modification": "2026-12-13",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0391",
@@ -9103,8 +8900,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-12",
-"verification": "À vérifier"
+"date_modification": "2026-12-13",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0393",
@@ -9132,8 +8929,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-12",
-"verification": "À vérifier"
+"date_modification": "2026-12-13",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0394",
@@ -9161,8 +8958,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-12",
-"verification": "À vérifier"
+"date_modification": "2026-12-13",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0395",
@@ -9335,8 +9132,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-12",
-"verification": "À vérifier"
+"date_modification": "2026-12-13",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0401",
@@ -9364,8 +9161,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-12",
-"verification": "À vérifier"
+"date_modification": "2026-12-13",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0402",
@@ -9393,8 +9190,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-12",
-"verification": "À vérifier"
+"date_modification": "2026-12-13",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0403",
@@ -9422,8 +9219,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "2026-12-01",
 "date_fin_fenetre": "2026-12-31",
-"date_modification": "2026-12-12",
-"verification": "À vérifier"
+"date_modification": "2026-12-13",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0404",
@@ -9451,8 +9248,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-12",
-"verification": "À vérifier"
+"date_modification": "2026-12-13",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0405",
@@ -9538,8 +9335,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-12",
-"verification": "À vérifier"
+"date_modification": "2026-12-13",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0408",
@@ -9568,7 +9365,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-13",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0409",
@@ -9597,7 +9394,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-13",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0410",
@@ -9626,7 +9423,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-13",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0411",
@@ -9655,7 +9452,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-13",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0412",
@@ -9684,7 +9481,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-13",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0413",
@@ -9713,7 +9510,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-13",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0414",
@@ -9742,65 +9539,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-13",
-"verification": "À vérifier"
-},
-{
-"prediction_id": "PRED-0415",
-"source_id": "SRC-rss_578b68cb0cc4",
-"intervenant_id": "julie-jasmine-boudreau",
-"media_id": "rc-a-la-une",
-"date_prediction": "2026-11-23",
-"prediction_originale": "il va être lancé en France, au Japon, dans les prochaines semaines.",
-"prediction_normalisee": "Le film You Can See Everything sera lancé en France et au Japon dans les prochaines semaines.",
-"sujet": "Culture",
-"territoire_prediction": "France et Japon",
-"categorie_geographique": "France et Japon",
-"date_echeance": "2026-12-21",
-"type_echeance": "Durée relative",
-"condition_declenchement": "",
-"critere_verification": "Vérifier les dates de sortie officielles en France et au Japon annoncées par le distributeur; la sortie doit survenir dans la fenêtre mentionnée.",
-"metrique": "",
-"seuil_prevu": "",
-"unite": "",
-"probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
-"statut_publication": "Brouillon",
-"note_contexte": "Proposition IA, dite en ondes par Julie-Jasmine Boudreau · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://src.mc.tritondigital.com/SRC_A_LA_UNE_MOUNT_P/media/mp3/e6a580c2-fd68-4331-b654-659df33583ed/2026-11-23_05_06_00_alaunebaladoexterne_0000.mp3#t=1228",
-"attribution_verifiee": "Non",
-"type_prediction": "Binaire",
-"date_debut_fenetre": "2026-11-23",
-"date_fin_fenetre": "2026-12-21",
-"date_modification": "2026-12-13",
-"verification": "À vérifier"
-},
-{
-"prediction_id": "PRED-0416",
-"source_id": "SRC-rss_9d2f053f2d55",
-"intervenant_id": "carl-marchand",
-"media_id": "lagace-matin",
-"date_prediction": "2026-11-23",
-"prediction_originale": "Est-ce que Larkin ne sera fort probablement pas?",
-"prediction_normalisee": "Dylan Larkin ne jouera pas pour le Canadien de Montréal contre les Kings de Los Angeles ce soir.",
-"sujet": "Autre",
-"territoire_prediction": "Québec",
-"categorie_geographique": "Québec",
-"date_echeance": "2026-11-23",
-"type_echeance": "Date précise",
-"condition_declenchement": "",
-"critere_verification": "Feuilles de match officielles et alignement publié pour Canadiens–Kings du 2026-11-23 (NHL.com, rapports des médias).",
-"metrique": "",
-"seuil_prevu": "",
-"unite": "",
-"probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
-"statut_publication": "Brouillon",
-"note_contexte": "Proposition IA, dite en ondes par Carl Marchand · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://traffic.omny.fm/d/clips/71f91b22-0f54-48f2-9bd7-aa5c001f5faa/43388d00-be1d-4a39-b6c6-ac240102187f/c9f13494-4e3a-4ee0-a1b6-b50b00ef45ca/audio.mp3?utm_source=Podcast&in_playlist=22ed9dd8-8e94-4397-91fe-ac2401021a25#t=2536",
-"attribution_verifiee": "Non",
-"type_prediction": "Binaire",
-"date_debut_fenetre": "",
-"date_fin_fenetre": "",
-"date_modification": "2026-12-13",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0417",
@@ -9858,7 +9597,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-13",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0419",
@@ -9887,7 +9626,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-13",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0420",
@@ -9911,35 +9650,6 @@
 "statut_suivi": "À qualifier",
 "statut_publication": "Brouillon",
 "note_contexte": "Proposition IA, dite en ondes par Marie-Claude Sarrazin · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://traffic.omny.fm/d/clips/bf51a523-1f9d-4e51-9cdf-a8d501394d60/643bee8b-1ba8-46f3-a4f5-af690113f530/232a3100-83c1-4a06-b436-b50b014d391f/audio.mp3?utm_source=Podcast&in_playlist=1fadc593-be95-415e-a9dc-af6901173872#t=1869",
-"attribution_verifiee": "Non",
-"type_prediction": "Binaire",
-"date_debut_fenetre": "",
-"date_fin_fenetre": "",
-"date_modification": "2026-12-13",
-"verification": "À vérifier"
-},
-{
-"prediction_id": "PRED-0421",
-"source_id": "SRC-rss_fb414822f50a",
-"intervenant_id": "marie-claude-sarrazin",
-"media_id": "rizqy-villemure",
-"date_prediction": "2026-11-23",
-"prediction_originale": "nous allons déposer l'appel dans les prochaines heures.",
-"prediction_normalisee": "Le gouvernement du Québec déposera un appel à la Cour d'appel du Québec dans les prochaines heures à compter du 23 novembre 2026.",
-"sujet": "Justice et droit",
-"territoire_prediction": "Québec",
-"categorie_geographique": "Québec",
-"date_echeance": "2027-02-23",
-"type_echeance": "Durée relative",
-"condition_declenchement": "",
-"critere_verification": "Dépôt inscrit au rôle de la Cour d'appel du Québec (Registre public) dans un délai de quelques heures après le 2026-11-23.",
-"metrique": "",
-"seuil_prevu": "",
-"unite": "",
-"probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
-"statut_publication": "Brouillon",
-"note_contexte": "Proposition IA, dite en ondes par Marie-Claude Sarrazin · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://traffic.omny.fm/d/clips/bf51a523-1f9d-4e51-9cdf-a8d501394d60/643bee8b-1ba8-46f3-a4f5-af690113f530/232a3100-83c1-4a06-b436-b50b014d391f/audio.mp3?utm_source=Podcast&in_playlist=1fadc593-be95-415e-a9dc-af6901173872#t=2095",
 "attribution_verifiee": "Non",
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
@@ -10003,7 +9713,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-13",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0424",
@@ -10032,7 +9742,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-13",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0425",
@@ -10090,7 +9800,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-13",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0427",
@@ -10119,7 +9829,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-13",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0428",
@@ -10206,7 +9916,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-13",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0431",
@@ -10235,7 +9945,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-13",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0432",
@@ -10264,7 +9974,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-13",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0433",
@@ -10293,36 +10003,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-13",
-"verification": "À vérifier"
-},
-{
-"prediction_id": "PRED-0434",
-"source_id": "SRC-rss_a7516b618118",
-"intervenant_id": "nicolas-girard",
-"media_id": "qc-maintenant",
-"date_prediction": "2026-11-27",
-"prediction_originale": "la réouverture de cinq voies à partir du 7 décembre.",
-"prediction_normalisee": "Cinq voies du pont de l'Île-aux-Tourtes seront rouvertes le 2026-12-07.",
-"sujet": "Politique québécoise",
-"territoire_prediction": "Québec",
-"categorie_geographique": "Québec",
-"date_echeance": "2026-12-07",
-"type_echeance": "Date précise",
-"condition_declenchement": "",
-"critere_verification": "Annonces officielles du MTQ; état des voies publié par Québec 511.",
-"metrique": "",
-"seuil_prevu": "",
-"unite": "",
-"probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
-"statut_publication": "Brouillon",
-"note_contexte": "Proposition IA, dite en ondes par Nicolas Girard · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://traffic.omny.fm/d/clips/71f91b22-0f54-48f2-9bd7-aa5c001f5faa/c74dd148-fd2d-4318-81a1-b1c3014e9b8b/de819d1c-8aeb-42b1-90ae-b50f017ea3c7/audio.mp3?utm_source=Podcast&in_playlist=6a9b6f8d-8bd8-4dfe-8b4f-b1c3014e9e6e#t=158",
-"attribution_verifiee": "Non",
-"type_prediction": "Binaire",
-"date_debut_fenetre": "",
-"date_fin_fenetre": "",
-"date_modification": "2026-12-13",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0435",
@@ -10380,7 +10061,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-13",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0437",
@@ -10438,7 +10119,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-13",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0439",
@@ -10467,7 +10148,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-13",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0440",
@@ -10525,7 +10206,7 @@
 "date_debut_fenetre": "2027-06-21",
 "date_fin_fenetre": "2027-09-22",
 "date_modification": "2026-12-13",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 }
 ],
 "evaluations": [
@@ -13952,15 +13633,6 @@
 "langue": "fr"
 },
 {
-"source_id": "SRC-_lkVlfh2tfE",
-"media_id": "rcinfo",
-"titre": "Canada's Economic Update: Economist Sébastien McMahon's Perspective",
-"url": "https://www.youtube.com/watch?v=_lkVlfh2tfE",
-"type_contenu": "Vidéo",
-"date_publication": "2026-04-29",
-"langue": "fr"
-},
-{
 "source_id": "SRC-rss_54aa02076aa0",
 "media_id": "985-chroniques",
 "titre": "Déclencher une élection partielle dans Chicoutimi-Le Fjord: la tentation de Mark Carney | Les chroniques politiques du 98.5",
@@ -14042,15 +13714,6 @@
 "langue": "fr"
 },
 {
-"source_id": "SRC-rss_89b4922b0491",
-"media_id": "985-chroniques",
-"titre": "Une candidate du PCQ aux propos anti-vaccins: «Elle a des idées hors consensus» | Les chroniques politiques du 98.5",
-"url": "https://omny.fm/shows/la-chronique-politique/une-candidate-du-pcq-aux-propos-anti-vaccins-elle-a-des-id-es-hors-consensus",
-"type_contenu": "Balado",
-"date_publication": "2026-08-27",
-"langue": "fr"
-},
-{
 "source_id": "SRC-rss_0926e9635fba",
 "media_id": "985-chroniques",
 "titre": "Fréchette lance les hostilités sur le thème Trump: «C'est aux autres partis à essayer, eux, d'imposer leurs thèmes» | Les chroniques politiques du 98.5",
@@ -14111,15 +13774,6 @@
 "url": "https://omny.fm/shows/la-chronique-politique/campagne-lectorale-et-nouveaux-sondages-a-chauffe-en-tabarouette",
 "type_contenu": "Balado",
 "date_publication": "2026-09-14",
-"langue": "fr"
-},
-{
-"source_id": "SRC-rss_072947fb2792",
-"media_id": "985-chroniques",
-"titre": "Élections 2026: «Le premier vrai moment où Christine Fréchette est en déséquilibre» | Les chroniques politiques du 98.5",
-"url": "https://omny.fm/shows/la-chronique-politique/lections-2026-le-premier-vrai-moment-o-christine-fr-chette-est-en-d-s-quilibre",
-"type_contenu": "Balado",
-"date_publication": "2026-09-18",
 "langue": "fr"
 },
 {
@@ -14352,24 +14006,6 @@
 "media_id": "rizqy-villemure",
 "titre": "Deux ex-policiers accusés au criminel: «Plaider coupable est un facteur atténuant!», dit Me Bernier | Rizqy-Villemure",
 "url": "https://omny.fm/shows/rizqy-villemure/deux-ex-policiers-accus-s-au-criminel-plaider-coupable-est-un-facteur-att-nuant-dit-me-bernier",
-"type_contenu": "Balado",
-"date_publication": "2026-11-23",
-"langue": "fr"
-},
-{
-"source_id": "SRC-rss_578b68cb0cc4",
-"media_id": "rc-a-la-une",
-"titre": "Pas d'accord à la COP31 | À la une",
-"url": "http://feeds.feedburner.com/radio-canada/aLaUne",
-"type_contenu": "Balado",
-"date_publication": "2026-11-23",
-"langue": "fr"
-},
-{
-"source_id": "SRC-rss_9d2f053f2d55",
-"media_id": "lagace-matin",
-"titre": "Hypertrucages pornographiques: «Une agression numérique» -Marie-Claude Savard | Lagacé le matin",
-"url": "https://omny.fm/shows/lagace-le-matin/hypertrucages-pornographiques-une-agression-num-rique-marie-claude-savard",
 "type_contenu": "Balado",
 "date_publication": "2026-11-23",
 "langue": "fr"
@@ -16084,16 +15720,6 @@
 "actif": "Oui"
 },
 {
-"intervenant_id": "carl-marchand",
-"nom_public": "Carl Marchand",
-"type_intervenant": "Commentateur",
-"fonction": "",
-"organisation": "",
-"pays": "",
-"notes": "",
-"actif": "Oui"
-},
-{
 "intervenant_id": "catherine-gentilcourt",
 "nom_public": "Catherine Gentilcourt",
 "type_intervenant": "Intervenant",
@@ -16557,16 +16183,6 @@
 "intervenant_id": "julie-bourdon",
 "nom_public": "Julie Bourdon",
 "type_intervenant": "Intervenant",
-"fonction": "",
-"organisation": "",
-"pays": "",
-"notes": "",
-"actif": "Oui"
-},
-{
-"intervenant_id": "julie-jasmine-boudreau",
-"nom_public": "Julie-Jasmine Boudreau",
-"type_intervenant": "Commentateur",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -17221,7 +16837,7 @@
 }
 ],
 "metadata": {
-"updated_at": "2026-12-13T04:13:30+00:00",
+"updated_at": "2026-12-13T11:42:35+00:00",
 "source_label": "Fabric · ref_predictometre",
 "filtre": "validées + à vérifier"
 }
