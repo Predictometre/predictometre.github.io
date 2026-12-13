@@ -52,3 +52,12 @@
 /* Prédictions non vérifiées */
 .badges{display:inline-flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
 .badge.unverified{background:#f6f5ed;color:#76613e;border-color:#e8e1c8}
+.person-pick{position:relative}
+.sug{position:absolute;left:0;min-width:320px;top:100%;margin-top:4px;background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:0 6px 18px rgba(23,43,60,.14);z-index:20;max-height:360px;overflow:auto;padding:4px}
+.sug button{display:flex;justify-content:space-between;gap:10px;width:100%;border:0;background:transparent;text-align:left;padding:8px 10px;border-radius:6px;color:var(--ink);font-size:13px;font-weight:500}
+.sug button small{color:var(--muted);font-size:11px;white-space:nowrap}
+.sug button.act,.sug button:hover{background:#edf6f2}
+.sug-empty{padding:10px;color:var(--muted);font-size:12px;font-weight:400}
+.tl-tools{display:flex;gap:16px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+.sug[hidden]{display:none}
+.tl-hit.tl-empty{cursor:default}
