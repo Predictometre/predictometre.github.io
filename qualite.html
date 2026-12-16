@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Prédictomètre — Qualité des données</title><meta name="description" content="La qualité des données du Prédictomètre, source par source : transcription, identification des personnes et rendement du codage des prédictions."><link rel="stylesheet" href="style.css?v=8"></head>
+<body><header><a class="brand" href="./"><span class="mark">p.</span> prédictomètre<span class="beta">EXPLORATION</span></a><nav class="nav"><a href="./">Prédictions</a><a href="videos.html">Émissions analysées</a><a href="qualite.html" aria-current="page">Qualité des données</a></nav></header>
+<main><section class="intro"><div><div class="eyebrow">TRANSPARENCE</div><h1>La qualité<br><span>des données</span></h1><p>De l’enregistrement à la prédiction validée : ce que chaque source donne,<br class="desktop"> et où l’information se perd en chemin.</p></div><div class="source-note"><span class="live-dot"></span> DONNÉES DU REGISTRE<br><strong id="hours">Chargement…</strong><small id="syncDate"></small></div></section>
+<section id="metrics" class="metrics q-metrics" aria-label="Indicateurs"></section>
+
+<section class="panel q-panel" aria-labelledby="t1"><div class="eyebrow">1 · LE PARCOURS DES DONNÉES</div><h2 id="t1">De l’épisode à la prédiction validée</h2>
+<p class="muted">Une <strong>intervention</strong> est l’ensemble des prises de parole d’une personne dans un épisode. Seules les interventions d’une personne <strong>nommée</strong> peuvent être codées : on n’attribue jamais une prédiction à une voix anonyme. Les barres montrent la part de chaque étape par rapport à l’étape précédente.</p>
+<div class="q-scroll"><table class="q-table" id="funnel"></table></div></section>
+
+<section class="panel q-panel" aria-labelledby="t2"><div class="eyebrow">2 · LA TRANSCRIPTION</div><h2 id="t2">Ce que la machine a entendu</h2>
+<p class="muted">Les épisodes sont transcrits par WhisperX (modèle large-v3) avec séparation des voix. Le <strong>temps de parole nommé</strong> est la part du temps de parole attribuée à une personne identifiée plutôt qu’à « une voix ». Les <strong>segments retirés</strong> sont des phrases répétées à l’identique d’un segment à l’autre, un défaut connu de Whisper : on les écarte au nettoyage.</p>
+<div class="q-scroll"><table class="q-table" id="transcription"></table></div></section>
+
+<section class="panel q-panel" aria-labelledby="t3"><div class="eyebrow">3 · L’IDENTIFICATION DES PERSONNES</div><h2 id="t3">Qui parle, et avec quelle assurance</h2>
+<p class="muted">Chaque voix d’un épisode est rattachée à une personne à partir de la transcription et de la description de l’épisode (présentations, noms cités, rôle dans l’émission). Chaque rattachement porte un niveau de confiance. Les rattachements de confiance basse ne servent pas au codage.</p>
+<div id="confLegend" class="tl-legend q-legend"></div>
+<div class="q-scroll"><table class="q-table" id="identification"></table></div></section>
+
+<section class="panel q-panel" aria-labelledby="t4"><div class="eyebrow">4 · LE RENDEMENT DU CODAGE</div><h2 id="t4">Combien de prédictions, et à quel prix</h2>
+<p class="muted">Les interventions sont lues par gpt-5, qui en extrait les prédictions vérifiables. Les <strong>citations retrouvées</strong> mesurent la part des citations du modèle qu’on retrouve mot pour mot dans la transcription : c’est notre garde-fou contre les citations inventées. Le <strong>coût</strong> est estimé au tarif public de gpt-5 sans rabais de cache : c’est une borne haute.</p>
+<h3 class="q-h3">Par version de la consigne</h3>
+<div class="q-scroll"><table class="q-table" id="versions"></table></div>
+<h3 class="q-h3">Par source</h3>
+<div class="q-scroll"><table class="q-table" id="rendement"></table></div></section>
+
+<section class="method"><h3>Lire ces chiffres</h3><div>
+<p><strong>Toutes les sources ne sont pas codées.</strong> Les transcriptions de CNN nous sont fournies et servent à repérer les intervenants ; elles ne sont pas codées pour l’instant. Les totaux du haut de page les excluent.</p>
+<p><strong>Toutes les interventions ne sont pas encore codées.</strong> Le codage avance par lots quotidiens, sous un plafond de coût. Un faible taux de codage signale un arriéré, pas un défaut de la source.</p>
+<p><strong>Les versions de la consigne diffèrent.</strong> La v3.3b écarte les obligations (« il faut… ») et les prévisions vagues sans échéance ; elle couvre aussi les animateurs. Elle extrait donc moins de prédictions par intervention, mais plus solides.</p>
+</div></section>
+<footer>PRÉDICTOMÈTRE <span><span id="footerSource">Source : Fabric</span></span></footer></main><script src="qualite.js?v=1" defer></script></body></html>
