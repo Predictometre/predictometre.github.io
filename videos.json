@@ -8,7 +8,16 @@
 "date": "2026-12-16",
 "duree_min": 9,
 "url": "https://maurais-live.castos.com/episodes/selon-la-presse-la-ministre-nguyen-aurait-chrome-son-cv",
-"participants": [],
+"participants": [
+{
+"id": "dan-gravel",
+"role": "Animation"
+},
+{
+"id": "dominic-maurais",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -19,7 +28,20 @@
 "date": "2026-12-16",
 "duree_min": 16,
 "url": "https://le-retour-de-radio-x.castos.com/episodes/louis-deschenes-contrat-de-11m-discutable-au-rtc",
-"participants": [],
+"participants": [
+{
+"id": "stephane-lachance",
+"role": "Extrait"
+},
+{
+"id": "dany-houle",
+"role": "Animation"
+},
+{
+"id": "louis-deschenes",
+"role": "Journaliste"
+}
+],
 "predictions": 0
 },
 {
@@ -30,7 +52,20 @@
 "date": "2026-12-16",
 "duree_min": 26,
 "url": "https://le-retour-de-radio-x.castos.com/episodes/open-de-dh-largile-interdite-dans-les-ecoles-lexageration-se-poursuit",
-"participants": [],
+"participants": [
+{
+"id": "mel-trudel",
+"role": "Animation"
+},
+{
+"id": "jordan-boivin",
+"role": "Animation"
+},
+{
+"id": "dany-houle",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -41,7 +76,20 @@
 "date": "2026-12-16",
 "duree_min": 10,
 "url": "https://maurais-live.castos.com/episodes/perte-de-controle-totale-tutelle-exigee-la-vice-mairesse-est-la-belle-soeur-du-dg",
-"participants": [],
+"participants": [
+{
+"id": "dominic-maurais",
+"role": "Animation"
+},
+{
+"id": "dan-gravel",
+"role": "Animation"
+},
+{
+"id": "laurent-proulx",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -52,7 +100,24 @@
 "date": "2026-12-16",
 "duree_min": 7,
 "url": "https://ouellet-en-direct.castos.com/episodes/vu-sur-x-bijoux-medusa-une-montre-a-leffigie-de-la-surete-du-quebec",
-"participants": [],
+"participants": [
+{
+"id": "jc-ouellet",
+"role": "Animation"
+},
+{
+"id": "julien-duguay",
+"role": "Extrait"
+},
+{
+"id": "maxime-lacasse",
+"role": "Chroniqueur"
+},
+{
+"id": "patricia-vincent",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -63,7 +128,16 @@
 "date": "2026-12-16",
 "duree_min": 16,
 "url": "https://ouellet-en-direct.castos.com/episodes/joanne-marcotte-les-beaux-moments-de-lannee",
-"participants": [],
+"participants": [
+{
+"id": "joanne-marcotte",
+"role": "Chroniqueur"
+},
+{
+"id": "jc-ouellet",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -74,7 +148,28 @@
 "date": "2026-12-16",
 "duree_min": 20,
 "url": "https://ouellet-en-direct.castos.com/episodes/louis-deschenes-est-ce-que-la-ministre-anne-nguyen-est-une-menteuse",
-"participants": [],
+"participants": [
+{
+"id": "jc-ouellet",
+"role": "Animation"
+},
+{
+"id": "dimitri-soudas",
+"role": "Panelliste"
+},
+{
+"id": "louis-deschenes",
+"role": "Chroniqueur"
+},
+{
+"id": "maxime-lacasse",
+"role": "Panelliste"
+},
+{
+"id": "patricia-vincent",
+"role": "Panelliste"
+}
+],
 "predictions": 0
 },
 {
@@ -85,7 +180,24 @@
 "date": "2026-12-16",
 "duree_min": 21,
 "url": "https://maurais-live.castos.com/episodes/derapage-green-de-marchand-il-melange-el-nino-meteo-et-le-port-de-quebec",
-"participants": [],
+"participants": [
+{
+"id": "bruno-marchand",
+"role": "Extrait"
+},
+{
+"id": "stephane-lachance",
+"role": "Extrait"
+},
+{
+"id": "dominic-maurais",
+"role": "Animation"
+},
+{
+"id": "dan-gravel",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -96,7 +208,20 @@
 "date": "2026-12-16",
 "duree_min": 19,
 "url": "https://maurais-live.castos.com/episodes/il-faut-ladmettre-carney-detricote-les-affres-de-trudeau",
-"participants": [],
+"participants": [
+{
+"id": "dominic-maurais",
+"role": "Animation"
+},
+{
+"id": "pierre-hugues-boisvenu",
+"role": "Invité"
+},
+{
+"id": "jean-nicolas-tremblay",
+"role": "Chroniqueur"
+}
+],
 "predictions": 0
 },
 {
@@ -107,7 +232,16 @@
 "date": "2026-12-16",
 "duree_min": 58,
 "url": "https://ouellet-en-direct.castos.com/episodes/lintroduction-laicite-a-lecole-un-enfant-de-8-ans-ignore-parce-quil-parle-de-jesus-on-nest",
-"participants": [],
+"participants": [
+{
+"id": "patricia-vincent",
+"role": "Animation"
+},
+{
+"id": "dominique-dumas",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -118,7 +252,16 @@
 "date": "2026-12-16",
 "duree_min": 26,
 "url": "https://ouellet-en-direct.castos.com/episodes/dominique-dumas-anglais-intensif-a-levis-les-cours-sont-maintenus-place-au-recrutement-et-aux-so",
-"participants": [],
+"participants": [
+{
+"id": "jc-ouellet",
+"role": "Animation"
+},
+{
+"id": "dominique-dumas",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -129,8 +272,33 @@
 "date": "2026-12-16",
 "duree_min": 78,
 "url": "https://maurais-live.castos.com/episodes/a-4-la-caq-est-morte-et-presque-enterree",
-"participants": [],
-"predictions": 0
+"participants": [
+{
+"id": "stephane-lachance",
+"role": "Extrait"
+},
+{
+"id": "dan-gravel",
+"role": "Animation"
+},
+{
+"id": "dominic-maurais",
+"role": "Animation"
+},
+{
+"id": "laurent-proulx",
+"role": "Invité"
+},
+{
+"id": "bruno-marchand",
+"role": "Extrait"
+},
+{
+"id": "marc-roussin",
+"role": "Extrait"
+}
+],
+"predictions": 3
 },
 {
 "video_id": "rss_8066d19ec924",
@@ -140,7 +308,16 @@
 "date": "2026-12-16",
 "duree_min": 18,
 "url": "https://ouellet-en-direct.castos.com/episodes/mandana-javan-on-peut-vivre-tous-ensemble-en-respectant-les-traditions-de-chacun-sans-chercher-a",
-"participants": [],
+"participants": [
+{
+"id": "jc-ouellet",
+"role": "Animation"
+},
+{
+"id": "mandana-javan",
+"role": "Chroniqueur"
+}
+],
 "predictions": 0
 },
 {
@@ -151,7 +328,16 @@
 "date": "2026-12-16",
 "duree_min": 14,
 "url": "https://maurais-live.castos.com/episodes/le-nouveau-boss-du-rtc-doit-etre-un-redresseur-de-compagnie",
-"participants": [],
+"participants": [
+{
+"id": "stephane-lachance",
+"role": "Invité"
+},
+{
+"id": "dominic-maurais",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -162,8 +348,17 @@
 "date": "2026-12-16",
 "duree_min": 17,
 "url": "https://maurais-live.castos.com/episodes/carnage-en-allemagne-pres-de-200-000-emplois-perdus",
-"participants": [],
-"predictions": 0
+"participants": [
+{
+"id": "marc-bouchard",
+"role": "Invité"
+},
+{
+"id": "dominic-maurais",
+"role": "Animation"
+}
+],
+"predictions": 6
 },
 {
 "video_id": "rss_6549a0fafa2e",
@@ -173,8 +368,21 @@
 "date": "2026-12-16",
 "duree_min": 17,
 "url": "https://le-retour-de-radio-x.castos.com/episodes/donald-charette-et-lino-zambito-710-pour-le-pq-ils-ont-eu-amplement-le-temps-de-se-preparer-ma",
-"participants": [],
-"predictions": 0
+"participants": [
+{
+"id": "donald-charette",
+"role": "Chroniqueur"
+},
+{
+"id": "dany-houle",
+"role": "Animation"
+},
+{
+"id": "lino-zambito",
+"role": "Chroniqueur"
+}
+],
+"predictions": 2
 },
 {
 "video_id": "rss_6426a2111bbd",
@@ -184,7 +392,16 @@
 "date": "2026-12-16",
 "duree_min": 22,
 "url": "https://le-retour-de-radio-x.castos.com/episodes/p-a-methot-gta-6-et-perte-de-poids-importante-grace-au-jeune-intermittent",
-"participants": [],
+"participants": [
+{
+"id": "p-a-methot",
+"role": "Invité"
+},
+{
+"id": "dany-houle",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -195,7 +412,20 @@
 "date": "2026-12-16",
 "duree_min": 11,
 "url": "https://le-retour-de-radio-x.castos.com/episodes/la-ligne-ouverte-de-jordan-lachez-vous-votre-job-avec-70-m",
-"participants": [],
+"participants": [
+{
+"id": "dany-houle",
+"role": "Animation"
+},
+{
+"id": "jordan-boivin",
+"role": "Animation"
+},
+{
+"id": "mel-trudel",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -206,8 +436,17 @@
 "date": "2026-12-16",
 "duree_min": 16,
 "url": "https://ouellet-en-direct.castos.com/episodes/david-proulx-cyberattaques-avec-lia-les-politiciens-choisissent-de-mentir-pour-nous-laisser-tra",
-"participants": [],
-"predictions": 0
+"participants": [
+{
+"id": "patricia-vincent",
+"role": "Animation"
+},
+{
+"id": "david-proulx",
+"role": "Chroniqueur"
+}
+],
+"predictions": 2
 },
 {
 "video_id": "rss_3bd582a18aaa",
@@ -217,7 +456,16 @@
 "date": "2026-12-16",
 "duree_min": 17,
 "url": "https://le-retour-de-radio-x.castos.com/episodes/simon-saint-hilaire-nos-jeunes-sont-ils-peureux-ou-prudents",
-"participants": [],
+"participants": [
+{
+"id": "dany-houle",
+"role": "Animation"
+},
+{
+"id": "simon-saint-hilaire",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -228,7 +476,16 @@
 "date": "2026-12-16",
 "duree_min": 5,
 "url": "https://maurais-live.castos.com/episodes/trash-of-the-day-un-jacques-se-flash-le-penis-pas-mal-trop",
-"participants": [],
+"participants": [
+{
+"id": "dan-gravel",
+"role": "Animation"
+},
+{
+"id": "dominic-maurais",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -250,8 +507,17 @@
 "date": "2026-12-16",
 "duree_min": 14,
 "url": "https://maurais-live.castos.com/episodes/eloise-coulombe-raconte-son-annee-folle",
-"participants": [],
-"predictions": 0
+"participants": [
+{
+"id": "heloise-coulombe",
+"role": "Invité"
+},
+{
+"id": "dominic-maurais",
+"role": "Animation"
+}
+],
+"predictions": 1
 },
 {
 "video_id": "rss_0913ee72ab91",
@@ -261,7 +527,32 @@
 "date": "2026-12-16",
 "duree_min": 23,
 "url": "https://maurais-live.castos.com/episodes/presque-juste-pour-rire-ou-preque",
-"participants": [],
+"participants": [
+{
+"id": "dominic-maurais",
+"role": "Animation"
+},
+{
+"id": "dan-gravel",
+"role": "Animation"
+},
+{
+"id": "bruno-marchand",
+"role": "Invité"
+},
+{
+"id": "marc-roussin",
+"role": "Extrait"
+},
+{
+"id": "stephane-lachance",
+"role": "Journaliste"
+},
+{
+"id": "lisa-coulombe-leduc",
+"role": "Extrait"
+}
+],
 "predictions": 0
 },
 {
@@ -272,7 +563,16 @@
 "date": "2026-12-15",
 "duree_min": 37,
 "url": "https://maurais-live.castos.com/episodes/covid-radio-x-la-gauche-a-voulu-laneantir-cest-marc-lacroix-qui-a-eu-le-dernier-mot",
-"participants": [],
+"participants": [
+{
+"id": "marc-lacroix",
+"role": "Extrait"
+},
+{
+"id": "dominic-maurais",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -283,8 +583,21 @@
 "date": "2026-12-15",
 "duree_min": 34,
 "url": "https://maurais-live.castos.com/episodes/commission-dastous-mario-pelchat-et-le-maire-juneau-petent-des-coches",
-"participants": [],
-"predictions": 0
+"participants": [
+{
+"id": "marc-lacroix",
+"role": "Extrait"
+},
+{
+"id": "dan-gravel",
+"role": "Animation"
+},
+{
+"id": "dominic-maurais",
+"role": "Animation"
+}
+],
+"predictions": 1
 },
 {
 "video_id": "rss_dbc3f8e5efd9",
@@ -294,8 +607,29 @@
 "date": "2026-12-15",
 "duree_min": 62,
 "url": "https://ouellet-en-direct.castos.com/episodes/lintroduction-pierre-poilievre-toujours-le-meme-discours-le-meme-ton-robotique-et-un-parti-cons",
-"participants": [],
-"predictions": 0
+"participants": [
+{
+"id": "pierre-poilievre",
+"role": "Extrait"
+},
+{
+"id": "patricia-vincent",
+"role": "Animation"
+},
+{
+"id": "jc-ouellet",
+"role": "Animation"
+},
+{
+"id": "donovan-huppe",
+"role": "Invité"
+},
+{
+"id": "maxime-lacasse",
+"role": "Chroniqueur"
+}
+],
+"predictions": 2
 },
 {
 "video_id": "rss_d16f8fe6846d",
@@ -305,7 +639,20 @@
 "date": "2026-12-15",
 "duree_min": 19,
 "url": "https://ouellet-en-direct.castos.com/episodes/jean-francois-lisee-decorations-de-noel-letoile-et-la-creche-sont-des-symboles-chretiens-faut",
-"participants": [],
+"participants": [
+{
+"id": "patricia-vincent",
+"role": "Animation"
+},
+{
+"id": "jc-ouellet",
+"role": "Animation"
+},
+{
+"id": "jean-francois-lisee",
+"role": "Chroniqueur"
+}
+],
 "predictions": 0
 },
 {
@@ -316,8 +663,21 @@
 "date": "2026-12-15",
 "duree_min": 18,
 "url": "https://ouellet-en-direct.castos.com/episodes/sylvain-juneau-136-millions-pour-un-systeme-de-gestion-des-ressources-humaines-ca-ne-tient-pas",
-"participants": [],
-"predictions": 0
+"participants": [
+{
+"id": "jc-ouellet",
+"role": "Animation"
+},
+{
+"id": "sylvain-juneau",
+"role": "Chroniqueur"
+},
+{
+"id": "maxime-lacasse",
+"role": "Animation"
+}
+],
+"predictions": 2
 },
 {
 "video_id": "rss_ca8be61f4fa6",
@@ -327,7 +687,20 @@
 "date": "2026-12-15",
 "duree_min": 25,
 "url": "https://maurais-live.castos.com/episodes/dom-parle-a-poilievre-et-ca-provoque-enormement-de-reactions",
-"participants": [],
+"participants": [
+{
+"id": "pierre-poilievre",
+"role": "Invité"
+},
+{
+"id": "dominic-maurais",
+"role": "Animation"
+},
+{
+"id": "dan-gravel",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -349,7 +722,20 @@
 "date": "2026-12-15",
 "duree_min": 20,
 "url": "https://le-retour-de-radio-x.castos.com/episodes/roger-ferland-les-gangs-de-rue-sement-la-terreur-au-quebec",
-"participants": [],
+"participants": [
+{
+"id": "dany-houle",
+"role": "Animation"
+},
+{
+"id": "roger-ferland",
+"role": "Invité"
+},
+{
+"id": "jordan-boivin",
+"role": "Panelliste"
+}
+],
 "predictions": 0
 },
 {
@@ -360,7 +746,20 @@
 "date": "2026-12-15",
 "duree_min": 11,
 "url": "https://ouellet-en-direct.castos.com/episodes/vu-sur-x-dici-60-jours-on-pourrait-subir-une-cyberattaque-visant-nos-reseaux-dinfrastructures",
-"participants": [],
+"participants": [
+{
+"id": "jc-ouellet",
+"role": "Animation"
+},
+{
+"id": "maxime-lacasse",
+"role": "Chroniqueur"
+},
+{
+"id": "jonathan-dracohon",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -371,7 +770,24 @@
 "date": "2026-12-15",
 "duree_min": 19,
 "url": "https://le-retour-de-radio-x.castos.com/episodes/la-ligne-ouverte-de-jordan-special-nostalgie-quel-endroit-aimeriez-vous-voir-renaitre",
-"participants": [],
+"participants": [
+{
+"id": "jordan-boivin",
+"role": "Animation"
+},
+{
+"id": "mel-trudel",
+"role": "Animation"
+},
+{
+"id": "bob-edward",
+"role": "Invité"
+},
+{
+"id": "dany-houle",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -382,7 +798,16 @@
 "date": "2026-12-15",
 "duree_min": 14,
 "url": "https://maurais-live.castos.com/episodes/carney-est-le-faiseux-de-lannee",
-"participants": [],
+"participants": [
+{
+"id": "jean-francois-caron",
+"role": "Invité"
+},
+{
+"id": "dominic-maurais",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -393,8 +818,17 @@
 "date": "2026-12-15",
 "duree_min": 16,
 "url": "https://ouellet-en-direct.castos.com/episodes/anne-marie-laroche-demandeurs-dasile-le-pcq-veut-couper-dans-les-prestations-il-y-a-eu-des-abu",
-"participants": [],
-"predictions": 0
+"participants": [
+{
+"id": "anne-marie-laroche",
+"role": "Chroniqueur"
+},
+{
+"id": "patricia-vincent",
+"role": "Animation"
+}
+],
+"predictions": 1
 },
 {
 "video_id": "rss_61a6a365b201",
@@ -404,7 +838,24 @@
 "date": "2026-12-15",
 "duree_min": 22,
 "url": "https://le-retour-de-radio-x.castos.com/episodes/renaud-lavoie-son-moment-magique-avec-larkin-en-direct-de-la-glace-du-centre-bell",
-"participants": [],
+"participants": [
+{
+"id": "dany-houle",
+"role": "Animation"
+},
+{
+"id": "jordan-boivin",
+"role": "Panelliste"
+},
+{
+"id": "mel-trudel",
+"role": "Panelliste"
+},
+{
+"id": "renaud-lavoie",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -415,7 +866,24 @@
 "date": "2026-12-15",
 "duree_min": 15,
 "url": "https://le-retour-de-radio-x.castos.com/episodes/louis-deschenes-budget-de-levis-une-hausse-de-116-pour-une-maison-evaluee-a-400-000",
-"participants": [],
+"participants": [
+{
+"id": "steven-blainey",
+"role": "Extrait"
+},
+{
+"id": "olga-farman",
+"role": "Invité"
+},
+{
+"id": "louis-deschenes",
+"role": "Journaliste"
+},
+{
+"id": "dany-houle",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -426,8 +894,21 @@
 "date": "2026-12-15",
 "duree_min": 83,
 "url": "https://maurais-live.castos.com/episodes/argile-bannie-il-faut-exposer-les-abrutis-qui-ont-pris-cette-decision",
-"participants": [],
-"predictions": 0
+"participants": [
+{
+"id": "dan-gravel",
+"role": "Animation"
+},
+{
+"id": "dominic-maurais",
+"role": "Animation"
+},
+{
+"id": "magali-picard",
+"role": "Invité"
+}
+],
+"predictions": 1
 },
 {
 "video_id": "rss_47cd68186ba6",
@@ -437,7 +918,20 @@
 "date": "2026-12-15",
 "duree_min": 18,
 "url": "https://ouellet-en-direct.castos.com/episodes/donovan-huppe-une-eolienne-pres-de-son-erabliere-des-enjeux-qui-soulevent-des-inquietudes",
-"participants": [],
+"participants": [
+{
+"id": "jc-ouellet",
+"role": "Animation"
+},
+{
+"id": "maxime-lacasse",
+"role": "Animation"
+},
+{
+"id": "donovan-huppe",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -448,7 +942,16 @@
 "date": "2026-12-15",
 "duree_min": 17,
 "url": "https://ouellet-en-direct.castos.com/episodes/jordan-boivin-debat-entre-pat-et-jord-sur-connor-mcdavid-les-vedettes-sont-elles-toujours-protege",
-"participants": [],
+"participants": [
+{
+"id": "jordan-boivin",
+"role": "Chroniqueur"
+},
+{
+"id": "patricia-vincent",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -459,7 +962,20 @@
 "date": "2026-12-15",
 "duree_min": 20,
 "url": "https://maurais-live.castos.com/episodes/eric-duhaime-nous-deteste-magali-picard",
-"participants": [],
+"participants": [
+{
+"id": "dan-gravel",
+"role": "Animation"
+},
+{
+"id": "dominic-maurais",
+"role": "Animation"
+},
+{
+"id": "magali-picard",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -470,7 +986,20 @@
 "date": "2026-12-15",
 "duree_min": 10,
 "url": "https://le-retour-de-radio-x.castos.com/episodes/meli-melo-le-tribunal-des-fetes-acceptable-ou-inacceptable",
-"participants": [],
+"participants": [
+{
+"id": "dany-houle",
+"role": "Animation"
+},
+{
+"id": "jordan-boivin",
+"role": "Animation"
+},
+{
+"id": "mel-trudel",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -481,8 +1010,21 @@
 "date": "2026-12-15",
 "duree_min": 29,
 "url": "https://le-retour-de-radio-x.castos.com/episodes/open-de-dh-agression-sexuelle-collective-il-veut-eviter-la-prison-pour-ne-pas-etre-expulse",
-"participants": [],
-"predictions": 0
+"participants": [
+{
+"id": "mel-trudel",
+"role": "Animation"
+},
+{
+"id": "dany-houle",
+"role": "Animation"
+},
+{
+"id": "jordan-boivin",
+"role": "Animation"
+}
+],
+"predictions": 1
 },
 {
 "video_id": "rss_1282e769f5ef",
@@ -492,7 +1034,20 @@
 "date": "2026-12-15",
 "duree_min": 7,
 "url": "https://le-retour-de-radio-x.castos.com/episodes/les-news-de-jordan-ottawa-vous-conseille-de-garder-de-largent-comptant-a-la-maison",
-"participants": [],
+"participants": [
+{
+"id": "mel-trudel",
+"role": "Panelliste"
+},
+{
+"id": "jordan-boivin",
+"role": "Chroniqueur"
+},
+{
+"id": "dany-houle",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -503,8 +1058,21 @@
 "date": "2026-12-14",
 "duree_min": 17,
 "url": "https://maurais-live.castos.com/episodes/poilievre-traine-dans-les-sondages-le-chef-est-profondement-dans-le-rouge",
-"participants": [],
-"predictions": 0
+"participants": [
+{
+"id": "philippe-gifournier",
+"role": "Chroniqueur"
+},
+{
+"id": "dominic-maurais",
+"role": "Animation"
+},
+{
+"id": "dan-gravel",
+"role": "Animation"
+}
+],
+"predictions": 6
 },
 {
 "video_id": "rss_e2b932984c54",
@@ -514,7 +1082,20 @@
 "date": "2026-12-14",
 "duree_min": 16,
 "url": "https://le-retour-de-radio-x.castos.com/episodes/rodolphe-husny-g20-a-quoi-faut-il-sattendre",
-"participants": [],
+"participants": [
+{
+"id": "dany-houle",
+"role": "Animation"
+},
+{
+"id": "rodolphe-hosny",
+"role": "Invité"
+},
+{
+"id": "eric-duhaime",
+"role": "Extrait"
+}
+],
 "predictions": 0
 },
 {
@@ -525,7 +1106,24 @@
 "date": "2026-12-14",
 "duree_min": 18,
 "url": "https://le-retour-de-radio-x.castos.com/episodes/web-o-max-dans-la-vie-dune-femme-puppy-play",
-"participants": [],
+"participants": [
+{
+"id": "veronique-blanchette",
+"role": "Extrait"
+},
+{
+"id": "mel-trudel",
+"role": "Animation"
+},
+{
+"id": "jordan-boivin",
+"role": "Chroniqueur"
+},
+{
+"id": "dany-houle",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -536,7 +1134,12 @@
 "date": "2026-12-14",
 "duree_min": 15,
 "url": "https://maurais-live.castos.com/episodes/les-oilers-vont-gagner-la-coupe",
-"participants": [],
+"participants": [
+{
+"id": "dominic-maurais",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -547,8 +1150,17 @@
 "date": "2026-12-14",
 "duree_min": 20,
 "url": "https://ouellet-en-direct.castos.com/episodes/pierre-couture-inflation-au-quebec-tout-coute-plus-cher",
-"participants": [],
-"predictions": 0
+"participants": [
+{
+"id": "jc-ouellet",
+"role": "Animation"
+},
+{
+"id": "pierre-couture",
+"role": "Chroniqueur"
+}
+],
+"predictions": 2
 },
 {
 "video_id": "rss_b116511971d6",
@@ -558,7 +1170,20 @@
 "date": "2026-12-14",
 "duree_min": 24,
 "url": "https://le-retour-de-radio-x.castos.com/episodes/la-ligne-ouverte-de-jordan-cameras-residentielles-jusquou-va-la-surveillance",
-"participants": [],
+"participants": [
+{
+"id": "mel-trudel",
+"role": "Animation"
+},
+{
+"id": "dany-houle",
+"role": "Animation"
+},
+{
+"id": "jordan-boivin",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -569,7 +1194,16 @@
 "date": "2026-12-14",
 "duree_min": 17,
 "url": "https://maurais-live.castos.com/episodes/verville-imite-pspp-live",
-"participants": [],
+"participants": [
+{
+"id": "pierre-verville",
+"role": "Invité"
+},
+{
+"id": "dominic-maurais",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -580,8 +1214,17 @@
 "date": "2026-12-14",
 "duree_min": 17,
 "url": "https://maurais-live.castos.com/episodes/on-vous-fera-croire-quon-verdit-st-roch-ne-nous-prenez-pas-pour-des-innocents",
-"participants": [],
-"predictions": 0
+"participants": [
+{
+"id": "dominic-maurais",
+"role": "Animation"
+},
+{
+"id": "anne-guerette",
+"role": "Chroniqueur"
+}
+],
+"predictions": 2
 },
 {
 "video_id": "rss_a236550a7092",
@@ -591,7 +1234,20 @@
 "date": "2026-12-14",
 "duree_min": 17,
 "url": "https://le-retour-de-radio-x.castos.com/episodes/lopen-de-dh-traiteur-gastronomie-des-services-pour-toutes-les-occasions",
-"participants": [],
+"participants": [
+{
+"id": "emilie-carbonneau",
+"role": "Invité"
+},
+{
+"id": "jordan-boivin",
+"role": "Animation"
+},
+{
+"id": "dany-houle",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -602,8 +1258,25 @@
 "date": "2026-12-14",
 "duree_min": 20,
 "url": "https://ouellet-en-direct.castos.com/episodes/louis-deschenes-tramway-de-quebec-bruno-marchand-a-perdu-le-controle-du-projet",
-"participants": [],
-"predictions": 0
+"participants": [
+{
+"id": "donald-charette",
+"role": "Invité"
+},
+{
+"id": "louis-deschenes",
+"role": "Chroniqueur"
+},
+{
+"id": "helenie-lepage",
+"role": "Extrait"
+},
+{
+"id": "jc-ouellet",
+"role": "Animation"
+}
+],
+"predictions": 2
 },
 {
 "video_id": "rss_7243a401a0a3",
@@ -613,7 +1286,20 @@
 "date": "2026-12-14",
 "duree_min": 16,
 "url": "https://maurais-live.castos.com/episodes/il-ny-aura-pas-de-referendum",
-"participants": [],
+"participants": [
+{
+"id": "marc-gosson",
+"role": "Invité"
+},
+{
+"id": "eric-bouchard",
+"role": "Invité"
+},
+{
+"id": "dominic-maurais",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -624,7 +1310,16 @@
 "date": "2026-12-14",
 "duree_min": 26,
 "url": "https://le-retour-de-radio-x.castos.com/episodes/stephane-monette-et-yan-monette-ou-sont-passes-les-chevreuils",
-"participants": [],
+"participants": [
+{
+"id": "stephane-monpetit",
+"role": "Invité"
+},
+{
+"id": "yan-monette",
+"role": "Invité"
+}
+],
 "predictions": 0
 },
 {
@@ -635,7 +1330,16 @@
 "date": "2026-12-14",
 "duree_min": 16,
 "url": "https://maurais-live.castos.com/episodes/le-fait-saillant-le-pq-chasse-de-la-region-de-quebec",
-"participants": [],
+"participants": [
+{
+"id": "dominic-maurais",
+"role": "Animation"
+},
+{
+"id": "dan-gravel",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -646,8 +1350,17 @@
 "date": "2026-12-14",
 "duree_min": 17,
 "url": "https://le-retour-de-radio-x.castos.com/episodes/les-news-de-jordan-le-retour-de-dunkin-donuts-au-quebec-et-le-fameux-lave-vaisselle-de-lhopital",
-"participants": [],
-"predictions": 0
+"participants": [
+{
+"id": "dany-houle",
+"role": "Animation"
+},
+{
+"id": "jordan-boivin",
+"role": "Chroniqueur"
+}
+],
+"predictions": 3
 },
 {
 "video_id": "rss_35499b536eb3",
@@ -657,7 +1370,16 @@
 "date": "2026-12-14",
 "duree_min": 24,
 "url": "https://ouellet-en-direct.castos.com/episodes/dominic-maurais-on-accueille-trop-dhommes-le-canada-est-un-pays-a-la-derive",
-"participants": [],
+"participants": [
+{
+"id": "maxime-lacasse",
+"role": "Panelliste"
+},
+{
+"id": "dominic-maurais",
+"role": "Chroniqueur"
+}
+],
 "predictions": 0
 },
 {
@@ -668,8 +1390,17 @@
 "date": "2026-12-14",
 "duree_min": 19,
 "url": "https://ouellet-en-direct.castos.com/episodes/vu-sur-x-les-emplois-manuels-vont-perdurer-pour-encore-5-a-10-ans",
-"participants": [],
-"predictions": 0
+"participants": [
+{
+"id": "maxime-lacasse",
+"role": "Chroniqueur"
+},
+{
+"id": "patricia-vincent",
+"role": "Animation"
+}
+],
+"predictions": 1
 },
 {
 "video_id": "rss_0b8ea24b0dd6",
@@ -679,7 +1410,16 @@
 "date": "2026-12-14",
 "duree_min": 59,
 "url": "https://ouellet-en-direct.castos.com/episodes/lintroduction-hopital-fleury-il-faut-une-demande-dacces-a-linformation-pour-connaitre-la-date",
-"participants": [],
+"participants": [
+{
+"id": "maxime-lacasse",
+"role": "Panelliste"
+},
+{
+"id": "patricia-vincent",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -690,8 +1430,17 @@
 "date": "2026-12-14",
 "duree_min": 16,
 "url": "https://ouellet-en-direct.castos.com/episodes/simon-legault-le-phenomene-el-nino-un-hiver-plus-variable-et-plus-difficile-a-prevoir",
-"participants": [],
-"predictions": 0
+"participants": [
+{
+"id": "simon-legault",
+"role": "Invité"
+},
+{
+"id": "jc-ouellet",
+"role": "Animation"
+}
+],
+"predictions": 7
 },
 {
 "video_id": "rss_eb949a5b130d",
@@ -993,7 +1742,20 @@
 "date": "2026-12-11",
 "duree_min": 15,
 "url": "https://ouellet-en-direct.castos.com/episodes/mel-trudel-gta-6-les-impacts-positifs-et-negatifs-sur-votre-couple",
-"participants": [],
+"participants": [
+{
+"id": "maxime-lacasse",
+"role": "Panelliste"
+},
+{
+"id": "jc-ouellet",
+"role": "Animation"
+},
+{
+"id": "mel-trudel",
+"role": "Chroniqueur"
+}
+],
 "predictions": 0
 },
 {
@@ -1048,7 +1810,20 @@
 "date": "2026-12-11",
 "duree_min": 14,
 "url": "https://le-retour-de-radio-x.castos.com/episodes/fred-dorion-amq-premiere-wllington-de-porcduxelles-forestieres-et-sauce-au-cidre-et-a-lerable",
-"participants": [],
+"participants": [
+{
+"id": "fred-dorion",
+"role": "Invité"
+},
+{
+"id": "dany-houle",
+"role": "Animation"
+},
+{
+"id": "jordan-boivin",
+"role": "Panelliste"
+}
+],
 "predictions": 0
 },
 {
@@ -1087,8 +1862,21 @@
 "date": "2026-12-11",
 "duree_min": 8,
 "url": "https://le-retour-de-radio-x.castos.com/episodes/martin-danjou-salon-auto-sport-quebec-2027-56-ans-de-passion-automobile-promo-jusquau-22-dece",
-"participants": [],
-"predictions": 0
+"participants": [
+{
+"id": "jordan-boivin",
+"role": "Panelliste"
+},
+{
+"id": "martin-d-anjou",
+"role": "Invité"
+},
+{
+"id": "dany-houle",
+"role": "Animation"
+}
+],
+"predictions": 1
 },
 {
 "video_id": "rss_6a61fd8b052d",
@@ -1186,7 +1974,16 @@
 "date": "2026-12-11",
 "duree_min": 15,
 "url": "https://ouellet-en-direct.castos.com/episodes/stephane-fiset-canadiens-de-montreal-ils-ont-tellement-peur-de-faire-des-erreurs-quils-en-font",
-"participants": [],
+"participants": [
+{
+"id": "stephane-fiset",
+"role": "Chroniqueur"
+},
+{
+"id": "jc-ouellet",
+"role": "Animation"
+}
+],
 "predictions": 0
 },
 {
@@ -47976,8 +48773,12 @@
 "url": "https://omny.fm/shows/signe-levesque/les-partis-ont-investi-455-000-sur-meta-pendant-la-campagne-on-est-pris-dans-le-pi-ge-des-gafam",
 "participants": [
 {
+"id": "christian-dufour",
+"role": "Chroniqueur"
+},
+{
 "id": "denis-levesque",
-"role": "Panelliste"
+"role": "Animation"
 },
 {
 "id": "marie-france-bazot",
@@ -47990,10 +48791,6 @@
 {
 "id": "philippe-gendreau",
 "role": "Invité"
-},
-{
-"id": "christian-dufour",
-"role": "Chroniqueur"
 }
 ],
 "predictions": 0
@@ -90328,10 +91125,6 @@
 "url": "https://omny.fm/shows/la-commission/nouvelles-menaces-tarifaires-ma-pr-occupation-cest-que-nos-entreprises-d-m-nagent-du-c-t-am-ricain",
 "participants": [
 {
-"id": "valerie-beaudoin",
-"role": "Animation"
-},
-{
 "id": "pierre-barriot",
 "role": "Invité"
 },
@@ -90349,6 +91142,10 @@
 },
 {
 "id": "jean-sebastien-hamal",
+"role": "Animation"
+},
+{
+"id": "valerie-beaudoin",
 "role": "Animation"
 }
 ],
@@ -112168,18 +112965,6 @@
 "url": "https://transcripts.cnn.com/show/cnc/date/2026-06-10/segment/04",
 "participants": [
 {
-"id": "john-berman",
-"role": "Animation"
-},
-{
-"id": "harry-enten",
-"role": "Panelliste"
-},
-{
-"id": "kate-bolduan",
-"role": "Animation"
-},
-{
 "id": "tom-kloza",
 "role": "Invité"
 },
@@ -112202,6 +112987,18 @@
 {
 "id": "nick-watt",
 "role": "Journaliste"
+},
+{
+"id": "john-berman",
+"role": "Animation"
+},
+{
+"id": "harry-enten",
+"role": "Panelliste"
+},
+{
+"id": "kate-bolduan",
+"role": "Animation"
 },
 {
 "id": "arlette-saenz",
@@ -134944,6 +135741,14 @@
 "url": "https://omny.fm/shows/le-quebec-maintenant/attaques-haineuses-un-attach-de-presse-de-bruno-marchand-cibl-par-des-propos-homophobes",
 "participants": [
 {
+"id": "jean-simard",
+"role": "Invité"
+},
+{
+"id": "dominique-trincan",
+"role": "Invité"
+},
+{
 "id": "cedrik-verreault",
 "role": "Invité"
 },
@@ -134954,14 +135759,6 @@
 {
 "id": "antoine-robitaille",
 "role": "Journaliste"
-},
-{
-"id": "jean-simard",
-"role": "Invité"
-},
-{
-"id": "dominique-trincan",
-"role": "Invité"
 }
 ],
 "predictions": 2
@@ -392357,6 +393154,10 @@
 "url": "https://transcripts.cnn.com/show/cnc/date/2024-10-07/segment/05",
 "participants": [
 {
+"id": "aisha-mills",
+"role": "Extrait"
+},
+{
 "id": "kate-bolduan",
 "role": "Animation"
 },
@@ -392391,10 +393192,6 @@
 {
 "id": "alayna-treene",
 "role": "Journaliste"
-},
-{
-"id": "aisha-mills",
-"role": "Panelliste"
 },
 {
 "id": "lanhee-chen",
@@ -464369,10 +465166,6 @@
 "url": "https://transcripts.cnn.com/show/cnc/date/2024-04-16/segment/04",
 "participants": [
 {
-"id": "mitch-landrieu",
-"role": "Invité"
-},
-{
 "id": "kate-bolduan",
 "role": "Animation"
 },
@@ -464435,6 +465228,10 @@
 {
 "id": "harry-enten",
 "role": "Journaliste"
+},
+{
+"id": "mitch-landrieu",
+"role": "Invité"
 }
 ],
 "predictions": 0
@@ -483865,18 +484662,6 @@
 "url": "https://transcripts.cnn.com/show/cnc/date/2024-02-29/segment/03",
 "participants": [
 {
-"id": "hochul",
-"role": "Invité"
-},
-{
-"id": "katelyn-polantz",
-"role": "Journaliste"
-},
-{
-"id": "jennifer-rodgers",
-"role": "Panelliste"
-},
-{
 "id": "john-berman",
 "role": "Animation"
 },
@@ -483907,6 +484692,18 @@
 {
 "id": "kathy-hochul",
 "role": "Invité"
+},
+{
+"id": "hochul",
+"role": "Invité"
+},
+{
+"id": "katelyn-polantz",
+"role": "Journaliste"
+},
+{
+"id": "jennifer-rodgers",
+"role": "Panelliste"
 }
 ],
 "predictions": 0
@@ -562172,18 +562969,6 @@
 "url": "https://transcripts.cnn.com/show/cnc/date/2023-08-31/segment/06",
 "participants": [
 {
-"id": "rahel-solomon",
-"role": "Animation"
-},
-{
-"id": "vic-micolucci",
-"role": "Invité"
-},
-{
-"id": "miss-hope",
-"role": "Invité"
-},
-{
 "id": "paul-mccartney",
 "role": "Invité"
 },
@@ -562193,6 +562978,18 @@
 },
 {
 "id": "anna-king",
+"role": "Invité"
+},
+{
+"id": "rahel-solomon",
+"role": "Animation"
+},
+{
+"id": "vic-micolucci",
+"role": "Invité"
+},
+{
+"id": "miss-hope",
 "role": "Invité"
 },
 {
@@ -641691,6 +642488,26 @@
 "url": "https://transcripts.cnn.com/show/sotu/date/2019-06-30/segment/01",
 "participants": [
 {
+"id": "donald-trump",
+"role": "Invité"
+},
+{
+"id": "keilar",
+"role": "Invité"
+},
+{
+"id": "kamala-harris",
+"role": "Invité"
+},
+{
+"id": "julian-castro",
+"role": "Invité"
+},
+{
+"id": "will-ripley",
+"role": "Journaliste"
+},
+{
 "id": "james-clapper",
 "role": "Panelliste"
 },
@@ -641737,26 +642554,6 @@
 {
 "id": "sean-spicer",
 "role": "Invité"
-},
-{
-"id": "donald-trump",
-"role": "Invité"
-},
-{
-"id": "keilar",
-"role": "Invité"
-},
-{
-"id": "kamala-harris",
-"role": "Invité"
-},
-{
-"id": "julian-castro",
-"role": "Invité"
-},
-{
-"id": "will-ripley",
-"role": "Journaliste"
 }
 ],
 "predictions": 0
@@ -671631,38 +672428,6 @@
 "url": "https://transcripts.cnn.com/show/sotu/date/2012-04-01/segment/02",
 "participants": [
 {
-"id": "dana-bash",
-"role": "Extrait"
-},
-{
-"id": "mitt-romney",
-"role": "Extrait"
-},
-{
-"id": "former-sen-rick-santorum",
-"role": "Extrait"
-},
-{
-"id": "former-gov-mitt-romney",
-"role": "Extrait"
-},
-{
-"id": "former-rep-newt-gingrich",
-"role": "Extrait"
-},
-{
-"id": "former-president-george-h-w-bush",
-"role": "Extrait"
-},
-{
-"id": "bush",
-"role": "Extrait"
-},
-{
-"id": "barack-obama",
-"role": "Extrait"
-},
-{
 "id": "candy-crowley",
 "role": "Invité"
 },
@@ -671700,6 +672465,38 @@
 },
 {
 "id": "marco-rubio",
+"role": "Extrait"
+},
+{
+"id": "dana-bash",
+"role": "Extrait"
+},
+{
+"id": "mitt-romney",
+"role": "Extrait"
+},
+{
+"id": "former-sen-rick-santorum",
+"role": "Extrait"
+},
+{
+"id": "former-gov-mitt-romney",
+"role": "Extrait"
+},
+{
+"id": "former-rep-newt-gingrich",
+"role": "Extrait"
+},
+{
+"id": "former-president-george-h-w-bush",
+"role": "Extrait"
+},
+{
+"id": "bush",
+"role": "Extrait"
+},
+{
+"id": "barack-obama",
 "role": "Extrait"
 },
 {
@@ -681501,6 +682298,7 @@
 "anne-applebaum": "Anne Applebaum",
 "anne-cunningham": "Anne Cunningham",
 "anne-fogel": "Anne Fogel",
+"anne-guerette": "Anne Guérette",
 "anne-hidalgo": "Anne Hidalgo",
 "anne-kirkpatrick": "Anne Kirkpatrick",
 "anne-meara": "Anne Meara",
@@ -681515,6 +682313,7 @@
 "anne-lovely-etienne": "Anne-Lovely Etienne",
 "anne-marie-dussault": "Anne-Marie Dussault",
 "anne-marie-green": "Anne-Marie Green",
+"anne-marie-laroche": "Anne-Marie Laroche",
 "anne-marie-etier": "Anne-Marie Étier",
 "anne-renee-desbiens": "Anne-Renée Desbiens",
 "anne-elisabeth-lapointe": "Anne-Élisabeth Lapointe",
@@ -682333,6 +683132,7 @@
 "bob-dalton": "Bob Dalton",
 "bob-dole": "Bob Dole",
 "bob-dylan": "Bob Dylan",
+"bob-edward": "Bob Edward",
 "bob-ferguson": "Bob Ferguson",
 "bob-ferguson-washington": "Bob Ferguson Washington",
 "bob-filner": "Bob Filner",
@@ -684324,6 +685124,7 @@
 "dan-goedken": "Dan Goedken",
 "dan-gold": "Dan Gold",
 "dan-goldman": "Dan Goldman",
+"dan-gravel": "Dan Gravel",
 "dan-horwitz": "Dan Horwitz",
 "dan-hurley": "Dan Hurley",
 "dan-ives": "Dan Ives",
@@ -684479,6 +685280,7 @@
 "danny-wilson": "Danny Wilson",
 "dante-hamilton": "Dante Hamilton",
 "dany-dube": "Dany Dubé",
+"dany-houle": "Dany Houle",
 "dany-turcotte": "Dany Turcotte",
 "danya-perry": "Danya Perry",
 "daphne-psaledakis": "Daphne Psaledakis",
@@ -685132,6 +685934,7 @@
 "dominic-gagnon": "Dominic Gagnon",
 "dominic-hodson": "Dominic Hodson",
 "dominic-leblanc": "Dominic LeBlanc",
+"dominic-maurais": "Dominic Maurais",
 "dominic-patten": "Dominic Patten",
 "dominic-sessa": "Dominic Sessa",
 "dominic-wagner": "Dominic Wagner",
@@ -685144,6 +685947,7 @@
 "dominique-brisson": "Dominique Brisson",
 "dominique-dawes": "Dominique Dawes",
 "dominique-desfosse": "Dominique Desfossé",
+"dominique-dumas": "Dominique Dumas",
 "dominique-lamontagne": "Dominique Lamontagne",
 "dominique-leblanc": "Dominique Leblanc",
 "dominique-plouffe": "Dominique Plouffe",
@@ -685175,6 +685979,7 @@
 "donald-ayer": "Donald Ayer",
 "donald-beauchamp": "Donald Beauchamp",
 "donald-bickel": "Donald Bickel",
+"donald-charette": "Donald Charette",
 "donald-condie": "Donald Condie",
 "donald-fagen": "Donald Fagen",
 "donald-goodacre": "Donald Goodacre",
@@ -685216,6 +686021,7 @@
 "donnelly": "Donnelly",
 "donovan": "Donovan",
 "donovan-clingan": "Donovan Clingan",
+"donovan-huppe": "Donovan Huppé",
 "donovan-mikesell": "Donovan Mikesell",
 "donovan-mitchell": "Donovan Mitchell",
 "donovan-smith": "Donovan Smith",
@@ -686283,6 +687089,7 @@
 "fred-bastien": "Fred Bastien",
 "fred-campbell": "Fred Campbell",
 "fred-demers": "Fred Demers",
+"fred-dorion": "Fred Dorion",
 "fred-hagan": "Fred Hagan",
 "fred-hoiberg": "Fred Hoiberg",
 "fred-mccoy": "Fred McCoy",
@@ -687383,6 +688190,7 @@
 "helene-buzzetti": "Hélène Buzzetti",
 "helene-laurendeau": "Hélène Laurendeau",
 "helene-michaud": "Hélène Michaud",
+"helenie-lepage": "Hélénie Lepage",
 "ian-bremmer": "Ian Bremmer",
 "ian-lee": "Ian Lee",
 "ian-mercer": "Ian Mercer",
@@ -687554,6 +688362,7 @@
 "j-j-mccarthy": "J.j. McCarthy",
 "j-j-reddick": "J.j. Reddick",
 "j-j-redick": "J.j. Redick",
+"jc-ouellet": "JC Ouellet",
 "jean-sebastien-hamal": "JEAN-SÉBASTIEN HAMAL",
 "joannie-gauthier": "JOANNIE GAUTHIER",
 "ja-morant": "Ja Morant",
@@ -688035,6 +688844,7 @@
 "jean-francois-bertholet": "Jean-François Bertholet",
 "jean-francois-biron": "Jean-François Biron",
 "jean-francois-bedard": "Jean-François Bédard",
+"jean-francois-caron": "Jean-François Caron",
 "jean-francois-chicoine": "Jean-François Chicoine",
 "jean-francois-dany": "Jean-François Dany",
 "jean-francois-degagne": "Jean-François Degagné",
@@ -688066,6 +688876,7 @@
 "jean-michel-dufaux": "Jean-Michel Dufaux",
 "jean-michel-leprince": "Jean-Michel Leprince",
 "jean-nicolas-aube": "Jean-Nicolas Aubé",
+"jean-nicolas-tremblay": "Jean-Nicolas Tremblay",
 "jean-olivier-berthiaume": "Jean-Olivier Berthiaume",
 "jean-pascal-van-ypersele": "Jean-Pascal Van Ypersele",
 "jean-patrick-balleux": "Jean-Patrick Balleux",
@@ -688538,6 +689349,7 @@
 "joanne-castonguay": "Joanne Castonguay",
 "joanne-leblanc": "Joanne Leblanc",
 "joanne-liu": "Joanne Liu",
+"joanne-marcotte": "Joanne Marcotte",
 "joannie-dupre-roussel": "Joannie Dupré-Roussel",
 "joao-paula": "Joao Paula",
 "joao-paulo": "Joao Paulo",
@@ -688897,6 +689709,7 @@
 "jonathan-decuir": "Jonathan Decuir",
 "jonathan-dekel-chen": "Jonathan Dekel-Chen",
 "jonathan-diamandis": "Jonathan Diamandis",
+"jonathan-dracohon": "Jonathan Dracohon",
 "jonathan-durand-folco": "Jonathan Durand Folco",
 "jonathan-fahey": "Jonathan Fahey",
 "jonathan-finder": "Jonathan Finder",
@@ -688954,6 +689767,7 @@
 "jor-el-bolden": "Jor'el Bolden",
 "joran-van-der-sloot": "Joran Van Der Sloot",
 "jordan": "Jordan",
+"jordan-boivin": "Jordan Boivin",
 "jordan-carlos": "Jordan Carlos",
 "jordan-chiles": "Jordan Chiles",
 "jordan-conradson": "Jordan Conradson",
@@ -689213,6 +690027,7 @@
 "julien-bellac": "Julien Bellac",
 "julien-cabana": "Julien Cabana",
 "julien-cavanagh": "Julien Cavanagh",
+"julien-duguay": "Julien Duguay",
 "julien-fizet": "Julien Fizet",
 "julien-henault-rattel": "Julien Henault-Rattel",
 "julien-medusa": "Julien Medusa",
@@ -690477,6 +691292,7 @@
 "lindsey-vonn": "Lindsey Vonn",
 "lindy-west": "Lindy West",
 "linnea-geiss": "Linnea Geiss",
+"lino-zambito": "Lino Zambito",
 "linsey-davis": "Linsey Davis",
 "linus-van-pelt": "Linus Van Pelt",
 "linvill": "Linvill",
@@ -690500,6 +691316,7 @@
 "lisa-bonet": "Lisa Bonet",
 "lisa-bonner": "Lisa Bonner",
 "lisa-brenneman": "Lisa Brenneman",
+"lisa-coulombe-leduc": "Lisa Coulombe-Leduc",
 "lisa-cupid": "Lisa Cupid",
 "lisa-dabby": "Lisa Dabby",
 "lisa-dembowski": "Lisa Dembowski",
@@ -690653,6 +691470,7 @@
 "louis-blouin": "Louis Blouin",
 "louis-caldera": "Louis Caldera",
 "louis-dejoy": "Louis Dejoy",
+"louis-deschenes": "Louis Deschênes",
 "louis-freeh": "Louis Freeh",
 "louis-garneau": "Louis Garneau",
 "louis-gohmert": "Louis Gohmert",
@@ -690959,6 +691777,7 @@
 "man-3": "Man 3",
 "man-4": "Man 4",
 "manchin": "Manchin",
+"mandana-javan": "Mandana Javan",
 "mandani": "Mandani",
 "mandel": "Mandel",
 "mandi-jenkins": "Mandi Jenkins",
@@ -691005,6 +691824,7 @@
 "marc-anthony": "Marc Anthony",
 "marc-bellemare": "Marc Bellemare",
 "marc-berman": "Marc Berman",
+"marc-bouchard": "Marc Bouchard",
 "marc-boudreau": "Marc Boudreau",
 "marc-briere": "Marc Brière",
 "marc-brunet": "Marc Brunet",
@@ -691016,10 +691836,12 @@
 "marc-fogel-american-freed-from-wrongful-detention-in-russia": "Marc Fogel American Freed From Wrongful Detention In Russia",
 "marc-fortin": "Marc Fortin",
 "marc-gagnon": "Marc Gagnon",
+"marc-gosson": "Marc Gosson",
 "marc-griffin": "Marc Griffin",
 "marc-kasowitz": "Marc Kasowitz",
 "marc-keast": "Marc Keast",
 "marc-labreche": "Marc Labrèche",
+"marc-lacroix": "Marc Lacroix",
 "marc-lamont-hill": "Marc Lamont Hill",
 "marc-laurendeau": "Marc Laurendeau",
 "marc-lefrancois": "Marc Lefrançois",
@@ -691033,6 +691855,7 @@
 "marc-parent": "Marc Parent",
 "marc-range": "Marc Rangé",
 "marc-rousseau": "Marc Rousseau",
+"marc-roussin": "Marc Roussin",
 "marc-short": "Marc Short",
 "marc-soloway": "Marc Soloway",
 "marc-stewart": "Marc Stewart",
@@ -691361,6 +692184,7 @@
 "martin-blot": "Martin Blot",
 "martin-carli": "Martin Carli",
 "martin-caron": "Martin Caron",
+"martin-d-anjou": "Martin D'Anjou",
 "martin-de-luca": "Martin De Luca",
 "martin-dempsey": "Martin Dempsey",
 "martin-descarreaux": "Martin Descarreaux",
@@ -691651,6 +692475,7 @@
 "maxime-bergeron": "Maxime Bergeron",
 "maxime-bolduc": "Maxime Bolduc",
 "maxime-houde": "Maxime Houde",
+"maxime-lacasse": "Maxime Lacasse",
 "maxime-laliberte": "Maxime Laliberté",
 "maxime-langlois": "Maxime Langlois",
 "maxime-leclerc": "Maxime Leclerc",
@@ -692510,6 +693335,7 @@
 "myriam-segal": "Myriam Ségal",
 "myron-gates": "Myron Gates",
 "megane-foy": "Mégane Foy",
+"mel-trudel": "Mél Trudel",
 "melania-trump": "Mélania Trump",
 "melanie-bergeron": "Mélanie Bergeron",
 "melanie-gregoire": "Mélanie Grégoire",
@@ -693013,6 +693839,7 @@
 "oleksiy-mes": "Oleksiy Mes",
 "olena-ray": "Olena Ray",
 "olerud": "Olerud",
+"olga-farman": "Olga Farman",
 "olia-catala": "Olia Catala",
 "oliphant": "Oliphant",
 "olivas": "Olivas",
@@ -693113,6 +693940,7 @@
 "oz": "Oz",
 "oz-pearlman": "Oz Pearlman",
 "ozzy-osbourne": "Ozzy Osbourne",
+"p-a-methot": "P-A Méthot",
 "p-brown": "P. Brown",
 "p-oliver": "P. Oliver",
 "p-o-forget": "P.O Forget",
@@ -693241,6 +694069,7 @@
 "patricia-mulroy": "Patricia Mulroy",
 "patricia-oliver": "Patricia Oliver",
 "patricia-rivera": "Patricia Rivera",
+"patricia-vincent": "Patricia Vincent",
 "patrick": "Patrick",
 "patrick-altman": "Patrick Altman",
 "patrick-audi": "Patrick Audi",
@@ -693617,6 +694446,7 @@
 "pierre": "Pierre",
 "pierre-barriot": "Pierre Barriot",
 "pierre-bruneau": "Pierre Bruneau",
+"pierre-couture": "Pierre Couture",
 "pierre-cote": "Pierre Côté",
 "pierre-ducharme": "Pierre Ducharme",
 "pierre-falardeau": "Pierre Falardeau",
@@ -693648,6 +694478,7 @@
 "pierre-benoit-gauthier": "Pierre-Benoît Gauthier",
 "pierre-carles-michaud": "Pierre-Carles Michaud",
 "pierre-carles-pelladeau": "Pierre-Carles Pelladeau",
+"pierre-hugues-boisvenu": "Pierre-Hugues Boisvenu",
 "pierre-luc-belrose": "Pierre-Luc Belrose",
 "pierre-luc-corriveau": "Pierre-Luc Corriveau",
 "pierre-luc-funk": "Pierre-Luc Funk",
@@ -694139,6 +694970,7 @@
 "renaud-dugas": "Renaud Dugas",
 "renaud-joannes-boyau": "Renaud Joannes-Boyau",
 "renaud-labrecque": "Renaud Labrecque",
+"renaud-lavoie": "Renaud Lavoie",
 "renaud-roussel": "Renaud Roussel",
 "rendell": "Rendell",
 "rene-marsh": "Rene Marsh",
@@ -695679,6 +696511,7 @@
 "simon-rich": "Simon Rich",
 "simon-robert-tice": "Simon Robert Tice",
 "simon-rosenberg": "Simon Rosenberg",
+"simon-saint-hilaire": "Simon Saint-Hilaire",
 "simon-sandoval-moshenberg": "Simon Sandoval-Moshenberg",
 "simon-tice": "Simon Tice",
 "simon-pierre-diamond": "Simon-Pierre Diamond",
@@ -696117,6 +696950,7 @@
 "steve-wolfson": "Steve Wolfson",
 "steve-womack": "Steve Womack",
 "steven-bilodeau": "Steven Bilodeau",
+"steven-blainey": "Steven Blainey",
 "steven-bonnell": "Steven Bonnell",
 "steven-boyce": "Steven Boyce",
 "steven-c-latourette": "Steven C. Latourette",
@@ -696206,8 +697040,10 @@
 "stephane-brown": "Stéphane Brown",
 "stephane-caron": "Stéphane Caron",
 "stephane-dion": "Stéphane Dion",
+"stephane-fiset": "Stéphane Fiset",
 "stephane-fortin": "Stéphane Fortin",
 "stephane-gamache": "Stéphane Gamache",
+"stephane-lachance": "Stéphane Lachance",
 "stephane-lajoie": "Stéphane Lajoie",
 "stephane-leclerc": "Stéphane Leclerc",
 "stephane-monpetit": "Stéphane Monpetit",
@@ -696356,6 +697192,7 @@
 "sylvain-drapeau": "Sylvain Drapeau",
 "sylvain-duclos": "Sylvain Duclos",
 "sylvain-dumouchel": "Sylvain Dumouchel",
+"sylvain-juneau": "Sylvain Juneau",
 "sylvain-lapierre": "Sylvain Lapierre",
 "sylvain-levesque": "Sylvain Lévesque",
 "sylvain-marcel": "Sylvain Marcel",
@@ -697343,6 +698180,7 @@
 "vowinkel": "Vowinkel",
 "vozinha": "Vozinha",
 "veronica-martinez": "Véronica Martinez",
+"veronique-blanchette": "Véronique Blanchette",
 "veronique-caron": "Véronique Caron",
 "veronique-claveau": "Véronique Claveau",
 "veronique-cloutier": "Véronique Cloutier",
@@ -697695,6 +698533,7 @@
 "yamiche-leone-alcindor": "Yamiche Leone Alcindor",
 "yamilee-toussaint": "Yamilee Toussaint",
 "yan-lanouette-turgeon": "Yan Lanouette Turgeon",
+"yan-monette": "Yan Monette",
 "yaniv-hayoun": "Yaniv Hayoun",
 "yann-breault": "Yann Breault",
 "yann-lafreniere": "Yann Lafrenière",
@@ -697915,6 +698754,7 @@
 "emile-asselin": "Émile Asselin",
 "emile-croisetiere": "Émile Croisetière",
 "emile-simard": "Émile Simard",
+"emilie-carbonneau": "Émilie Carbonneau",
 "emilie-foster": "Émilie Foster",
 "emilie-mathieu": "Émilie Mathieu",
 "emilie-nicolas": "Émilie Nicolas",
@@ -697922,6 +698762,7 @@
 "eric-beauchemin": "Éric Beauchemin",
 "eric-blais": "Éric Blais",
 "eric-boissonneau": "Éric Boissonneau",
+"eric-bouchard": "Éric Bouchard",
 "eric-cote": "Éric Côté",
 "eric-desrosiers": "Éric Desrosiers",
 "eric-dubuc": "Éric Dubuc",
@@ -697952,7 +698793,7 @@
 "evelyne-couturier": "Évelyne Couturier"
 },
 "metadata": {
-"updated_at": "2026-12-17T13:18:50+00:00",
+"updated_at": "2026-12-17T21:31:29+00:00",
 "source_label": "Fabric · lakehouse youtube (Silver) et ref_predictometre"
 }
 }
