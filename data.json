@@ -8291,8 +8291,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "2026-08-24",
 "date_fin_fenetre": "2026-08-30",
-"date_modification": "2026-12-12",
-"verification": "À vérifier"
+"date_modification": "2026-12-18",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0366",
@@ -13656,8 +13656,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "2026-06-15",
 "date_fin_fenetre": "2026-07-13",
-"date_modification": "2026-12-16",
-"verification": "À vérifier"
+"date_modification": "2026-12-18",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0598",
@@ -15396,8 +15396,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-16",
-"verification": "À vérifier"
+"date_modification": "2026-12-18",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0660",
@@ -15483,8 +15483,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "2026-07-08",
 "date_fin_fenetre": "2026-07-22",
-"date_modification": "2026-12-16",
-"verification": "À vérifier"
+"date_modification": "2026-12-18",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0663",
@@ -16150,8 +16150,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-16",
-"verification": "À vérifier"
+"date_modification": "2026-12-18",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0686",
@@ -17745,8 +17745,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-16",
-"verification": "À vérifier"
+"date_modification": "2026-12-18",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0749",
@@ -21109,8 +21109,8 @@
 "type_prediction": "Qualitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-17",
-"verification": "À vérifier"
+"date_modification": "2026-12-18",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0873",
@@ -21189,7 +21189,7 @@
 "seuil_prevu": "",
 "unite": "",
 "probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
+"statut_suivi": "Évaluée",
 "statut_publication": "Brouillon",
 "note_contexte": "Proposition IA, dite en ondes par Gregory Bovino · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://transcripts.cnn.com/show/sotu/date/2026-01-25/segment/01#t=1618",
 "attribution_verifiee": "Non",
@@ -21225,8 +21225,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-17",
-"verification": "À vérifier"
+"date_modification": "2026-12-18",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0877",
@@ -21283,8 +21283,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "2026-02-01",
 "date_fin_fenetre": "2026-11-03",
-"date_modification": "2026-12-17",
-"verification": "À vérifier"
+"date_modification": "2026-12-18",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0879",
@@ -21341,8 +21341,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-17",
-"verification": "À vérifier"
+"date_modification": "2026-12-18",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0881",
@@ -21486,8 +21486,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-17",
-"verification": "À vérifier"
+"date_modification": "2026-12-18",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0887",
@@ -21573,8 +21573,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-17",
-"verification": "À vérifier"
+"date_modification": "2026-12-18",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0890",
@@ -21602,8 +21602,8 @@
 "type_prediction": "Quantitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-17",
-"verification": "À vérifier"
+"date_modification": "2026-12-18",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0891",
@@ -21689,8 +21689,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "2026-03-22",
 "date_fin_fenetre": "2026-03-23",
-"date_modification": "2026-12-17",
-"verification": "À vérifier"
+"date_modification": "2026-12-18",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0895",
@@ -21834,8 +21834,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-17",
-"verification": "À vérifier"
+"date_modification": "2026-12-18",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0900",
@@ -21856,7 +21856,7 @@
 "seuil_prevu": "",
 "unite": "",
 "probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
+"statut_suivi": "Évaluée",
 "statut_publication": "Brouillon",
 "note_contexte": "Proposition IA, dite en ondes par McGurk · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://transcripts.cnn.com/show/sotu/date/2026-04-05/segment/01#t=474",
 "attribution_verifiee": "Non",
@@ -22037,8 +22037,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "2028-01-01",
 "date_fin_fenetre": "2028-12-31",
-"date_modification": "2026-12-17",
-"verification": "À vérifier"
+"date_modification": "2026-12-18",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0907",
@@ -22124,8 +22124,8 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-17",
-"verification": "À vérifier"
+"date_modification": "2026-12-18",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0910",
@@ -22183,7 +22183,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0912",
@@ -22212,7 +22212,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0913",
@@ -22270,7 +22270,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0915",
@@ -22299,7 +22299,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0916",
@@ -22328,7 +22328,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0917",
@@ -22357,7 +22357,7 @@
 "date_debut_fenetre": "2026-03-01",
 "date_fin_fenetre": "2026-03-07",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0918",
@@ -22378,7 +22378,7 @@
 "seuil_prevu": "",
 "unite": "",
 "probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
+"statut_suivi": "Évaluée",
 "statut_publication": "Brouillon",
 "note_contexte": "Proposition IA, dite en ondes par Brett McGurk · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://transcripts.cnn.com/show/sotu/date/2026-03-01/segment/02#t=2311",
 "attribution_verifiee": "Non",
@@ -22589,7 +22589,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0926",
@@ -22618,7 +22618,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0927",
@@ -22639,7 +22639,7 @@
 "seuil_prevu": "",
 "unite": "",
 "probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
+"statut_suivi": "Évaluée",
 "statut_publication": "Brouillon",
 "note_contexte": "Proposition IA, dite en ondes par Chris Wright · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://transcripts.cnn.com/show/sotu/date/2026-03-08/segment/01#t=1839",
 "attribution_verifiee": "Non",
@@ -22734,7 +22734,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0931",
@@ -22792,7 +22792,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0933",
@@ -22879,7 +22879,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0937",
@@ -22908,7 +22908,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0938",
@@ -22937,7 +22937,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0940",
@@ -22966,7 +22966,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0941",
@@ -23111,7 +23111,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0946",
@@ -23140,7 +23140,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0947",
@@ -23169,7 +23169,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0948",
@@ -23401,7 +23401,7 @@
 "date_debut_fenetre": "2026-09-06",
 "date_fin_fenetre": "2026-11-03",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0956",
@@ -23430,7 +23430,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0957",
@@ -23459,7 +23459,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0958",
@@ -23488,7 +23488,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0959",
@@ -23720,7 +23720,7 @@
 "date_debut_fenetre": "2026-09-27",
 "date_fin_fenetre": "2026-11-03",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0968",
@@ -23778,7 +23778,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-0970",
@@ -24648,7 +24648,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1004",
@@ -24677,7 +24677,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1005",
@@ -24706,7 +24706,7 @@
 "date_debut_fenetre": "2026-05-31",
 "date_fin_fenetre": "2026-07-04",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1006",
@@ -24735,7 +24735,7 @@
 "date_debut_fenetre": "2026-05-31",
 "date_fin_fenetre": "2026-09-22",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1007",
@@ -24764,7 +24764,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1008",
@@ -24851,7 +24851,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1011",
@@ -24909,7 +24909,7 @@
 "date_debut_fenetre": "2026-08-02",
 "date_fin_fenetre": "2026-08-04",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1013",
@@ -24938,7 +24938,7 @@
 "date_debut_fenetre": "2026-07-01",
 "date_fin_fenetre": "2026-12-31",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1014",
@@ -24967,7 +24967,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1015",
@@ -24996,7 +24996,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1016",
@@ -25025,7 +25025,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1017",
@@ -25083,7 +25083,7 @@
 "date_debut_fenetre": "2026-08-09",
 "date_fin_fenetre": "2026-11-03",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1019",
@@ -25199,7 +25199,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1024",
@@ -25257,7 +25257,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1026",
@@ -25344,7 +25344,7 @@
 "date_debut_fenetre": "2026-10-25",
 "date_fin_fenetre": "2027-01-31",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1029",
@@ -25460,7 +25460,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1033",
@@ -25489,7 +25489,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1034",
@@ -25518,7 +25518,7 @@
 "date_debut_fenetre": "2026-11-01",
 "date_fin_fenetre": "2026-11-03",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1038",
@@ -25634,7 +25634,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1043",
@@ -25837,7 +25837,7 @@
 "date_debut_fenetre": "2026-06-28",
 "date_fin_fenetre": "2026-11-03",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1052",
@@ -25895,7 +25895,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1054",
@@ -26301,7 +26301,7 @@
 "date_debut_fenetre": "2026-10-18",
 "date_fin_fenetre": "2026-11-03",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1068",
@@ -26504,7 +26504,7 @@
 "date_debut_fenetre": "2026-01-01",
 "date_fin_fenetre": "2026-01-01",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1075",
@@ -26591,7 +26591,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1078",
@@ -26794,7 +26794,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1088",
@@ -26881,7 +26881,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1091",
@@ -26939,7 +26939,7 @@
 "date_debut_fenetre": "2026-01-02",
 "date_fin_fenetre": "2027-01-02",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1093",
@@ -26968,7 +26968,7 @@
 "date_debut_fenetre": "2026-01-05",
 "date_fin_fenetre": "2026-01-11",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1094",
@@ -26997,7 +26997,7 @@
 "date_debut_fenetre": "2026-01-01",
 "date_fin_fenetre": "2026-01-15",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1095",
@@ -27026,7 +27026,7 @@
 "date_debut_fenetre": "2026-01-01",
 "date_fin_fenetre": "2026-11-03",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1096",
@@ -27055,7 +27055,7 @@
 "date_debut_fenetre": "2026-01-01",
 "date_fin_fenetre": "2026-11-03",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1097",
@@ -27084,7 +27084,7 @@
 "date_debut_fenetre": "2026-01-01",
 "date_fin_fenetre": "2026-11-03",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1098",
@@ -27142,7 +27142,7 @@
 "date_debut_fenetre": "2026-01-01",
 "date_fin_fenetre": "2026-12-31",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1100",
@@ -27258,7 +27258,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1104",
@@ -27345,7 +27345,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1107",
@@ -27374,7 +27374,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1108",
@@ -27403,7 +27403,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1109",
@@ -27432,7 +27432,7 @@
 "date_debut_fenetre": "2026-01-05",
 "date_fin_fenetre": "2026-11-03",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1110",
@@ -27635,7 +27635,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1119",
@@ -27693,7 +27693,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1121",
@@ -27722,7 +27722,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1122",
@@ -27780,7 +27780,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1124",
@@ -27838,7 +27838,7 @@
 "date_debut_fenetre": "2026-01-06",
 "date_fin_fenetre": "2027-07-06",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1126",
@@ -27859,7 +27859,7 @@
 "seuil_prevu": "",
 "unite": "",
 "probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
+"statut_suivi": "Évaluée",
 "statut_publication": "Brouillon",
 "note_contexte": "Proposition IA, dite en ondes par Reiner · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://transcripts.cnn.com/show/cnc/date/2026-01-06/segment/08#t=967",
 "attribution_verifiee": "Non",
@@ -27896,7 +27896,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1128",
@@ -27917,7 +27917,7 @@
 "seuil_prevu": "",
 "unite": "",
 "probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
+"statut_suivi": "Évaluée",
 "statut_publication": "Brouillon",
 "note_contexte": "Proposition IA, dite en ondes par Raju · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://transcripts.cnn.com/show/cnc/date/2026-01-06/segment/11#t=565",
 "attribution_verifiee": "Non",
@@ -27954,7 +27954,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1130",
@@ -28012,7 +28012,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1132",
@@ -28041,7 +28041,7 @@
 "date_debut_fenetre": "2026-01-06",
 "date_fin_fenetre": "2027-09-30",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1133",
@@ -28070,7 +28070,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1134",
@@ -28099,7 +28099,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1135",
@@ -28157,7 +28157,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1138",
@@ -28215,7 +28215,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1140",
@@ -28244,7 +28244,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1141",
@@ -28360,7 +28360,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1145",
@@ -28418,7 +28418,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1147",
@@ -28476,7 +28476,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1149",
@@ -28534,7 +28534,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1151",
@@ -28621,7 +28621,7 @@
 "date_debut_fenetre": "2026-01-09",
 "date_fin_fenetre": "2026-11-03",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1154",
@@ -28708,7 +28708,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1157",
@@ -28766,7 +28766,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1159",
@@ -28824,7 +28824,7 @@
 "date_debut_fenetre": "2026-01-13",
 "date_fin_fenetre": "2026-01-14",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1163",
@@ -28882,7 +28882,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1166",
@@ -28998,7 +28998,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1171",
@@ -29143,7 +29143,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1177",
@@ -29193,7 +29193,7 @@
 "seuil_prevu": "",
 "unite": "",
 "probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
+"statut_suivi": "Évaluée",
 "statut_publication": "Brouillon",
 "note_contexte": "Proposition IA, dite en ondes par Miller · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://transcripts.cnn.com/show/cnc/date/2026-01-05/segment/05#t=885",
 "attribution_verifiee": "Non",
@@ -29259,7 +29259,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1182",
@@ -29288,7 +29288,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1183",
@@ -29317,7 +29317,7 @@
 "date_debut_fenetre": "2026-01-08",
 "date_fin_fenetre": "2029-01-20",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1185",
@@ -29346,7 +29346,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1186",
@@ -29375,7 +29375,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1187",
@@ -29404,7 +29404,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1188",
@@ -29462,7 +29462,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1190",
@@ -29520,7 +29520,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1192",
@@ -29578,7 +29578,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1194",
@@ -29599,7 +29599,7 @@
 "seuil_prevu": "",
 "unite": "",
 "probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
+"statut_suivi": "Évaluée",
 "statut_publication": "Brouillon",
 "note_contexte": "Proposition IA, dite en ondes par Brett McGurk · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://transcripts.cnn.com/show/cnc/date/2026-01-13/segment/09#t=787",
 "attribution_verifiee": "Non",
@@ -29781,7 +29781,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1202",
@@ -29802,7 +29802,7 @@
 "seuil_prevu": "",
 "unite": "",
 "probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
+"statut_suivi": "Évaluée",
 "statut_publication": "Brouillon",
 "note_contexte": "Proposition IA, dite en ondes par Karoline Leavitt · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://transcripts.cnn.com/show/cnc/date/2026-01-15/segment/08#t=317",
 "attribution_verifiee": "Non",
@@ -29889,7 +29889,7 @@
 "seuil_prevu": "3",
 "unite": "%",
 "probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
+"statut_suivi": "Évaluée",
 "statut_publication": "Brouillon",
 "note_contexte": "Proposition IA, dite en ondes par Yurkevich · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://transcripts.cnn.com/show/cnc/date/2026-01-15/segment/11#t=1019",
 "attribution_verifiee": "Non",
@@ -30013,7 +30013,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1211",
@@ -30042,7 +30042,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1212",
@@ -30071,7 +30071,7 @@
 "date_debut_fenetre": "2026-01-19",
 "date_fin_fenetre": "2026-01-25",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1213",
@@ -30158,7 +30158,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1216",
@@ -30245,7 +30245,7 @@
 "date_debut_fenetre": "2026-01-19",
 "date_fin_fenetre": "2026-01-21",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1219",
@@ -30332,7 +30332,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1222",
@@ -30353,7 +30353,7 @@
 "seuil_prevu": "5",
 "unite": "%",
 "probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
+"statut_suivi": "Évaluée",
 "statut_publication": "Brouillon",
 "note_contexte": "Proposition IA, dite en ondes par Donald Trump · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://transcripts.cnn.com/show/cnc/date/2026-01-20/segment/09#t=0",
 "attribution_verifiee": "Non",
@@ -30448,7 +30448,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1227",
@@ -30477,7 +30477,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1228",
@@ -30506,7 +30506,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1229",
@@ -30593,7 +30593,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1233",
@@ -30622,7 +30622,7 @@
 "date_debut_fenetre": "2026-01-20",
 "date_fin_fenetre": "2026-11-03",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1234",
@@ -30796,7 +30796,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1240",
@@ -30825,7 +30825,7 @@
 "date_debut_fenetre": "2026-01-20",
 "date_fin_fenetre": "2026-01-23",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1241",
@@ -30854,7 +30854,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1242",
@@ -30883,7 +30883,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1243",
@@ -30970,7 +30970,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1246",
@@ -31231,7 +31231,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1256",
@@ -31281,7 +31281,7 @@
 "seuil_prevu": "",
 "unite": "",
 "probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
+"statut_suivi": "Évaluée",
 "statut_publication": "Brouillon",
 "note_contexte": "Proposition IA, dite en ondes par Donald Trump · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://transcripts.cnn.com/show/cnc/date/2026-01-21/segment/11#t=722",
 "attribution_verifiee": "Non",
@@ -31376,7 +31376,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1264",
@@ -31405,7 +31405,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1265",
@@ -31434,7 +31434,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1266",
@@ -31463,7 +31463,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1267",
@@ -31492,7 +31492,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1268",
@@ -31521,7 +31521,7 @@
 "date_debut_fenetre": "2026-01-22",
 "date_fin_fenetre": "2026-11-03",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1269",
@@ -31637,7 +31637,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1273",
@@ -31724,7 +31724,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1276",
@@ -31753,7 +31753,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1277",
@@ -31782,7 +31782,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1278",
@@ -31811,7 +31811,7 @@
 "date_debut_fenetre": "2026-01-26",
 "date_fin_fenetre": "2026-02-01",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1279",
@@ -32014,7 +32014,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1287",
@@ -32043,7 +32043,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1288",
@@ -32101,7 +32101,7 @@
 "date_debut_fenetre": "2026-01-27",
 "date_fin_fenetre": "2026-02-01",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1290",
@@ -32304,7 +32304,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1297",
@@ -32362,7 +32362,7 @@
 "date_debut_fenetre": "2026-01-28",
 "date_fin_fenetre": "2030-01-28",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1300",
@@ -32391,7 +32391,7 @@
 "date_debut_fenetre": "2026-01-28",
 "date_fin_fenetre": "2026-11-03",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1301",
@@ -32420,7 +32420,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1302",
@@ -32449,7 +32449,7 @@
 "date_debut_fenetre": "2026-01-28",
 "date_fin_fenetre": "2026-11-03",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1303",
@@ -32623,7 +32623,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1310",
@@ -32652,7 +32652,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1311",
@@ -32768,7 +32768,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1315",
@@ -32797,7 +32797,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1316",
@@ -32884,7 +32884,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1322",
@@ -32971,7 +32971,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1325",
@@ -33029,7 +33029,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1328",
@@ -33079,7 +33079,7 @@
 "seuil_prevu": "",
 "unite": "",
 "probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
+"statut_suivi": "Évaluée",
 "statut_publication": "Brouillon",
 "note_contexte": "Proposition IA, dite en ondes par Derek Van Dam · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://transcripts.cnn.com/show/cnc/date/2026-01-30/segment/02#t=615",
 "attribution_verifiee": "Non",
@@ -33174,7 +33174,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1335",
@@ -33203,7 +33203,7 @@
 "date_debut_fenetre": "2026-02-02",
 "date_fin_fenetre": "2026-02-08",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1336",
@@ -33232,7 +33232,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1337",
@@ -33348,7 +33348,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1341",
@@ -33406,7 +33406,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1343",
@@ -33435,7 +33435,7 @@
 "date_debut_fenetre": "2026-02-03",
 "date_fin_fenetre": "2026-11-03",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1344",
@@ -33464,7 +33464,7 @@
 "date_debut_fenetre": "2026-02-03",
 "date_fin_fenetre": "2026-02-17",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1345",
@@ -33493,7 +33493,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1346",
@@ -33522,7 +33522,7 @@
 "date_debut_fenetre": "2026-02-03",
 "date_fin_fenetre": "2026-02-13",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1347",
@@ -33551,7 +33551,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1348",
@@ -33580,7 +33580,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1349",
@@ -33667,7 +33667,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1352",
@@ -33696,7 +33696,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1354",
@@ -33783,7 +33783,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1357",
@@ -33841,7 +33841,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1359",
@@ -33870,7 +33870,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1360",
@@ -33957,7 +33957,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1363",
@@ -33986,7 +33986,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1364",
@@ -34015,7 +34015,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1367",
@@ -34073,7 +34073,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1370",
@@ -34131,7 +34131,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1372",
@@ -34247,7 +34247,7 @@
 "date_debut_fenetre": "2026-01-20",
 "date_fin_fenetre": "2026-04-15",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1376",
@@ -34297,7 +34297,7 @@
 "seuil_prevu": "",
 "unite": "",
 "probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
+"statut_suivi": "Évaluée",
 "statut_publication": "Brouillon",
 "note_contexte": "Proposition IA, dite en ondes par Gordon Sondland · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://transcripts.cnn.com/show/cnc/date/2026-01-20/segment/05#t=1220",
 "attribution_verifiee": "Non",
@@ -34392,7 +34392,7 @@
 "date_debut_fenetre": "2026-01-23",
 "date_fin_fenetre": "2026-01-25",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1381",
@@ -34421,7 +34421,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1382",
@@ -34653,7 +34653,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1390",
@@ -34682,7 +34682,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1391",
@@ -34711,7 +34711,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1392",
@@ -34769,7 +34769,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1394",
@@ -34798,7 +34798,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1395",
@@ -34885,7 +34885,7 @@
 "date_debut_fenetre": "2026-02-06",
 "date_fin_fenetre": "2026-02-08",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1398",
@@ -35088,7 +35088,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1405",
@@ -35117,7 +35117,7 @@
 "date_debut_fenetre": "2026-02-10",
 "date_fin_fenetre": "2026-12-31",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1406",
@@ -35175,7 +35175,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1408",
@@ -35204,7 +35204,7 @@
 "date_debut_fenetre": "2026-02-10",
 "date_fin_fenetre": "2026-02-10",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1409",
@@ -35755,7 +35755,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1429",
@@ -35813,7 +35813,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1431",
@@ -35871,7 +35871,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1433",
@@ -35900,7 +35900,7 @@
 "date_debut_fenetre": "2026-02-16",
 "date_fin_fenetre": "2026-02-22",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1434",
@@ -35929,7 +35929,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1435",
@@ -35987,7 +35987,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1437",
@@ -36016,7 +36016,7 @@
 "date_debut_fenetre": "2026-02-18",
 "date_fin_fenetre": "2026-02-19",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1438",
@@ -36103,7 +36103,7 @@
 "date_debut_fenetre": "2026-02-18",
 "date_fin_fenetre": "2026-03-01",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1441",
@@ -36132,7 +36132,7 @@
 "date_debut_fenetre": "2026-02-18",
 "date_fin_fenetre": "2026-11-03",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1442",
@@ -36161,7 +36161,7 @@
 "date_debut_fenetre": "2026-02-18",
 "date_fin_fenetre": "2026-11-03",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1443",
@@ -36190,7 +36190,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1444",
@@ -36335,7 +36335,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1449",
@@ -36385,7 +36385,7 @@
 "seuil_prevu": "",
 "unite": "",
 "probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
+"statut_suivi": "Évaluée",
 "statut_publication": "Brouillon",
 "note_contexte": "Proposition IA, dite en ondes par Donald Trump · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://transcripts.cnn.com/show/cnc/date/2026-02-19/segment/11#t=937",
 "attribution_verifiee": "Non",
@@ -36451,7 +36451,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1453",
@@ -36509,7 +36509,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1455",
@@ -36538,7 +36538,7 @@
 "date_debut_fenetre": "2026-02-19",
 "date_fin_fenetre": "2026-02-20",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1456",
@@ -36567,7 +36567,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1457",
@@ -36654,7 +36654,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1460",
@@ -36683,7 +36683,7 @@
 "date_debut_fenetre": "2026-02-20",
 "date_fin_fenetre": "2026-02-27",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1462",
@@ -36857,7 +36857,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1468",
@@ -36944,7 +36944,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1471",
@@ -36973,7 +36973,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1472",
@@ -37023,7 +37023,7 @@
 "seuil_prevu": "",
 "unite": "",
 "probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
+"statut_suivi": "Évaluée",
 "statut_publication": "Brouillon",
 "note_contexte": "Proposition IA, dite en ondes par Jack Riley · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://transcripts.cnn.com/show/cnc/date/2026-02-23/segment/09#t=488",
 "attribution_verifiee": "Non",
@@ -37089,7 +37089,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1476",
@@ -37118,7 +37118,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1477",
@@ -37205,7 +37205,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1480",
@@ -37263,7 +37263,7 @@
 "date_debut_fenetre": "2026-02-23",
 "date_fin_fenetre": "2026-03-15",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1482",
@@ -37321,7 +37321,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1487",
@@ -37342,7 +37342,7 @@
 "seuil_prevu": "",
 "unite": "USD",
 "probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
+"statut_suivi": "Évaluée",
 "statut_publication": "Brouillon",
 "note_contexte": "Proposition IA, dite en ondes par Donalds · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://transcripts.cnn.com/show/cnc/date/2026-02-24/segment/12#t=720",
 "attribution_verifiee": "Non",
@@ -37582,7 +37582,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1497",
@@ -37669,7 +37669,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1500",
@@ -37814,7 +37814,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1506",
@@ -37843,7 +37843,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1507",
@@ -37980,7 +37980,7 @@
 "seuil_prevu": "50",
 "unite": "%",
 "probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
+"statut_suivi": "Évaluée",
 "statut_publication": "Brouillon",
 "note_contexte": "Proposition IA, dite en ondes par John Berman · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://transcripts.cnn.com/show/cnc/date/2026-02-27/segment/06#t=730",
 "attribution_verifiee": "Non",
@@ -38075,7 +38075,7 @@
 "date_debut_fenetre": "2026-02-27",
 "date_fin_fenetre": "2026-12-31",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1516",
@@ -38104,7 +38104,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1517",
@@ -38278,7 +38278,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1523",
@@ -38365,7 +38365,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1526",
@@ -38394,7 +38394,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1527",
@@ -38452,7 +38452,7 @@
 "date_debut_fenetre": "2026-03-02",
 "date_fin_fenetre": "2027-03-02",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1529",
@@ -38481,7 +38481,7 @@
 "date_debut_fenetre": "2026-03-02",
 "date_fin_fenetre": "2026-03-03",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1530",
@@ -38510,7 +38510,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1531",
@@ -38539,7 +38539,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1532",
@@ -38597,7 +38597,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1534",
@@ -38684,7 +38684,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1537",
@@ -38713,7 +38713,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1538",
@@ -38800,7 +38800,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1541",
@@ -38887,7 +38887,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1544",
@@ -38916,7 +38916,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1545",
@@ -38945,7 +38945,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1546",
@@ -38974,7 +38974,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1547",
@@ -39032,7 +39032,7 @@
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
 "date_modification": "2026-12-18",
-"verification": "À vérifier"
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1549",
@@ -39230,6 +39230,93 @@
 "statut_suivi": "À qualifier",
 "statut_publication": "Brouillon",
 "note_contexte": "Proposition IA, dite en ondes par Dan Caine · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://transcripts.cnn.com/show/cnc/date/2026-03-04/segment/03#t=928",
+"attribution_verifiee": "Non",
+"type_prediction": "Binaire",
+"date_debut_fenetre": "",
+"date_fin_fenetre": "",
+"date_modification": "2026-12-18",
+"verification": "Vérifiée"
+},
+{
+"prediction_id": "PRED-1556",
+"source_id": "SRC-cnn_cf9eccf54e42",
+"intervenant_id": "christopher-parente",
+"media_id": "cnn-cnc",
+"date_prediction": "2026-02-06",
+"prediction_originale": "We are going to release the body cam video",
+"prediction_normalisee": "Les avocats de Marimar Martinez rendront publiques la vidéo des caméras corporelles et les 40 messages texte de l'agent Exum obtenus en communication de la preuve.",
+"sujet": "Justice et droit",
+"territoire_prediction": "États-Unis",
+"categorie_geographique": "États-Unis",
+"date_echeance": "2027-02-06",
+"type_echeance": "Durée relative",
+"condition_declenchement": "",
+"critere_verification": "Publication effective par les avocats de Martinez de la vidéo des caméras corporelles et des messages texte, rapportée par les médias.",
+"metrique": "",
+"seuil_prevu": "",
+"unite": "",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Christopher Parente · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://transcripts.cnn.com/show/cnc/date/2026-02-06/segment/09#t=652",
+"attribution_verifiee": "Non",
+"type_prediction": "Binaire",
+"date_debut_fenetre": "",
+"date_fin_fenetre": "",
+"date_modification": "2026-12-18",
+"verification": "À vérifier"
+},
+{
+"prediction_id": "PRED-1557",
+"source_id": "SRC-cnn_4e6c1b580a92",
+"intervenant_id": "",
+"media_id": "cnn-cnc",
+"date_prediction": "2026-02-09",
+"prediction_originale": "he predicted that the Dow would get to 100,000 by the end of this term",
+"prediction_normalisee": "Le Dow Jones atteindra 100 000 points d'ici la fin du mandat de Donald Trump, le 20 janvier 2029.",
+"sujet": "Économie",
+"territoire_prediction": "États-Unis",
+"categorie_geographique": "États-Unis",
+"date_echeance": "2029-01-20",
+"type_echeance": "Date précise",
+"condition_declenchement": "",
+"critere_verification": "Vérifier dans les données historiques du Dow Jones Industrial Average si l'indice a atteint 100 000 points au plus tard le 20 janvier 2029.",
+"metrique": "Dow Jones Industrial Average",
+"seuil_prevu": "100000",
+"unite": "points",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par John Berman · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://transcripts.cnn.com/show/cnc/date/2026-02-09/segment/04#t=1361",
+"attribution_verifiee": "Non",
+"type_prediction": "Quantitative",
+"date_debut_fenetre": "2026-02-09",
+"date_fin_fenetre": "2029-01-20",
+"date_modification": "2026-12-18",
+"verification": "À vérifier"
+},
+{
+"prediction_id": "PRED-1558",
+"source_id": "SRC-cnn_4e6c1b580a92",
+"intervenant_id": "derek-van-dam",
+"media_id": "cnn-cnc",
+"date_prediction": "2026-02-09",
+"prediction_originale": "That is going to change the temperature map for us for many locations and give us a brief reprieve from this arctic chill that we have had.",
+"prediction_normalisee": "L'air plus chaud venu des Plaines centrales s'étendra vers l'est des États-Unis dans les prochains jours et y apportera un bref répit au froid arctique.",
+"sujet": "Autre",
+"territoire_prediction": "États-Unis (Nord-Est et Mid-Atlantic)",
+"categorie_geographique": "États-Unis (Nord-Est et Mid-Atlantic)",
+"date_echeance": "2026-02-23",
+"type_echeance": "Durée relative",
+"condition_declenchement": "",
+"critere_verification": "Selon les relevés du National Weather Service, les températures dans le Nord-Est des États-Unis remontent au-dessus des niveaux du 9 février 2026 dans les 14 jours suivants.",
+"metrique": "",
+"seuil_prevu": "",
+"unite": "",
+"probabilite_annoncee": "",
+"statut_suivi": "À qualifier",
+"statut_publication": "Brouillon",
+"note_contexte": "Proposition IA, dite en ondes par Derek Van Dam · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://transcripts.cnn.com/show/cnc/date/2026-02-09/segment/04#t=1609",
 "attribution_verifiee": "Non",
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
@@ -44475,6 +44562,330 @@
 "statut_validation": "Validée",
 "date_publication": "",
 "limites_incertitudes": "La conclusion repose sur les déclarations de Comer et sur les comptes rendus de presse ; la vidéo intégrale n'a pas été visionnée.",
+"date_modification": "2026-12-18"
+},
+{
+"evaluation_id": "EVAL-0552",
+"prediction_id": "PRED-1450",
+"date_evaluation": "2026-12-18",
+"verdict": "Vraie",
+"score": "1",
+"resultat_observe": "Le 19 février 2026, Donald Trump a donné à l'Iran une fenêtre de « 10, 15 jours » pour conclure un accord. Le 28 février 2026, soit neuf jours plus tard, les États-Unis et Israël ont lancé des frappes conjointes contre l'Iran ; Trump a annoncé dans une vidéo le début d'« opérations de combat majeures » (opération « Epic Fury »).",
+"justification": "Le critère demande qu'au 1er mars 2026, un accord ait été annoncé ou qu'une frappe américaine ait eu lieu ou ait été décidée publiquement. Une frappe américaine a été menée et annoncée publiquement le 28 février, avant l'échéance : la prédiction (« on le saura d'ici environ 10 jours ») s'est réalisée.",
+"methode_evaluation": "Recherche web de sources publiques par Claude Code (tâche hebdomadaire), comparaison au critère de vérification",
+"evaluateur": "Claude Code (évaluation hebdomadaire)",
+"source_preuve_principale_id": "PRV-0552",
+"version_evaluation": "1",
+"est_courante": "Oui",
+"statut_validation": "Validée",
+"date_publication": "",
+"limites_incertitudes": "La prédiction était disjonctive (accord ou action militaire), donc peu exigeante. Trump avait évoqué « 10, 15 jours » ; l'action est survenue dans la borne basse de cette fenêtre.",
+"date_modification": "2026-12-18"
+},
+{
+"evaluation_id": "EVAL-0553",
+"prediction_id": "PRED-0918",
+"date_evaluation": "2026-12-18",
+"verdict": "Vraie",
+"score": "1",
+"resultat_observe": "À la réouverture des marchés le lundi 2 mars 2026, après les frappes américano-israéliennes du week-end, le Brent a atteint 82,37 $ en séance et a clôturé à 77,74 $ le baril, en hausse de 6,7 % sur la séance précédente (vendredi 27 février).",
+"justification": "Le critère compare la clôture du Brent du 2 mars 2026 à la dernière clôture précédant le 1er mars : elle est en hausse de 6,7 %, une hausse que l'on peut qualifier de significative. La prédiction est vérifiée.",
+"methode_evaluation": "Recherche web de sources publiques par Claude Code (tâche hebdomadaire), comparaison au critère de vérification",
+"evaluateur": "Claude Code (évaluation hebdomadaire)",
+"source_preuve_principale_id": "PRV-0553",
+"version_evaluation": "1",
+"est_courante": "Oui",
+"statut_validation": "Validée",
+"date_publication": "",
+"limites_incertitudes": "Le chiffre provient d'un article de presse (TheStreet via Yahoo Finance), pas directement des données de règlement ICE/EIA. D'autres sources évoquent une hausse de plus de 8 %, probablement en séance ou pour un autre indice de référence.",
+"date_modification": "2026-12-18"
+},
+{
+"evaluation_id": "EVAL-0554",
+"prediction_id": "PRED-1473",
+"date_evaluation": "2026-12-18",
+"verdict": "Vraie",
+"score": "1",
+"resultat_observe": "El Mencho a été tué le 22 février 2026. Le soir même, les autorités disaient avoir levé la plupart des plus de 250 barrages du CJNG dans 20 États. Le 23 février, la présidente Sheinbaum a fait état d'un « plus grand calme » et le gouvernement a déclaré la situation au Jalisco « stabilisée ». Le 24 février, l'ambassade des États-Unis a levé les consignes de confinement (Guadalajara, Puerto Vallarta, Ciudad Guzmán), signalé la reprise des transports et commerces et l'absence de routes fermées.",
+"justification": "Le critère demande que les barrages et violences généralisées liés au CJNG aient cessé vers le 2 mars 2026. Ils ont cessé dès le 24 février, à l'intérieur du délai d'environ une semaine. Les autorités mexicaines ont donc repris le contrôle dans le délai annoncé.",
+"methode_evaluation": "Recherche web de sources publiques par Claude Code (tâche hebdomadaire), comparaison au critère de vérification",
+"evaluateur": "Claude Code (évaluation hebdomadaire)",
+"source_preuve_principale_id": "PRV-0554",
+"version_evaluation": "1",
+"est_courante": "Oui",
+"statut_validation": "Validée",
+"date_publication": "",
+"limites_incertitudes": "Le retour au calme est surtout attesté par les autorités mexicaines et l'ambassade américaine. L'avis de voyage général pour le Mexique est resté au niveau 2. Les violences ponctuelles et de plus long terme liées à la succession au sein du CJNG ne sont pas couvertes par ce critère.",
+"date_modification": "2026-12-18"
+},
+{
+"evaluation_id": "EVAL-0555",
+"prediction_id": "PRED-1512",
+"date_evaluation": "2026-12-18",
+"verdict": "Vraie",
+"score": "1",
+"resultat_observe": "À la primaire républicaine pour le Sénat au Texas du 3 mars 2026, John Cornyn (environ 42,0 %) et Ken Paxton (environ 40,5 %) sont arrivés en tête sans qu'aucun ne dépasse 50 %. Wesley Hunt, troisième, a concédé. Un second tour a eu lieu le 26 mai 2026, remporté par Paxton.",
+"justification": "Le critère exige qu'aucun candidat ne dépasse 50 % et qu'un second tour soit requis. Les deux conditions sont remplies.",
+"methode_evaluation": "Recherche web de sources publiques par Claude Code (tâche hebdomadaire), comparaison au critère de vérification",
+"evaluateur": "Claude Code (évaluation hebdomadaire)",
+"source_preuve_principale_id": "PRV-0555",
+"version_evaluation": "1",
+"est_courante": "Oui",
+"statut_validation": "Validée",
+"date_publication": "",
+"limites_incertitudes": "Les pourcentages exacts varient légèrement selon les médias. Les résultats certifiés du secrétaire d'État du Texas n'ont pas été consultés directement, mais la tenue du second tour du 26 mai confirme le fait.",
+"date_modification": "2026-12-18"
+},
+{
+"evaluation_id": "EVAL-0556",
+"prediction_id": "PRED-1126",
+"date_evaluation": "2026-12-18",
+"verdict": "Vraie",
+"score": "1",
+"resultat_observe": "Selon CDC FluView, le taux de positivité de la grippe dans les laboratoires cliniques était de 18,6 % pour la semaine 1 (se terminant le 10 janvier 2026). Il est tombé à 12,7 % pour la semaine 10 (se terminant le 14 mars 2026). Le CDC écrit alors que l'activité grippale « reste élevée à l'échelle nationale mais diminue dans la plupart des régions », la grippe A étant en baisse.",
+"justification": "Le critère demande une baisse de l'activité grippale à la mi-mars 2026 par rapport au début janvier. La positivité a reculé d'environ 6 points et le CDC qualifie lui-même l'activité de décroissante. Le déclin à l'approche du printemps s'est produit.",
+"methode_evaluation": "Recherche web de sources publiques par Claude Code (tâche hebdomadaire), comparaison au critère de vérification",
+"evaluateur": "Claude Code (évaluation hebdomadaire)",
+"source_preuve_principale_id": "PRV-0556",
+"version_evaluation": "1",
+"est_courante": "Oui",
+"statut_validation": "Validée",
+"date_publication": "",
+"limites_incertitudes": "La proportion de consultations pour syndrome grippal (ILI) de la semaine 10 n'a pas été extraite ; seul le taux de positivité a été comparé. La grippe B évoluait différemment selon les régions. L'activité restait « élevée » à la mi-mars.",
+"date_modification": "2026-12-18"
+},
+{
+"evaluation_id": "EVAL-0557",
+"prediction_id": "PRED-0927",
+"date_evaluation": "2026-12-18",
+"verdict": "Fausse",
+"score": "0",
+"resultat_observe": "Le trafic dans le détroit d'Ormuz ne s'est pas normalisé. Selon S&P Global (10 avril 2026), il se situait autour de 10 % des niveaux d'avant-guerre (environ 135 passages par jour avant le conflit). Selon la CNUCED, les passages étaient tombés d'environ 130 par jour en février à 6 par jour en mars. Fin avril, l'USNI les décrivait encore à moins de 10 % du trafic d'avant le conflit.",
+"justification": "Le critère demande un retour du nombre quotidien de pétroliers vers les niveaux habituels d'avant-guerre à l'échéance du 5 avril 2026. Le trafic restait alors de l'ordre du dixième de la normale et l'est resté plusieurs semaines après. Le « pire scénario de quelques semaines » ne s'est pas réalisé.",
+"methode_evaluation": "Recherche web de sources publiques par Claude Code (tâche hebdomadaire), comparaison au critère de vérification",
+"evaluateur": "Claude Code (évaluation hebdomadaire)",
+"source_preuve_principale_id": "PRV-0557",
+"version_evaluation": "1",
+"est_courante": "Oui",
+"statut_validation": "Validée",
+"date_publication": "",
+"limites_incertitudes": "Les décomptes varient selon le traceur (navires éteignant leur AIS). Le rapport S&P cité est daté du 10 avril, cinq jours après l'échéance, mais il décrit une situation persistante depuis mars. Un cessez-le-feu conclu le 7 avril n'a pas suffi à rétablir le trafic.",
+"date_modification": "2026-12-18"
+},
+{
+"evaluation_id": "EVAL-0558",
+"prediction_id": "PRED-1179",
+"date_evaluation": "2026-12-18",
+"verdict": "Vraie",
+"score": "1",
+"resultat_observe": "Lors de sa comparution de janvier 2026 devant le juge Alvin K. Hellerstein (tribunal fédéral de New York), Nicolás Maduro a accepté de rester détenu, avec la possibilité de demander une libération sous caution plus tard. Selon l'AP, Maduro et Cilia Flores sont détenus dans une prison de Brooklyn depuis leur capture et n'ont pas demandé de libération sous caution. Une audience le 26 mars 2026 a porté sur le paiement des frais d'avocat, pas sur la caution.",
+"justification": "Le critère est rempli si Maduro demeure détenu sans libération sous caution à l'échéance du 5 avril 2026. C'est le cas : il est resté en détention continue et n'a pas été libéré sous caution.",
+"methode_evaluation": "Recherche web de sources publiques par Claude Code (tâche hebdomadaire), comparaison au critère de vérification",
+"evaluateur": "Claude Code (évaluation hebdomadaire)",
+"source_preuve_principale_id": "PRV-0558",
+"version_evaluation": "1",
+"est_courante": "Oui",
+"statut_validation": "Validée",
+"date_publication": "",
+"limites_incertitudes": "Le tribunal n'a pas eu à « refuser » la caution, puisqu'aucune demande n'a été déposée. La prédiction (« la caution est exclue ») se vérifie par le résultat, mais pas par une décision judiciaire explicite.",
+"date_modification": "2026-12-18"
+},
+{
+"evaluation_id": "EVAL-0559",
+"prediction_id": "PRED-1128",
+"date_evaluation": "2026-12-18",
+"verdict": "Vraie",
+"score": "1",
+"resultat_observe": "La résolution sur les pouvoirs de guerre au Venezuela, avancée le 8 janvier 2026 grâce à cinq républicains, a été rejetée le 14 janvier 2026. Après le revirement des sénateurs Hawley et Young, le Sénat s'est partagé 50-50 sur une motion contestant le caractère privilégié de la résolution, et le vice-président JD Vance a départagé le vote contre la résolution.",
+"justification": "Le critère demande que la résolution n'obtienne pas la majorité simple au Sénat. Elle a été écartée par le vote décisif du vice-président et n'a donc pas été adoptée.",
+"methode_evaluation": "Recherche web de sources publiques par Claude Code (tâche hebdomadaire), comparaison au critère de vérification",
+"evaluateur": "Claude Code (évaluation hebdomadaire)",
+"source_preuve_principale_id": "PRV-0559",
+"version_evaluation": "1",
+"est_courante": "Oui",
+"statut_validation": "Validée",
+"date_publication": "",
+"limites_incertitudes": "Le rejet s'est fait par une motion de procédure (privilège de la résolution) plutôt que par un vote sur le fond. Une étape préliminaire avait d'ailleurs été franchie le 8 janvier, ce qui rendait l'issue incertaine au moment de la prédiction.",
+"date_modification": "2026-12-18"
+},
+{
+"evaluation_id": "EVAL-0560",
+"prediction_id": "PRED-1194",
+"date_evaluation": "2026-12-18",
+"verdict": "Vraie",
+"score": "1",
+"resultat_observe": "Le 28 février 2026, le président Trump a annoncé que les États-Unis avaient lancé des « opérations de combat majeures » contre l'Iran, conjointement avec Israël. Les forces américaines ont tiré des missiles de croisière Tomahawk, de l'artillerie à roquettes et des drones sur des cibles iraniennes (opération « Epic Fury »).",
+"justification": "Le critère demande la confirmation publique de frappes militaires américaines sur le territoire iranien avant le 13 avril 2026. Elles ont eu lieu et ont été annoncées par le président le 28 février 2026.",
+"methode_evaluation": "Recherche web de sources publiques par Claude Code (tâche hebdomadaire), comparaison au critère de vérification",
+"evaluateur": "Claude Code (évaluation hebdomadaire)",
+"source_preuve_principale_id": "PRV-0560",
+"version_evaluation": "1",
+"est_courante": "Oui",
+"statut_validation": "Validée",
+"date_publication": "",
+"limites_incertitudes": "La prédiction de janvier a été suivie d'environ six semaines de négociations avant les frappes. Elles sont survenues dans l'horizon conventionnel de trois mois, mais pas immédiatement comme pouvait le suggérer la citation.",
+"date_modification": "2026-12-18"
+},
+{
+"evaluation_id": "EVAL-0561",
+"prediction_id": "PRED-1202",
+"date_evaluation": "2026-12-18",
+"verdict": "Vraie",
+"score": "1",
+"resultat_observe": "Le 5 février 2026, lors d'un événement à la Maison-Blanche avec le Dr Mehmet Oz et Joe Gebbia, le président Trump a officiellement lancé le site TrumpRx.gov. Celui-ci proposait au départ environ 40 médicaments de marque à prix réduit, et plus de 600 génériques ont été ajoutés en mai 2026.",
+"justification": "Le critère demande une annonce officielle du lancement dans les trois mois suivant le 15 janvier 2026. Le lancement a eu lieu le 5 février 2026, soit trois semaines plus tard, et a fait l'objet d'un communiqué de la Maison-Blanche.",
+"methode_evaluation": "Recherche web de sources publiques par Claude Code (tâche hebdomadaire), comparaison au critère de vérification",
+"evaluateur": "Claude Code (évaluation hebdomadaire)",
+"source_preuve_principale_id": "PRV-0561",
+"version_evaluation": "1",
+"est_courante": "Oui",
+"statut_validation": "Validée",
+"date_publication": "",
+"limites_incertitudes": "Aucune ; le fait est attesté par la source primaire. L'efficacité réelle du site pour les consommateurs est un autre débat.",
+"date_modification": "2026-12-18"
+},
+{
+"evaluation_id": "EVAL-0562",
+"prediction_id": "PRED-1205",
+"date_evaluation": "2026-12-18",
+"verdict": "Vraie",
+"score": "1",
+"resultat_observe": "Selon l'enquête PMMS de Freddie Mac, le taux hypothécaire fixe moyen à 30 ans était de 6,46 % le 2 avril 2026 et de 6,37 % le 9 avril. Il était de 6,30 % le 16 avril, présenté comme un creux de quatre semaines. Sur la période, le taux est resté dans une fourchette d'environ 6,2 % à 6,5 %, soit plus du double du seuil de 3 %.",
+"justification": "Le critère demande que le taux reste au-dessus de 3 % pendant toute la période allant jusqu'au 15 avril 2026. Les relevés de Freddie Mac le situent à plus de 6 %, loin de la fourchette de 2 à 3 % évoquée. La prédiction est vérifiée.",
+"methode_evaluation": "Recherche web de sources publiques par Claude Code (tâche hebdomadaire), comparaison au critère de vérification",
+"evaluateur": "Claude Code (évaluation hebdomadaire)",
+"source_preuve_principale_id": "PRV-0562",
+"version_evaluation": "1",
+"est_courante": "Oui",
+"statut_validation": "Validée",
+"date_publication": "",
+"limites_incertitudes": "Seuls les relevés hebdomadaires d'avril ont été consultés en détail. Ceux de janvier à mars n'ont pas été vérifiés un à un, mais les communiqués de Freddie Mac présentent les taux du printemps 2026 comme des creux pluriannuels autour de 6,2 %, ce qui exclut tout passage sous 3 %.",
+"date_modification": "2026-12-18"
+},
+{
+"evaluation_id": "EVAL-0563",
+"prediction_id": "PRED-0900",
+"date_evaluation": "2026-12-18",
+"verdict": "Partiellement vraie",
+"score": "0.3",
+"resultat_observe": "Le 7 avril 2026, moins de deux heures avant l'expiration de l'ultimatum de Trump (frappes menacées contre les centrales, ponts et usines de traitement d'eau), les États-Unis et l'Iran ont conclu un cessez-le-feu de deux semaines, et les frappes annoncées n'ont pas eu lieu. Le 13 avril 2026, après avoir accusé l'Iran de ne pas rouvrir Ormuz, les États-Unis ont toutefois imposé un blocus naval de tous les ports iraniens. Plus de 10 000 militaires y ont été engagés, et des navires ont été interceptés jusque dans l'océan Indien (19-21 avril).",
+"justification": "Le critère porte sur une extension des frappes américaines (nouvelles cibles ou intensité accrue) entre le 5 et le 19 avril. Les frappes ont au contraire été suspendues par le cessez-le-feu du 7 avril, et l'escalade de frappes prévue n'a pas eu lieu. La pression militaire s'est néanmoins accrue sous une autre forme, le blocus naval, ce qui correspond en partie à l'idée d'« escalade dans l'espoir qu'ils cèdent à nos demandes ». D'où un verdict partiel au score faible.",
+"methode_evaluation": "Recherche web de sources publiques par Claude Code (tâche hebdomadaire), comparaison au critère de vérification",
+"evaluateur": "Claude Code (évaluation hebdomadaire)",
+"source_preuve_principale_id": "PRV-0563",
+"version_evaluation": "1",
+"est_courante": "Oui",
+"statut_validation": "Validée",
+"date_publication": "",
+"limites_incertitudes": "Le score reflète un jugement : selon que l'on retient la lettre du critère (frappes) ou l'esprit de la prédiction (escalade de la pression militaire), le verdict irait de « fausse » à « vraie ». Les frappes éventuelles du 5 au 7 avril, avant le cessez-le-feu, n'ont pas été documentées en détail.",
+"date_modification": "2026-12-18"
+},
+{
+"evaluation_id": "EVAL-0564",
+"prediction_id": "PRED-1222",
+"date_evaluation": "2026-12-18",
+"verdict": "Fausse",
+"score": "0",
+"resultat_observe": "Le BEA a estimé la croissance annualisée du PIB réel américain au T4 2025 à 1,4 % (estimation préliminaire, 20 février 2026). Il l'a révisée à 0,7 % (deuxième estimation, 13 mars 2026), puis à environ 0,5 % (troisième estimation, 9 avril 2026). La paralysie budgétaire fédérale aurait retranché environ 1 point.",
+"justification": "Le critère est rempli si la croissance du T4 2025 dépasse 5 %. Toutes les estimations du BEA disponibles avant l'échéance sont très inférieures à ce seuil (entre 0,5 % et 1,4 %). La prédiction est fausse.",
+"methode_evaluation": "Recherche web de sources publiques par Claude Code (tâche hebdomadaire), comparaison au critère de vérification",
+"evaluateur": "Claude Code (évaluation hebdomadaire)",
+"source_preuve_principale_id": "PRV-0564",
+"version_evaluation": "1",
+"est_courante": "Oui",
+"statut_validation": "Validée",
+"date_publication": "",
+"limites_incertitudes": "Le chiffre de la troisième estimation (0,5 %) provient d'un résumé de recherche et non de la lecture directe du communiqué. Il n'a aucune incidence sur le verdict, puisque toutes les estimations sont loin de 5 %. Trump a pu se référer au GDPNow de la Fed d'Atlanta, une prévision et non une mesure.",
+"date_modification": "2026-12-18"
+},
+{
+"evaluation_id": "EVAL-0565",
+"prediction_id": "PRED-1377",
+"date_evaluation": "2026-12-18",
+"verdict": "Vraie",
+"score": "1",
+"resultat_observe": "Le 21 janvier 2026, au Forum de Davos, Donald Trump a annoncé avec le secrétaire général de l'OTAN, Mark Rutte, un « cadre pour un futur accord » sur le Groenland et l'Arctique. Selon les fuites : rôle accru de l'OTAN, exclusion des investissements russes et chinois, et accès américain élargi, notamment par une mise à jour de l'accord de défense de 1951. Trump a renoncé dans la foulée à ses menaces tarifaires et en a parlé comme d'un accord « pour toujours ».",
+"justification": "Le critère demande si un accord, cadre ou entente impliquant les États-Unis et l'OTAN, le Danemark ou l'UE a été annoncé pendant ou peu après Davos. Un tel cadre a été annoncé le jour même à Davos, et son contenu rapporté va dans le sens d'un renforcement de la position américaine.",
+"methode_evaluation": "Recherche web de sources publiques par Claude Code (tâche hebdomadaire), comparaison au critère de vérification",
+"evaluateur": "Claude Code (évaluation hebdomadaire)",
+"source_preuve_principale_id": "PRV-0565",
+"version_evaluation": "1",
+"est_courante": "Oui",
+"statut_validation": "Validée",
+"date_publication": "",
+"limites_incertitudes": "Le cadre n'était pas écrit ni publié (voir PRED-1257), et Rutte a dit ne pas être entré dans les détails. Un accord formel n'a été annoncé qu'en septembre 2026. Le renforcement effectif de la position américaine reposait donc à ce stade sur des déclarations.",
+"date_modification": "2026-12-18"
+},
+{
+"evaluation_id": "EVAL-0566",
+"prediction_id": "PRED-1257",
+"date_evaluation": "2026-12-18",
+"verdict": "Fausse",
+"score": "0",
+"resultat_observe": "Le 22 janvier 2026, des sources de CNN indiquaient qu'aucun document écrit ne consignait le cadre conclu entre Trump et Rutte ; la Maison-Blanche promettait d'en publier les détails une fois finalisés. Les discussions se sont ensuite poursuivies au sein d'un groupe de travail États-Unis–Danemark–Groenland. Le 19 septembre 2026, Bloomberg rapportait qu'un accord venait d'être conclu, mais que « tous les détails n'ont pas encore été publiés ».",
+"justification": "Le critère demande si la Maison-Blanche ou l'OTAN a publié le texte ou les termes détaillés de l'accord dans les trois mois suivant le 21 janvier 2026 (avant le 21 avril). Aucune publication de ce type n'a été trouvée. En septembre 2026, les termes de l'accord final n'étaient toujours pas rendus publics, ce qui exclut une publication du cadre de Davos avant avril.",
+"methode_evaluation": "Recherche web de sources publiques par Claude Code (tâche hebdomadaire), comparaison au critère de vérification",
+"evaluateur": "Claude Code (évaluation hebdomadaire)",
+"source_preuve_principale_id": "PRV-0566",
+"version_evaluation": "1",
+"est_courante": "Oui",
+"statut_validation": "Validée",
+"date_publication": "",
+"limites_incertitudes": "Le verdict repose en partie sur une absence de preuve, corroborée par l'article de septembre qui retrace l'historique sans mentionner de publication antérieure. Des éléments du cadre ont fuité dans la presse, mais il ne s'agit pas d'une publication officielle.",
+"date_modification": "2026-12-18"
+},
+{
+"evaluation_id": "EVAL-0567",
+"prediction_id": "PRED-1487",
+"date_evaluation": "2026-12-18",
+"verdict": "Vraie",
+"score": "1",
+"resultat_observe": "Selon les statistiques cumulatives de la saison fiscale de l'IRS, le remboursement moyen atteignait 3 397 $ pour la semaine se terminant le 10 avril 2026, contre 3 055 $ à date comparable en 2025 (+11,2 %). La hausse était de 8,4 % pour les remboursements par dépôt direct au 3 avril, de 14,2 % au 13 février et de 11,1 % au 1er mai. Le montant total remboursé progressait d'environ 18 %.",
+"justification": "Le critère demande que le remboursement moyen de 2026 soit supérieur à celui de la saison 2025 à date comparable. Les statistiques officielles de l'IRS montrent une hausse d'environ 8 à 14 % tout au long de la saison. La prédiction de remboursements « beaucoup plus importants » est vérifiée.",
+"methode_evaluation": "Recherche web de sources publiques par Claude Code (tâche hebdomadaire), comparaison au critère de vérification",
+"evaluateur": "Claude Code (évaluation hebdomadaire)",
+"source_preuve_principale_id": "PRV-0567",
+"version_evaluation": "1",
+"est_courante": "Oui",
+"statut_validation": "Validée",
+"date_publication": "",
+"limites_incertitudes": "« Beaucoup plus importants » reste qualitatif ; une hausse d'environ 11 % est notable sans être spectaculaire. Les moyennes cumulatives évoluent au fil de la saison, et les chiffres d'une même semaine peuvent différer selon qu'il s'agit de l'ensemble des remboursements ou des seuls dépôts directs.",
+"date_modification": "2026-12-18"
+},
+{
+"evaluation_id": "EVAL-0568",
+"prediction_id": "PRED-0875",
+"date_evaluation": "2026-12-18",
+"verdict": "Vraie",
+"score": "1",
+"resultat_observe": "Le 28 janvier 2026, le CBP a confirmé que les deux agents de la Patrouille frontalière ayant tiré sur Alex Pretti (tué le 24 janvier à Minneapolis) avaient été placés en congé administratif, selon la procédure standard, dès le samedi de la fusillade. Ils sont restés agents : l'un d'eux, Jesus Ochoa, était encore désigné comme agent de la Patrouille frontalière lorsqu'il a été inculpé de meurtre par le comté de Hennepin le 15 décembre 2026.",
+"justification": "Le critère demande la confirmation que les agents ont été placés en affectation administrative sans être congédiés. Ils ont été mis en congé administratif, et aucun congédiement n'a été signalé avant l'échéance du 25 avril 2026.",
+"methode_evaluation": "Recherche web de sources publiques par Claude Code (tâche hebdomadaire), comparaison au critère de vérification",
+"evaluateur": "Claude Code (évaluation hebdomadaire)",
+"source_preuve_principale_id": "PRV-0568",
+"version_evaluation": "1",
+"est_courante": "Oui",
+"statut_validation": "Validée",
+"date_publication": "",
+"limites_incertitudes": "La citation parle d'« administrative duty » (affectation administrative) ; les sources parlent d'« administrative leave » (congé administratif), un statut voisin mais pas identique. Une source du DHS évoquait un congé standard de trois jours ; la suite de leur affectation jusqu'en avril n'est pas documentée publiquement.",
+"date_modification": "2026-12-18"
+},
+{
+"evaluation_id": "EVAL-0569",
+"prediction_id": "PRED-1329",
+"date_evaluation": "2026-12-18",
+"verdict": "Fausse",
+"score": "0",
+"resultat_observe": "Lors de la tempête du 31 janvier 2026, Virginia Beach était sous avertissement de tempête hivernale et de vents violents (rafales prévues jusqu'à 60 mi/h), mais pas sous avertissement de blizzard. Le bilan du NWS de Wakefield relève 1,6 à 4,0 pouces de neige à Virginia Beach, la neige ayant cessé dans le sud-est de la Virginie vers minuit. Il précise que des conditions « proches du blizzard » n'ont été observées que dans le nord-est de la Caroline du Nord, d'Elizabeth City jusqu'à la côte.",
+"justification": "Le critère exige des conditions de blizzard (vents d'au moins 35 mi/h et visibilité de moins de 1/4 de mille pendant 3 heures) enregistrées à Virginia Beach le 31 janvier au matin. Le bilan officiel du NWS ne les mentionne pas pour Virginia Beach et les situe, à l'état de « quasi-blizzard », plus au sud en Caroline du Nord.",
+"methode_evaluation": "Recherche web de sources publiques par Claude Code (tâche hebdomadaire), comparaison au critère de vérification",
+"evaluateur": "Claude Code (évaluation hebdomadaire)",
+"source_preuve_principale_id": "PRV-0569",
+"version_evaluation": "1",
+"est_courante": "Oui",
+"statut_validation": "Validée",
+"date_publication": "",
+"limites_incertitudes": "Des épisodes brefs de visibilité nulle (« whiteout ») ont été rapportés localement dans la presse. Les observations horaires de visibilité à l'aéroport d'Oceana ou de Norfolk n'ont pas été consultées directement.",
 "date_modification": "2026-12-18"
 }
 ],
@@ -51489,6 +51900,24 @@
 "type_contenu": "Transcription",
 "date_publication": "2026-03-04",
 "langue": "en"
+},
+{
+"source_id": "SRC-cnn_cf9eccf54e42",
+"media_id": "cnn-cnc",
+"titre": "Seahawks And Patriots Face-off On The NFL's Biggest Stage; Uber Held Liable In Sexual Assault Case, Ordered To Pay Passenger $8.5 Million Over Claim Driver Raped Her; TMZ's Harvey Levin Says The Purported Ransom Note Was Very Detailed And Said This Is The Only Contact; First Deadline In Purported Ransom Note Passed, Second On Monday; Judge Orders Release Of Video From CBP Shooting Of U.S. Citizen.",
+"url": "https://transcripts.cnn.com/show/cnc/date/2026-02-06/segment/09",
+"type_contenu": "Transcription",
+"date_publication": "2026-02-06",
+"langue": "en"
+},
+{
+"source_id": "SRC-cnn_4e6c1b580a92",
+"media_id": "cnn-cnc",
+"titre": "Juan Andres Guerrero-Saade is Interviewed about the Guthrie Case; Julyssa Lopez is Interviewed about Bad Bunny; Polling on the Economy; Dow Crosses 50,000; Extreme Cold Grips Mid-Atlantic and Northeast; Experts say A.I. Will Transform Work.",
+"url": "https://transcripts.cnn.com/show/cnc/date/2026-02-09/segment/04",
+"type_contenu": "Transcription",
+"date_publication": "2026-02-09",
+"langue": "en"
 }
 ],
 "proofs": [
@@ -55565,6 +55994,258 @@
 "unite": "",
 "type_preuve": "article de presse",
 "notes": ""
+},
+{
+"preuve_id": "PRV-0552",
+"prediction_id": "PRED-1450",
+"evaluation_id": "EVAL-0552",
+"titre_preuve": "Trump announces 'major combat operations' in Iran",
+"url_preuve": "https://www.npr.org/live-updates/israel-iran-strikes-trump-us",
+"organisme_source": "NPR",
+"date_fait": "2026-02-28",
+"date_consultation": "2026-12-18",
+"valeur_observee": "",
+"unite": "",
+"type_preuve": "article de presse",
+"notes": ""
+},
+{
+"preuve_id": "PRV-0553",
+"prediction_id": "PRED-0918",
+"evaluation_id": "EVAL-0553",
+"titre_preuve": "Crude oil jumps toward $100 per barrel (Brent closed March 2 at $77.74, up 6.7%)",
+"url_preuve": "https://finance.yahoo.com/news/crude-oil-jumps-100-per-050300469.html",
+"organisme_source": "Yahoo Finance / TheStreet",
+"date_fait": "2026-03-02",
+"date_consultation": "2026-12-18",
+"valeur_observee": "",
+"unite": "",
+"type_preuve": "article de presse",
+"notes": ""
+},
+{
+"preuve_id": "PRV-0554",
+"prediction_id": "PRED-1473",
+"evaluation_id": "EVAL-0554",
+"titre_preuve": "Greater calm after violence erupted following killing of drug lord",
+"url_preuve": "https://www.goodmorningamerica.com/news/story/greater-calm-after-violence-erupted-killing-drug-lord-130410564",
+"organisme_source": "ABC News",
+"date_fait": "2026-02-24",
+"date_consultation": "2026-12-18",
+"valeur_observee": "",
+"unite": "",
+"type_preuve": "article de presse",
+"notes": ""
+},
+{
+"preuve_id": "PRV-0555",
+"prediction_id": "PRED-1512",
+"evaluation_id": "EVAL-0555",
+"titre_preuve": "Republicans Cornyn and Paxton advance to Texas Senate runoff",
+"url_preuve": "https://www.pbs.org/newshour/politics/republicans-cornyn-and-paxton-advance-to-texas-senate-runoff",
+"organisme_source": "PBS NewsHour (AP)",
+"date_fait": "2026-03-03",
+"date_consultation": "2026-12-18",
+"valeur_observee": "",
+"unite": "",
+"type_preuve": "article de presse",
+"notes": ""
+},
+{
+"preuve_id": "PRV-0556",
+"prediction_id": "PRED-1126",
+"evaluation_id": "EVAL-0556",
+"titre_preuve": "Weekly US Influenza Surveillance Report: Key Updates for Week 10, ending March 14, 2026",
+"url_preuve": "https://cdc.gov/fluview/surveillance/2026-week-10.html",
+"organisme_source": "Centers for Disease Control and Prevention (CDC)",
+"date_fait": "2026-03-14",
+"date_consultation": "2026-12-18",
+"valeur_observee": "",
+"unite": "",
+"type_preuve": "donnée officielle",
+"notes": ""
+},
+{
+"preuve_id": "PRV-0557",
+"prediction_id": "PRED-0927",
+"evaluation_id": "EVAL-0557",
+"titre_preuve": "Strait of Hormuz traffic remains low as calls grow for safe passage",
+"url_preuve": "https://www.spglobal.com/energy/en/news-research/latest-news/shipping/041026-strait-of-hormuz-traffic-remains-low-as-calls-grow-for-safe-passage",
+"organisme_source": "S&P Global Commodity Insights",
+"date_fait": "2026-04-10",
+"date_consultation": "2026-12-18",
+"valeur_observee": "",
+"unite": "",
+"type_preuve": "article de presse",
+"notes": ""
+},
+{
+"preuve_id": "PRV-0558",
+"prediction_id": "PRED-1179",
+"evaluation_id": "EVAL-0558",
+"titre_preuve": "Venezuela's Nicolás Maduro back to court for pretrial hearing in his U.S. drug trafficking case",
+"url_preuve": "https://www.pbs.org/newshour/world/venezuelas-nicolas-maduro-back-to-court-for-pretrial-hearing-in-his-u-s-drug-trafficking-case",
+"organisme_source": "PBS NewsHour (AP)",
+"date_fait": "2026-04-05",
+"date_consultation": "2026-12-18",
+"valeur_observee": "",
+"unite": "",
+"type_preuve": "article de presse",
+"notes": ""
+},
+{
+"preuve_id": "PRV-0559",
+"prediction_id": "PRED-1128",
+"evaluation_id": "EVAL-0559",
+"titre_preuve": "War powers resolution fails in Senate",
+"url_preuve": "https://www.defensenews.com/congress/2026/01/15/war-powers-resolution-fails-in-senate/",
+"organisme_source": "Defense News (AP)",
+"date_fait": "2026-01-14",
+"date_consultation": "2026-12-18",
+"valeur_observee": "",
+"unite": "",
+"type_preuve": "article de presse",
+"notes": ""
+},
+{
+"preuve_id": "PRV-0560",
+"prediction_id": "PRED-1194",
+"evaluation_id": "EVAL-0560",
+"titre_preuve": "Trump announces 'major combat operations' in Iran",
+"url_preuve": "https://www.npr.org/live-updates/israel-iran-strikes-trump-us",
+"organisme_source": "NPR",
+"date_fait": "2026-02-28",
+"date_consultation": "2026-12-18",
+"valeur_observee": "",
+"unite": "",
+"type_preuve": "article de presse",
+"notes": ""
+},
+{
+"preuve_id": "PRV-0561",
+"prediction_id": "PRED-1202",
+"evaluation_id": "EVAL-0561",
+"titre_preuve": "President Trump Launches TrumpRx.gov, Delivering Massive, Immediate Savings to Millions of Americans",
+"url_preuve": "https://www.whitehouse.gov/releases/2026/02/president-trump-launches-trumprx-gov/",
+"organisme_source": "Maison-Blanche",
+"date_fait": "2026-02-05",
+"date_consultation": "2026-12-18",
+"valeur_observee": "",
+"unite": "",
+"type_preuve": "communiqué officiel",
+"notes": ""
+},
+{
+"preuve_id": "PRV-0562",
+"prediction_id": "PRED-1205",
+"evaluation_id": "EVAL-0562",
+"titre_preuve": "30-Year Fixed-Rate Mortgage Averages 6.46%",
+"url_preuve": "https://freddiemac.gcs-web.com/news-releases/news-release-details/30-year-fixed-rate-mortgage-averages-646",
+"organisme_source": "Freddie Mac",
+"date_fait": "2026-04-02",
+"date_consultation": "2026-12-18",
+"valeur_observee": "",
+"unite": "",
+"type_preuve": "donnée officielle",
+"notes": ""
+},
+{
+"preuve_id": "PRV-0563",
+"prediction_id": "PRED-0900",
+"evaluation_id": "EVAL-0563",
+"titre_preuve": "US to Blockade Ships Entering or Exiting Iranian Ports",
+"url_preuve": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Press-Release-View/Article/4457255/us-to-blockade-ships-entering-or-exiting-iranian-ports/",
+"organisme_source": "U.S. Central Command (CENTCOM)",
+"date_fait": "2026-04-13",
+"date_consultation": "2026-12-18",
+"valeur_observee": "",
+"unite": "",
+"type_preuve": "communiqué officiel",
+"notes": ""
+},
+{
+"preuve_id": "PRV-0564",
+"prediction_id": "PRED-1222",
+"evaluation_id": "EVAL-0564",
+"titre_preuve": "GDP (Second Estimate), 4th Quarter and Year 2025",
+"url_preuve": "https://bea.gov/news/2026/gdp-second-estimate-4th-quarter-and-year-2025",
+"organisme_source": "Bureau of Economic Analysis (BEA)",
+"date_fait": "2026-03-13",
+"date_consultation": "2026-12-18",
+"valeur_observee": "",
+"unite": "",
+"type_preuve": "donnée officielle",
+"notes": ""
+},
+{
+"preuve_id": "PRV-0565",
+"prediction_id": "PRED-1377",
+"evaluation_id": "EVAL-0565",
+"titre_preuve": "Here's what we know about Trump's 'framework' of a Greenland deal",
+"url_preuve": "https://abcnews.com/Politics/trumps-framework-greenland-deal/story?id=129470995",
+"organisme_source": "ABC News",
+"date_fait": "2026-01-21",
+"date_consultation": "2026-12-18",
+"valeur_observee": "",
+"unite": "",
+"type_preuve": "article de presse",
+"notes": ""
+},
+{
+"preuve_id": "PRV-0566",
+"prediction_id": "PRED-1257",
+"evaluation_id": "EVAL-0566",
+"titre_preuve": "US Reaches Greenland Deal to End Row That Threatened NATO",
+"url_preuve": "https://gcaptain.com/us-reaches-greenland-deal-to-end-row-that-threatened-nato/",
+"organisme_source": "gCaptain (Bloomberg)",
+"date_fait": "2026-09-19",
+"date_consultation": "2026-12-18",
+"valeur_observee": "",
+"unite": "",
+"type_preuve": "article de presse",
+"notes": ""
+},
+{
+"preuve_id": "PRV-0567",
+"prediction_id": "PRED-1487",
+"evaluation_id": "EVAL-0567",
+"titre_preuve": "2026 Filing season statistics — individual income tax returns (week ending April 10, 2026)",
+"url_preuve": "https://www.irs.gov/newsroom/filing-season-statistics-for-week-ending-april-10-2026",
+"organisme_source": "Internal Revenue Service (IRS)",
+"date_fait": "2026-04-10",
+"date_consultation": "2026-12-18",
+"valeur_observee": "",
+"unite": "",
+"type_preuve": "donnée officielle",
+"notes": ""
+},
+{
+"preuve_id": "PRV-0568",
+"prediction_id": "PRED-0875",
+"evaluation_id": "EVAL-0568",
+"titre_preuve": "2 federal agents who shot Alex Pretti put on leave",
+"url_preuve": "https://www.mprnews.org/story/2026/01/28/two-federal-agents-who-shot-alex-pretti-put-on-leave",
+"organisme_source": "MPR News",
+"date_fait": "2026-01-28",
+"date_consultation": "2026-12-18",
+"valeur_observee": "",
+"unite": "",
+"type_preuve": "article de presse",
+"notes": ""
+},
+{
+"preuve_id": "PRV-0569",
+"prediction_id": "PRED-1329",
+"evaluation_id": "EVAL-0569",
+"titre_preuve": "January 31, 2026 Snow Summary",
+"url_preuve": "https://www.weather.gov/akq/Jan312026_SnowSummary",
+"organisme_source": "National Weather Service – Wakefield (VA)",
+"date_fait": "2026-01-31",
+"date_consultation": "2026-12-18",
+"valeur_observee": "",
+"unite": "",
+"type_preuve": "donnée officielle",
+"notes": ""
 }
 ],
 "authors": [
@@ -56393,6 +57074,16 @@
 "nom_public": "Christine St-Pierre",
 "type_intervenant": "Intervenant",
 "fonction": "",
+"organisation": "",
+"pays": "",
+"notes": "",
+"actif": "Oui"
+},
+{
+"intervenant_id": "christopher-parente",
+"nom_public": "Christopher Parente",
+"type_intervenant": "Intervenant",
+"fonction": "MARIMAR MARTINEZ'S ATTORNEY (selon CNN, le 2026-02-06)",
 "organisation": "",
 "pays": "",
 "notes": "",
@@ -60435,7 +61126,7 @@
 }
 ],
 "metadata": {
-"updated_at": "2026-12-18T17:01:17+00:00",
+"updated_at": "2026-12-18T17:09:49+00:00",
 "source_label": "Fabric · ref_predictometre",
 "filtre": "validées + à vérifier"
 }
