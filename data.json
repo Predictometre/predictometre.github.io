@@ -10053,14 +10053,14 @@
 "seuil_prevu": "",
 "unite": "",
 "probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
+"statut_suivi": "Évaluée",
 "statut_publication": "Brouillon",
 "note_contexte": "Proposition IA, dite en ondes par Nicolas Girard · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://traffic.omny.fm/d/clips/71f91b22-0f54-48f2-9bd7-aa5c001f5faa/c74dd148-fd2d-4318-81a1-b1c3014e9b8b/de819d1c-8aeb-42b1-90ae-b50f017ea3c7/audio.mp3?utm_source=Podcast&in_playlist=6a9b6f8d-8bd8-4dfe-8b4f-b1c3014e9e6e#t=239",
 "attribution_verifiee": "Non",
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-13",
+"date_modification": "2026-12-18",
 "verification": "Vérifiée"
 },
 {
@@ -31940,6 +31940,24 @@
 "date_publication": "",
 "limites_incertitudes": "Le document s'intitule « mise à jour économique et financière » et non « énoncé budgétaire »; l'assimilation des deux est raisonnable (c'est l'exercice budgétaire d'automne), mais relève d'une interprétation du terme employé par l'auteur.",
 "date_modification": "2026-12-18"
+},
+{
+"evaluation_id": "EVAL-0489",
+"prediction_id": "PRED-0436",
+"date_evaluation": "2026-12-17",
+"verdict": "Vraie",
+"score": "1",
+"resultat_observe": "Le 23 novembre 2026, le cabinet du ministre des Transports a annoncé qu'« à compter du 14 décembre, les usagers de la route pourront circuler sur quatre voies dans le tunnel » Louis-Hippolyte-La Fontaine. Le communiqué du 7 décembre 2026 a confirmé qu'à compter du lundi 14 décembre, une deuxième voie en direction de la Rive-Sud serait disponible. Le lundi 14 décembre 2026, La Presse Canadienne (reprise par Noovo) a rapporté que la quatrième voie avait été ajoutée le matin même, en direction de la Rive-Sud : « pour la première fois depuis l'automne 2022, quatre voies de circulation, soit deux par direction, sont ouvertes dans le tunnel ». Les six voies sont prévues pour l'été 2027.",
+"justification": "Le critère demandait une confirmation par le MTQ ou un avis aux usagers. Le MTQ a annoncé quatre voies à partir du 14 décembre 2026, et un média a confirmé le jour même que ces quatre voies, deux par direction, étaient effectivement ouvertes. La prédiction est donc réalisée, à la date prévue.",
+"methode_evaluation": "Recherche web de sources publiques par Claude Code (tâche hebdomadaire), comparaison au critère de vérification",
+"evaluateur": "Claude Code (évaluation hebdomadaire)",
+"source_preuve_principale_id": "PRV-0489",
+"version_evaluation": "1",
+"est_courante": "Oui",
+"statut_validation": "Validée",
+"date_publication": "",
+"limites_incertitudes": "La confirmation de la mise en service vient d'un article de presse du 14 décembre au matin. Il n'y a pas d'avis Québec 511 consulté. Des fermetures de nuit ponctuelles étaient prévues pendant la semaine du 14 décembre, mais elles ne remettent pas en cause la configuration à quatre voies.",
+"date_modification": "2026-12-18"
 }
 ],
 "sources": [
@@ -40493,6 +40511,20 @@
 "unite": "",
 "type_preuve": "communiqué officiel",
 "notes": ""
+},
+{
+"preuve_id": "PRV-0489",
+"prediction_id": "PRED-0436",
+"evaluation_id": "EVAL-0489",
+"titre_preuve": "Deux voies par direction disponibles dans le tunnel Louis-Hippolyte-La Fontaine",
+"url_preuve": "https://www.noovo.info/nouvelles/transport/article/deux-voies-par-direction-disponibles-dans-le-tunnel-louis-hippolyte-la-fontaine/",
+"organisme_source": "Noovo Info / La Presse Canadienne",
+"date_fait": "2026-12-14",
+"date_consultation": "2026-12-17",
+"valeur_observee": "",
+"unite": "",
+"type_preuve": "article de presse",
+"notes": ""
 }
 ],
 "authors": [
@@ -43633,7 +43665,7 @@
 }
 ],
 "metadata": {
-"updated_at": "2026-12-18T03:35:01+00:00",
+"updated_at": "2026-12-18T03:39:57+00:00",
 "source_label": "Fabric · ref_predictometre",
 "filtre": "validées + à vérifier"
 }
