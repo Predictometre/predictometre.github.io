@@ -63885,6 +63885,22 @@
 "url": "https://transcripts.cnn.com/show/cnc/date/2026-09-08/segment/05",
 "participants": [
 {
+"id": "kate-bolduan",
+"role": "Animation"
+},
+{
+"id": "zeleny",
+"role": "Invité"
+},
+{
+"id": "sara-sidner",
+"role": "Animation"
+},
+{
+"id": "john-berman",
+"role": "Animation"
+},
+{
 "id": "caldwell",
 "role": "Invité"
 },
@@ -63911,22 +63927,6 @@
 {
 "id": "harry-enten",
 "role": "Panelliste"
-},
-{
-"id": "kate-bolduan",
-"role": "Animation"
-},
-{
-"id": "zeleny",
-"role": "Invité"
-},
-{
-"id": "sara-sidner",
-"role": "Animation"
-},
-{
-"id": "john-berman",
-"role": "Animation"
 }
 ],
 "predictions": 0
@@ -94561,6 +94561,18 @@
 "url": "https://transcripts.cnn.com/show/cnc/date/2026-07-15/segment/02",
 "participants": [
 {
+"id": "john-berman",
+"role": "Animation"
+},
+{
+"id": "david-goldman",
+"role": "Journaliste"
+},
+{
+"id": "sara-sidner",
+"role": "Animation"
+},
+{
 "id": "singh",
 "role": "Invité"
 },
@@ -94595,18 +94607,6 @@
 {
 "id": "nada-bashir",
 "role": "Journaliste"
-},
-{
-"id": "john-berman",
-"role": "Animation"
-},
-{
-"id": "david-goldman",
-"role": "Journaliste"
-},
-{
-"id": "sara-sidner",
-"role": "Animation"
 }
 ],
 "predictions": 0
@@ -126618,6 +126618,10 @@
 "url": "https://transcripts.cnn.com/show/cnc/date/2026-05-19/segment/09",
 "participants": [
 {
+"id": "jordan-conradson",
+"role": "Invité"
+},
+{
 "id": "cara-castronuova",
 "role": "Invité"
 },
@@ -126639,10 +126643,6 @@
 },
 {
 "id": "jon-michael-raasch",
-"role": "Invité"
-},
-{
-"id": "jordan-conradson",
 "role": "Invité"
 }
 ],
@@ -165219,6 +165219,26 @@
 "url": "https://transcripts.cnn.com/show/cnc/date/2026-03-13/segment/07",
 "participants": [
 {
+"id": "boris-sanchez",
+"role": "Animation"
+},
+{
+"id": "jessica-dean",
+"role": "Animation"
+},
+{
+"id": "donald-trump",
+"role": "Invité"
+},
+{
+"id": "kilmeade",
+"role": "Invité"
+},
+{
+"id": "jeremy-diamond",
+"role": "Journaliste"
+},
+{
 "id": "brian-todd",
 "role": "Journaliste"
 },
@@ -165249,26 +165269,6 @@
 {
 "id": "alan-fletcher",
 "role": "Invité"
-},
-{
-"id": "boris-sanchez",
-"role": "Animation"
-},
-{
-"id": "jessica-dean",
-"role": "Animation"
-},
-{
-"id": "donald-trump",
-"role": "Invité"
-},
-{
-"id": "kilmeade",
-"role": "Invité"
-},
-{
-"id": "jeremy-diamond",
-"role": "Journaliste"
 }
 ],
 "predictions": 0
@@ -205537,10 +205537,6 @@
 "url": "https://transcripts.cnn.com/show/cnc/date/2025-12-22/segment/06",
 "participants": [
 {
-"id": "ed-burns",
-"role": "Invité"
-},
-{
 "id": "pete-muntean",
 "role": "Journaliste"
 },
@@ -205578,6 +205574,10 @@
 },
 {
 "id": "volodymyr-zelenskyy",
+"role": "Invité"
+},
+{
+"id": "ed-burns",
 "role": "Invité"
 }
 ],
@@ -210341,10 +210341,6 @@
 "url": "https://transcripts.cnn.com/show/cnc/date/2025-12-10/segment/11",
 "participants": [
 {
-"id": "derek-van-dam",
-"role": "Journaliste"
-},
-{
 "id": "boris-sanchez",
 "role": "Animation"
 },
@@ -210375,6 +210371,10 @@
 {
 "id": "gem-mutlu",
 "role": "Invité"
+},
+{
+"id": "derek-van-dam",
+"role": "Journaliste"
 }
 ],
 "predictions": 0
@@ -239609,6 +239609,18 @@
 "url": "https://transcripts.cnn.com/show/cnc/date/2025-10-06/segment/11",
 "participants": [
 {
+"id": "jb-pritzker-illinois",
+"role": "Invité"
+},
+{
+"id": "mark-alford",
+"role": "Invité"
+},
+{
+"id": "alford",
+"role": "Invité"
+},
+{
 "id": "stephen-miller",
 "role": "Invité"
 },
@@ -239646,18 +239658,6 @@
 },
 {
 "id": "kim",
-"role": "Invité"
-},
-{
-"id": "jb-pritzker-illinois",
-"role": "Invité"
-},
-{
-"id": "mark-alford",
-"role": "Invité"
-},
-{
-"id": "alford",
 "role": "Invité"
 }
 ],
@@ -253557,6 +253557,10 @@
 "url": "https://transcripts.cnn.com/show/cnc/date/2025-09-02/segment/03",
 "participants": [
 {
+"id": "moore",
+"role": "Invité"
+},
+{
 "id": "kate-bolduan",
 "role": "Animation"
 },
@@ -253575,10 +253579,6 @@
 {
 "id": "marc-stewart",
 "role": "Journaliste"
-},
-{
-"id": "moore",
-"role": "Invité"
 }
 ],
 "predictions": 0
@@ -263353,6 +263353,10 @@
 "url": "https://transcripts.cnn.com/show/cnc/date/2025-08-08/segment/11",
 "participants": [
 {
+"id": "brianna-keilar",
+"role": "Animation"
+},
+{
 "id": "fredricka-whitfield",
 "role": "Animation"
 },
@@ -263387,10 +263391,6 @@
 {
 "id": "harvin",
 "role": "Invité"
-},
-{
-"id": "brianna-keilar",
-"role": "Animation"
 }
 ],
 "predictions": 0
@@ -273109,6 +273109,22 @@
 "url": "https://transcripts.cnn.com/show/cnc/date/2025-07-17/segment/02",
 "participants": [
 {
+"id": "jackson",
+"role": "Invité"
+},
+{
+"id": "ashley-whitham",
+"role": "Invité"
+},
+{
+"id": "morgan-herman",
+"role": "Invité"
+},
+{
+"id": "elinda-labropoulou",
+"role": "Invité"
+},
+{
 "id": "kate-bolduan",
 "role": "Animation"
 },
@@ -273146,22 +273162,6 @@
 },
 {
 "id": "allison-chinchar",
-"role": "Invité"
-},
-{
-"id": "jackson",
-"role": "Invité"
-},
-{
-"id": "ashley-whitham",
-"role": "Invité"
-},
-{
-"id": "morgan-herman",
-"role": "Invité"
-},
-{
-"id": "elinda-labropoulou",
 "role": "Invité"
 }
 ],
@@ -292429,6 +292429,22 @@
 "url": "https://transcripts.cnn.com/show/cnc/date/2025-06-03/segment/05",
 "participants": [
 {
+"id": "bill-weir",
+"role": "Journaliste"
+},
+{
+"id": "glen-van-peski",
+"role": "Invité"
+},
+{
+"id": "kate-bolduan",
+"role": "Animation"
+},
+{
+"id": "sara-sidner",
+"role": "Animation"
+},
+{
 "id": "whitney-wild",
 "role": "Journaliste"
 },
@@ -292463,22 +292479,6 @@
 {
 "id": "misty-marris",
 "role": "Invité"
-},
-{
-"id": "bill-weir",
-"role": "Journaliste"
-},
-{
-"id": "glen-van-peski",
-"role": "Invité"
-},
-{
-"id": "kate-bolduan",
-"role": "Animation"
-},
-{
-"id": "sara-sidner",
-"role": "Animation"
 }
 ],
 "predictions": 0
@@ -302765,14 +302765,6 @@
 "url": "https://transcripts.cnn.com/show/cnc/date/2025-05-09/segment/11",
 "participants": [
 {
-"id": "boris-sanchez",
-"role": "Animation"
-},
-{
-"id": "brianna-keilar",
-"role": "Animation"
-},
-{
 "id": "kristen-holmes",
 "role": "Journaliste"
 },
@@ -302799,6 +302791,14 @@
 {
 "id": "joey-jackson",
 "role": "Panelliste"
+},
+{
+"id": "boris-sanchez",
+"role": "Animation"
+},
+{
+"id": "brianna-keilar",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -316849,6 +316849,22 @@
 "url": "https://transcripts.cnn.com/show/cnc/date/2025-04-08/segment/04",
 "participants": [
 {
+"id": "john-berman",
+"role": "Animation"
+},
+{
+"id": "donald-trump",
+"role": "Invité"
+},
+{
+"id": "frederik-pleitgen",
+"role": "Journaliste"
+},
+{
+"id": "kate-bolduan",
+"role": "Animation"
+},
+{
 "id": "harry-enten",
 "role": "Panelliste"
 },
@@ -316879,22 +316895,6 @@
 {
 "id": "silverstein",
 "role": "Invité"
-},
-{
-"id": "john-berman",
-"role": "Animation"
-},
-{
-"id": "donald-trump",
-"role": "Invité"
-},
-{
-"id": "frederik-pleitgen",
-"role": "Journaliste"
-},
-{
-"id": "kate-bolduan",
-"role": "Animation"
 }
 ],
 "predictions": 0
@@ -323985,42 +323985,6 @@
 "url": "https://transcripts.cnn.com/show/sotu/date/2025-03-23/segment/01",
 "participants": [
 {
-"id": "donald-trump",
-"role": "Invité"
-},
-{
-"id": "bash",
-"role": "Invité"
-},
-{
-"id": "bernie-sanders",
-"role": "Invité"
-},
-{
-"id": "alexandria-ocasio-cortez",
-"role": "Invité"
-},
-{
-"id": "linda-mcmahon",
-"role": "Invité"
-},
-{
-"id": "ro-khanna",
-"role": "Invité"
-},
-{
-"id": "khanna",
-"role": "Invité"
-},
-{
-"id": "steve-bannon",
-"role": "Panelliste"
-},
-{
-"id": "sanders",
-"role": "Invité"
-},
-{
 "id": "ocasio-cortez",
 "role": "Invité"
 },
@@ -324058,6 +324022,42 @@
 },
 {
 "id": "luna",
+"role": "Invité"
+},
+{
+"id": "donald-trump",
+"role": "Invité"
+},
+{
+"id": "bash",
+"role": "Invité"
+},
+{
+"id": "bernie-sanders",
+"role": "Invité"
+},
+{
+"id": "alexandria-ocasio-cortez",
+"role": "Invité"
+},
+{
+"id": "linda-mcmahon",
+"role": "Invité"
+},
+{
+"id": "ro-khanna",
+"role": "Invité"
+},
+{
+"id": "khanna",
+"role": "Invité"
+},
+{
+"id": "steve-bannon",
+"role": "Panelliste"
+},
+{
+"id": "sanders",
 "role": "Invité"
 }
 ],
@@ -364689,22 +364689,6 @@
 "url": "https://transcripts.cnn.com/show/cnc/date/2024-12-13/segment/03",
 "participants": [
 {
-"id": "chad-myers",
-"role": "Journaliste"
-},
-{
-"id": "kate-bolduan",
-"role": "Animation"
-},
-{
-"id": "sara-sidner",
-"role": "Animation"
-},
-{
-"id": "john-berman",
-"role": "Animation"
-},
-{
 "id": "lisa-murkowski",
 "role": "Invité"
 },
@@ -364735,6 +364719,22 @@
 {
 "id": "john-jackson",
 "role": "Panelliste"
+},
+{
+"id": "chad-myers",
+"role": "Journaliste"
+},
+{
+"id": "kate-bolduan",
+"role": "Animation"
+},
+{
+"id": "sara-sidner",
+"role": "Animation"
+},
+{
+"id": "john-berman",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -446697,6 +446697,10 @@
 "url": "https://transcripts.cnn.com/show/cnc/date/2024-06-10/segment/11",
 "participants": [
 {
+"id": "boris-sanchez",
+"role": "Animation"
+},
+{
 "id": "brianna-keilar",
 "role": "Animation"
 },
@@ -446719,10 +446723,6 @@
 {
 "id": "barak-ravid",
 "role": "Panelliste"
-},
-{
-"id": "boris-sanchez",
-"role": "Animation"
 }
 ],
 "predictions": 0
@@ -485073,18 +485073,6 @@
 "url": "https://transcripts.cnn.com/show/cnc/date/2024-02-29/segment/03",
 "participants": [
 {
-"id": "hochul",
-"role": "Invité"
-},
-{
-"id": "katelyn-polantz",
-"role": "Journaliste"
-},
-{
-"id": "jennifer-rodgers",
-"role": "Panelliste"
-},
-{
 "id": "john-berman",
 "role": "Animation"
 },
@@ -485115,6 +485103,18 @@
 {
 "id": "kathy-hochul",
 "role": "Invité"
+},
+{
+"id": "hochul",
+"role": "Invité"
+},
+{
+"id": "katelyn-polantz",
+"role": "Journaliste"
+},
+{
+"id": "jennifer-rodgers",
+"role": "Panelliste"
 }
 ],
 "predictions": 0
@@ -504393,6 +504393,14 @@
 "url": "https://transcripts.cnn.com/show/cnc/date/2024-01-16/segment/01",
 "participants": [
 {
+"id": "john-berman",
+"role": "Animation"
+},
+{
+"id": "kate-bolduan",
+"role": "Animation"
+},
+{
 "id": "donald-trump",
 "role": "Invité"
 },
@@ -504431,14 +504439,6 @@
 {
 "id": "jeremy-saland",
 "role": "Invité"
-},
-{
-"id": "john-berman",
-"role": "Animation"
-},
-{
-"id": "kate-bolduan",
-"role": "Animation"
 }
 ],
 "predictions": 0
@@ -509665,26 +509665,6 @@
 "url": "https://transcripts.cnn.com/show/cnc/date/2024-01-02/segment/07",
 "participants": [
 {
-"id": "brianna-keilar",
-"role": "Animation"
-},
-{
-"id": "boris-sanchez",
-"role": "Animation"
-},
-{
-"id": "richard-quest",
-"role": "Journaliste"
-},
-{
-"id": "abend",
-"role": "Invité"
-},
-{
-"id": "jeremy-ball",
-"role": "Invité"
-},
-{
 "id": "brynn-gingras",
 "role": "Journaliste"
 },
@@ -509702,6 +509682,26 @@
 },
 {
 "id": "tom-saviello",
+"role": "Invité"
+},
+{
+"id": "brianna-keilar",
+"role": "Animation"
+},
+{
+"id": "boris-sanchez",
+"role": "Animation"
+},
+{
+"id": "richard-quest",
+"role": "Journaliste"
+},
+{
+"id": "abend",
+"role": "Invité"
+},
+{
+"id": "jeremy-ball",
 "role": "Invité"
 }
 ],
@@ -514453,6 +514453,18 @@
 "url": "https://transcripts.cnn.com/show/cnc/date/2023-12-22/segment/09",
 "participants": [
 {
+"id": "olorunnipa",
+"role": "Invité"
+},
+{
+"id": "david-mcall",
+"role": "Invité"
+},
+{
+"id": "catherine-rampell",
+"role": "Panelliste"
+},
+{
 "id": "jimacosta",
 "role": "Animation"
 },
@@ -514483,18 +514495,6 @@
 {
 "id": "page",
 "role": "Invité"
-},
-{
-"id": "olorunnipa",
-"role": "Invité"
-},
-{
-"id": "david-mcall",
-"role": "Invité"
-},
-{
-"id": "catherine-rampell",
-"role": "Panelliste"
 }
 ],
 "predictions": 0
@@ -529401,12 +529401,12 @@
 "url": "https://transcripts.cnn.com/show/cnc/date/2023-11-17/segment/10",
 "participants": [
 {
-"id": "brianna-keilar",
-"role": "Animation"
-},
-{
 "id": "stephanie-elam",
 "role": "Journaliste"
+},
+{
+"id": "brianna-keilar",
+"role": "Extrait"
 },
 {
 "id": "pamela-brown",
@@ -558321,6 +558321,18 @@
 "url": "https://transcripts.cnn.com/show/cnc/date/2023-09-12/segment/07",
 "participants": [
 {
+"id": "danny-freeman",
+"role": "Journaliste"
+},
+{
+"id": "paula-hancocks",
+"role": "Journaliste"
+},
+{
+"id": "ben-wedeman",
+"role": "Journaliste"
+},
+{
 "id": "brianna-keilar",
 "role": "Animation"
 },
@@ -558363,18 +558375,6 @@
 {
 "id": "col-george-bivens",
 "role": "Invité"
-},
-{
-"id": "danny-freeman",
-"role": "Journaliste"
-},
-{
-"id": "paula-hancocks",
-"role": "Journaliste"
-},
-{
-"id": "ben-wedeman",
-"role": "Journaliste"
 }
 ],
 "predictions": 0
@@ -567825,14 +567825,6 @@
 "url": "https://transcripts.cnn.com/show/cnc/date/2023-08-21/segment/07",
 "participants": [
 {
-"id": "kayla-tausche",
-"role": "Journaliste"
-},
-{
-"id": "david-chalian",
-"role": "Journaliste"
-},
-{
 "id": "brianna-keilar",
 "role": "Animation"
 },
@@ -567874,6 +567866,14 @@
 },
 {
 "id": "bill-weir",
+"role": "Journaliste"
+},
+{
+"id": "kayla-tausche",
+"role": "Journaliste"
+},
+{
+"id": "david-chalian",
 "role": "Journaliste"
 }
 ],
@@ -591789,26 +591789,6 @@
 "url": "https://transcripts.cnn.com/show/cnc/date/2023-06-27/segment/03",
 "participants": [
 {
-"id": "john-berman",
-"role": "Animation"
-},
-{
-"id": "sara-sidner",
-"role": "Animation"
-},
-{
-"id": "katelyn-polantz",
-"role": "Journaliste"
-},
-{
-"id": "kate-bolduan",
-"role": "Animation"
-},
-{
-"id": "donald-trump",
-"role": "Invité"
-},
-{
 "id": "paula-reid",
 "role": "Journaliste"
 },
@@ -591831,6 +591811,26 @@
 {
 "id": "elie-honig",
 "role": "Panelliste"
+},
+{
+"id": "john-berman",
+"role": "Animation"
+},
+{
+"id": "sara-sidner",
+"role": "Animation"
+},
+{
+"id": "katelyn-polantz",
+"role": "Journaliste"
+},
+{
+"id": "kate-bolduan",
+"role": "Animation"
+},
+{
+"id": "donald-trump",
+"role": "Invité"
 }
 ],
 "predictions": 0
@@ -601761,6 +601761,18 @@
 "url": "https://transcripts.cnn.com/show/cnc/date/2023-06-02/segment/10",
 "participants": [
 {
+"id": "adrienne-broaddus",
+"role": "Journaliste"
+},
+{
+"id": "meg-tirrell",
+"role": "Journaliste"
+},
+{
+"id": "tom-foreman",
+"role": "Journaliste"
+},
+{
 "id": "boris-sanchez",
 "role": "Animation"
 },
@@ -601783,18 +601795,6 @@
 {
 "id": "chad-myers",
 "role": "Invité"
-},
-{
-"id": "adrienne-broaddus",
-"role": "Journaliste"
-},
-{
-"id": "meg-tirrell",
-"role": "Journaliste"
-},
-{
-"id": "tom-foreman",
-"role": "Journaliste"
 }
 ],
 "predictions": 0
@@ -624821,14 +624821,6 @@
 "role": "Panelliste"
 },
 {
-"id": "lauren-fox",
-"role": "Journaliste"
-},
-{
-"id": "christine-romans",
-"role": "Journaliste"
-},
-{
 "id": "sara-sidner",
 "role": "Animation"
 },
@@ -624839,6 +624831,14 @@
 {
 "id": "kate-bolduan",
 "role": "Animation"
+},
+{
+"id": "lauren-fox",
+"role": "Journaliste"
+},
+{
+"id": "christine-romans",
+"role": "Journaliste"
 }
 ],
 "predictions": 0
@@ -647101,10 +647101,6 @@
 "url": "https://transcripts.cnn.com/show/sotu/date/2018-07-01/segment/01",
 "participants": [
 {
-"id": "donald-trump",
-"role": "Invité"
-},
-{
 "id": "tapper",
 "role": "Invité"
 },
@@ -647158,6 +647154,10 @@
 },
 {
 "id": "jeanine-pirro",
+"role": "Invité"
+},
+{
+"id": "donald-trump",
 "role": "Invité"
 }
 ],
@@ -668553,12 +668553,24 @@
 "url": "https://transcripts.cnn.com/show/sotu/date/2013-04-14/segment/01",
 "participants": [
 {
-"id": "mccain",
+"id": "john-kerry",
 "role": "Invité"
 },
 {
 "id": "crowley",
-"role": "Extrait"
+"role": "Invité"
+},
+{
+"id": "richard-blumenthal",
+"role": "Invité"
+},
+{
+"id": "mitch-mcconnell",
+"role": "Invité"
+},
+{
+"id": "mccain",
+"role": "Invité"
 },
 {
 "id": "joe-manchin",
@@ -668591,18 +668603,6 @@
 {
 "id": "rand-paul",
 "role": "Extrait"
-},
-{
-"id": "john-kerry",
-"role": "Invité"
-},
-{
-"id": "richard-blumenthal",
-"role": "Invité"
-},
-{
-"id": "mitch-mcconnell",
-"role": "Invité"
 }
 ],
 "predictions": 0
@@ -672857,6 +672857,38 @@
 "url": "https://transcripts.cnn.com/show/sotu/date/2012-04-01/segment/02",
 "participants": [
 {
+"id": "dana-bash",
+"role": "Extrait"
+},
+{
+"id": "mitt-romney",
+"role": "Extrait"
+},
+{
+"id": "former-sen-rick-santorum",
+"role": "Extrait"
+},
+{
+"id": "former-gov-mitt-romney",
+"role": "Extrait"
+},
+{
+"id": "former-rep-newt-gingrich",
+"role": "Extrait"
+},
+{
+"id": "former-president-george-h-w-bush",
+"role": "Extrait"
+},
+{
+"id": "bush",
+"role": "Extrait"
+},
+{
+"id": "barack-obama",
+"role": "Extrait"
+},
+{
 "id": "candy-crowley",
 "role": "Invité"
 },
@@ -672898,38 +672930,6 @@
 },
 {
 "id": "jeff-zeleny",
-"role": "Extrait"
-},
-{
-"id": "dana-bash",
-"role": "Extrait"
-},
-{
-"id": "mitt-romney",
-"role": "Extrait"
-},
-{
-"id": "former-sen-rick-santorum",
-"role": "Extrait"
-},
-{
-"id": "former-gov-mitt-romney",
-"role": "Extrait"
-},
-{
-"id": "former-rep-newt-gingrich",
-"role": "Extrait"
-},
-{
-"id": "former-president-george-h-w-bush",
-"role": "Extrait"
-},
-{
-"id": "bush",
-"role": "Extrait"
-},
-{
-"id": "barack-obama",
 "role": "Extrait"
 }
 ],
@@ -699224,7 +699224,7 @@
 "evelyne-couturier": "Évelyne Couturier"
 },
 "metadata": {
-"updated_at": "2026-12-18T17:39:40+00:00",
+"updated_at": "2026-12-18T17:44:27+00:00",
 "source_label": "Fabric · lakehouse youtube (Silver) et ref_predictometre"
 }
 }
