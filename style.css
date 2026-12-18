@@ -85,3 +85,5 @@
 .q-legend{margin:4px 0 6px}
 .q-h3{font:700 13px Manrope,system-ui;margin:22px 0 4px}
 .q-bar .track,.q-bar .fill{display:block}
+/* Navigation à 4 onglets : sur mobile, la barre passe sous le logo et défile au besoin */
+@media(max-width:650px){header{height:auto;flex-wrap:wrap;gap:8px;padding:12px 5%}.nav{width:100%;overflow-x:auto;flex-wrap:nowrap}.nav a{white-space:nowrap}}
