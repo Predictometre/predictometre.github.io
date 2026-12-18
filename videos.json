@@ -37301,6 +37301,14 @@
 "url": "https://transcripts.cnn.com/show/cnc/date/2026-10-22/segment/01",
 "participants": [
 {
+"id": "mike-rogers",
+"role": "Invité"
+},
+{
+"id": "abdul-el-sayed",
+"role": "Invité"
+},
+{
 "id": "sara-sidner",
 "role": "Animation"
 },
@@ -37318,14 +37326,6 @@
 },
 {
 "id": "j-d-vance",
-"role": "Invité"
-},
-{
-"id": "mike-rogers",
-"role": "Invité"
-},
-{
-"id": "abdul-el-sayed",
 "role": "Invité"
 },
 {
@@ -70505,6 +70505,18 @@
 "url": "https://transcripts.cnn.com/show/cnc/date/2026-08-27/segment/01",
 "participants": [
 {
+"id": "gregory-saathoff",
+"role": "Invité"
+},
+{
+"id": "kevin-reddington",
+"role": "Invité"
+},
+{
+"id": "jackie-kucinich",
+"role": "Invité"
+},
+{
 "id": "john-berman",
 "role": "Animation"
 },
@@ -70518,18 +70530,6 @@
 },
 {
 "id": "jagannath-upadhyay",
-"role": "Invité"
-},
-{
-"id": "gregory-saathoff",
-"role": "Invité"
-},
-{
-"id": "kevin-reddington",
-"role": "Invité"
-},
-{
-"id": "jackie-kucinich",
 "role": "Invité"
 },
 {
@@ -91125,10 +91125,6 @@
 "url": "https://omny.fm/shows/la-commission/nouvelles-menaces-tarifaires-ma-pr-occupation-cest-que-nos-entreprises-d-m-nagent-du-c-t-am-ricain",
 "participants": [
 {
-"id": "valerie-beaudoin",
-"role": "Animation"
-},
-{
 "id": "pierre-barriot",
 "role": "Invité"
 },
@@ -91146,6 +91142,10 @@
 },
 {
 "id": "jean-sebastien-hamal",
+"role": "Animation"
+},
+{
+"id": "valerie-beaudoin",
 "role": "Animation"
 }
 ],
@@ -135741,14 +135741,6 @@
 "url": "https://omny.fm/shows/le-quebec-maintenant/attaques-haineuses-un-attach-de-presse-de-bruno-marchand-cibl-par-des-propos-homophobes",
 "participants": [
 {
-"id": "jean-simard",
-"role": "Invité"
-},
-{
-"id": "dominique-trincan",
-"role": "Invité"
-},
-{
 "id": "cedrik-verreault",
 "role": "Invité"
 },
@@ -135759,6 +135751,14 @@
 {
 "id": "antoine-robitaille",
 "role": "Journaliste"
+},
+{
+"id": "jean-simard",
+"role": "Invité"
+},
+{
+"id": "dominique-trincan",
+"role": "Invité"
 }
 ],
 "predictions": 2
@@ -258466,18 +258466,6 @@
 "url": "https://transcripts.cnn.com/show/cnc/date/2025-08-20/segment/11",
 "participants": [
 {
-"id": "gavin-newsom-california",
-"role": "Invité"
-},
-{
-"id": "panetta",
-"role": "Invité"
-},
-{
-"id": "matt-egan",
-"role": "Journaliste"
-},
-{
 "id": "boris-sanchez",
 "role": "Animation"
 },
@@ -258503,6 +258491,18 @@
 },
 {
 "id": "steve-contorno",
+"role": "Journaliste"
+},
+{
+"id": "gavin-newsom-california",
+"role": "Invité"
+},
+{
+"id": "panetta",
+"role": "Invité"
+},
+{
+"id": "matt-egan",
 "role": "Journaliste"
 }
 ],
@@ -388254,6 +388254,10 @@
 "url": "https://transcripts.cnn.com/show/cnc/date/2024-10-17/segment/02",
 "participants": [
 {
+"id": "kate-bolduan",
+"role": "Animation"
+},
+{
 "id": "john-berman",
 "role": "Animation"
 },
@@ -388288,10 +388292,6 @@
 {
 "id": "sara-murray",
 "role": "Journaliste"
-},
-{
-"id": "kate-bolduan",
-"role": "Animation"
 },
 {
 "id": "sara-sidner",
@@ -422502,18 +422502,6 @@
 "url": "https://transcripts.cnn.com/show/cnc/date/2024-08-01/segment/08",
 "participants": [
 {
-"id": "jared-moskowitz",
-"role": "Invité"
-},
-{
-"id": "moskowitz",
-"role": "Invité"
-},
-{
-"id": "evan-perez",
-"role": "Journaliste"
-},
-{
 "id": "jake-sullivan",
 "role": "Invité"
 },
@@ -422531,6 +422519,18 @@
 },
 {
 "id": "alex-marquardt",
+"role": "Journaliste"
+},
+{
+"id": "jared-moskowitz",
+"role": "Invité"
+},
+{
+"id": "moskowitz",
+"role": "Invité"
+},
+{
+"id": "evan-perez",
 "role": "Journaliste"
 },
 {
@@ -655224,14 +655224,6 @@
 "role": "Invité"
 },
 {
-"id": "john-kerry",
-"role": "Invité"
-},
-{
-"id": "george-w-bush",
-"role": "Invité"
-},
-{
 "id": "donald-trump",
 "role": "Invité"
 },
@@ -655273,6 +655265,14 @@
 },
 {
 "id": "andre-bauer",
+"role": "Invité"
+},
+{
+"id": "john-kerry",
+"role": "Invité"
+},
+{
+"id": "george-w-bush",
 "role": "Invité"
 },
 {
@@ -698793,7 +698793,7 @@
 "evelyne-couturier": "Évelyne Couturier"
 },
 "metadata": {
-"updated_at": "2026-12-18T02:27:48+00:00",
+"updated_at": "2026-12-18T03:29:26+00:00",
 "source_label": "Fabric · lakehouse youtube (Silver) et ref_predictometre"
 }
 }
