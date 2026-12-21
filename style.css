@@ -98,3 +98,5 @@
 .extrait .ctx{color:var(--muted)}
 .extrait mark{background:#fde7b0;color:var(--ink);padding:0 2px;border-radius:3px}
 #choix{margin:0 0 20px}#choix .chip{margin:4px 2px}
+.extrait p{margin:6px 0}.extrait p.ctx{color:var(--muted)}.extrait p.main{color:var(--ink)}
+.extrait .ex-head{margin-bottom:4px}.extrait p strong{color:var(--ink);font-weight:600}.extrait p.ctx strong{color:var(--muted)}
