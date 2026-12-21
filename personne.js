@@ -81,7 +81,10 @@ function render() {
   $('countM').textContent = M.length + ' émission(s)';
   $('listM').innerHTML = M.length ? M.slice(0, shown).map(x => `<article class="ep">${head(VIDS[x.video_id] || {})}
       <div class="muted">${x.n} mention(s)${x.extraits.length < x.n ? ` · ${x.extraits.length ? 'premiers passages' : 'passages non affichés'}` : ''}</div>
-      ${x.extraits.map(e => `<blockquote class="extrait"><a class="t" href="${esc(e.url)}" target="_blank" rel="noopener">▶ ${fmtT(e.t)}</a>${e.qui ? ` <strong>${esc(e.qui)}</strong>` : ''} : <span class="ctx">${esc(e.avant)}</span> ${mark(e.texte)} <span class="ctx">${esc(e.apres)}</span>${e.forme === 'nom de famille' ? ' <small class="muted">(nom de famille seul)</small>' : ''}</blockquote>`).join('')}</article>`).join('')
+      ${x.extraits.map(e => `<blockquote class="extrait"><div class="ex-head"><a class="t" href="${esc(e.url)}" target="_blank" rel="noopener">▶ Écouter à ${fmtT(e.t)}</a>${e.forme === 'nom de famille' ? ' <small class="muted">(nom de famille seul)</small>' : ''}</div>
+        ${e.avant ? `<p class="ctx">${e.qui_avant ? `<strong>${esc(e.qui_avant)}</strong> : ` : ''}${mark(e.avant)}</p>` : ''}
+        <p class="main">${e.qui ? `<strong>${esc(e.qui)}</strong> : ` : ''}${mark(e.texte)}</p>
+        ${e.apres ? `<p class="ctx">${e.qui_apres ? `<strong>${esc(e.qui_apres)}</strong> : ` : ''}${mark(e.apres)}</p>` : ''}</blockquote>`).join('')}</article>`).join('')
     : '<p class="muted">Aucune mention dans la période.</p>';
   $('plus').hidden = M.length <= shown;
 }
