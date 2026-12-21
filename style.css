@@ -87,3 +87,14 @@
 .q-bar .track,.q-bar .fill{display:block}
 /* Navigation à 4 onglets : sur mobile, la barre passe sous le logo et défile au besoin */
 @media(max-width:650px){.metric:first-child:nth-last-child(odd){grid-column:1/-1}header{height:auto;flex-wrap:wrap;gap:8px;padding:12px 5%}.nav{width:100%;overflow-x:auto;flex-wrap:nowrap}.nav a{white-space:nowrap}}
+.person-filters .person-pick{position:relative;flex:1.6}
+.ep{border-top:1px solid var(--line);padding:16px 0}
+.ep-head{display:flex;gap:9px;align-items:center;flex-wrap:wrap;font-size:11px;color:var(--muted)}
+.ep-head .date{font-weight:700;color:var(--ink)}
+.ep-title{font-size:14px;font-weight:600;margin:7px 0 6px;line-height:1.5}
+.ep-title a{color:var(--ink);text-decoration:none}.ep-title a:hover{color:var(--teal);text-decoration:underline}
+.extrait{margin:9px 0 0;padding:10px 14px;background:var(--bg);border-left:3px solid #9fcfc6;border-radius:0 7px 7px 0;font-size:13px;line-height:1.65}
+.extrait .t{color:var(--teal);font-weight:700;text-decoration:none;margin-right:4px;white-space:nowrap}
+.extrait .ctx{color:var(--muted)}
+.extrait mark{background:#fde7b0;color:var(--ink);padding:0 2px;border-radius:3px}
+#choix{margin:0 0 20px}#choix .chip{margin:4px 2px}
