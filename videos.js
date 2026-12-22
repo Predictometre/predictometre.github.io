@@ -4,7 +4,8 @@ const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const norm = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const NO_SHOW = 'Émission non précisée';
-const DEFAULT_FROM = '2025-01-01';   // période affichée par défaut : 2025 et plus
+const MIN_DATE = '2026-01-01';       // la page ne montre que 2026 et plus (Joel, 2026-12-22)
+const DEFAULT_FROM = MIN_DATE;
 // Palette catégorielle validée (dataviz validate_palette.js, fond blanc) : une couleur fixe par média, dans l'ordre.
 const PALETTE = ['#0f9b8e', '#f47230', '#257de0', '#ee7fac', '#f2a600', '#7a4ec9', '#008a17'];
 let MEDIAS = [];
@@ -24,7 +25,7 @@ function filtered() {
   const f = $('from').value, t = $('to').value;
   return V.videos.filter(v =>
     (!m || v.media === m) && (!e || show(v) === e) && (!p || v.participants.some(x => x.id === p)) &&
-    (!f || v.date >= f) && (!t || v.date <= t) &&
+    (v.date >= (f > MIN_DATE ? f : MIN_DATE)) && (!t || v.date <= t) &&
     (!q || norm([v.titre, show(v), v.media, ...v.participants.map(x => name(x.id))].join(' ')).includes(q)));
 }
 
@@ -62,7 +63,7 @@ function render() {
   $('listCount').textContent = `${list.length} épisode(s)`;
   const sel = $('person').value;
   $('videos').innerHTML = (list.length ? '' : '<div class="empty">Aucun épisode ne correspond à ces filtres.' +
-      ($('from').value ? ' La période commence au ' + esc(fmtDate($('from').value)) + ' : videz le champ « Du » pour remonter plus loin.' : '') + '</div>') +
+      ($('from').value ? ' La période commence au ' + esc(fmtDate($('from').value)) + ' (la page commence au 1er janvier 2026).' : '') + '</div>') +
     list.slice(0, page).map(v => `<article class="video">
       <div class="video-date"><strong>${esc(fmtDate(v.date))}</strong><small>${v.duree_min} min</small></div>
       <div class="video-body">
@@ -136,6 +137,8 @@ function resetFilters() {
 
 fetch('videos.json', { cache: 'no-store' }).then(r => { if (!r.ok) throw Error(); return r.json(); }).then(d => {
   V = d;
+  V.videos = V.videos.filter(v => v.date && v.date >= MIN_DATE);
+  $('from').min = $('to').min = MIN_DATE;
   const medias = count(V.videos, v => v.media).map(([k]) => k);
   MEDIAS = medias;
   medias.forEach((m, i) => { mediaColor[m] = PALETTE[i % PALETTE.length]; $('media').add(new Option(m, m)); });
