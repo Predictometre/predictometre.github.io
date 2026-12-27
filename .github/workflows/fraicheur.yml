@@ -1,0 +1,46 @@
+# Contrôle quotidien de la mise à jour du site (2026-12-26).
+# Échoue si le site n'a pas été publié depuis plus de 26 h (etat.json), ou si aucune nouvelle donnée
+# n'est arrivée depuis 3 jours (dernier commit de data.json). En cas d'échec, GitHub envoie un courriel
+# au propriétaire du dépôt (notifications Actions). Ne dépend pas du PC qui publie le site.
+name: Contrôle de fraîcheur du site
+
+on:
+  schedule:
+    - cron: "30 16 * * *"     # 11 h 30 à Montréal (heure normale), après le rattrapage de 10 h
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  fraicheur:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 100
+          sparse-checkout: |
+            etat.json
+            data.json
+      - name: Vérifier la dernière publication
+        run: |
+          maintenant=$(date +%s)
+          if [ -f etat.json ]; then
+            publie=$(python3 -c "import json,datetime;print(int(datetime.datetime.fromisoformat(json.load(open('etat.json'))['publie']).timestamp()))")
+          else
+            publie=$(git log -1 --format=%ct -- data.json)
+          fi
+          donnees=$(git log -1 --format=%ct -- data.json)
+          h_pub=$(( (maintenant - publie) / 3600 ))
+          h_don=$(( (maintenant - donnees) / 3600 ))
+          echo "Dernière publication : il y a ${h_pub} h ; dernières nouvelles données : il y a ${h_don} h"
+          erreur=0
+          if [ $h_pub -gt 26 ]; then
+            echo "::error::Le site n'a pas été publié depuis ${h_pub} h : PC éteint, fenêtre Fabric ou publication en échec."
+            erreur=1
+          fi
+          if [ $h_don -gt 72 ]; then
+            echo "::error::Aucune nouvelle donnée depuis ${h_don} h : la chaîne (balados, codage, relecture) semble arrêtée."
+            erreur=1
+          fi
+          exit $erreur
