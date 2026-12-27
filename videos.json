@@ -19600,26 +19600,6 @@
 "url": "https://transcripts.cnn.com/show/cnc/date/2026-12-09/segment/04",
 "participants": [
 {
-"id": "daniel",
-"role": "Invité"
-},
-{
-"id": "finlayson",
-"role": "Invité"
-},
-{
-"id": "muntean",
-"role": "Invité"
-},
-{
-"id": "kandy-bernskoetter",
-"role": "Invité"
-},
-{
-"id": "anne-suh",
-"role": "Invité"
-},
-{
 "id": "sara-sidner",
 "role": "Animation"
 },
@@ -19645,6 +19625,26 @@
 },
 {
 "id": "stephen-moore",
+"role": "Invité"
+},
+{
+"id": "daniel",
+"role": "Invité"
+},
+{
+"id": "finlayson",
+"role": "Invité"
+},
+{
+"id": "muntean",
+"role": "Invité"
+},
+{
+"id": "kandy-bernskoetter",
+"role": "Invité"
+},
+{
+"id": "anne-suh",
 "role": "Invité"
 }
 ],
@@ -31339,6 +31339,14 @@
 "url": "https://omny.fm/shows/signe-levesque/une-poutine-qu-b-coise-senvole-vers-la-station-spatiale-internationale",
 "participants": [
 {
+"id": "jean-francois-archambault",
+"role": "Invité"
+},
+{
+"id": "denis-levesque",
+"role": "Animation"
+},
+{
 "id": "yves-lowe",
 "role": "Invité"
 },
@@ -31349,14 +31357,6 @@
 {
 "id": "denise-robert",
 "role": "Invité"
-},
-{
-"id": "jean-francois-archambault",
-"role": "Invité"
-},
-{
-"id": "denis-levesque",
-"role": "Animation"
 }
 ],
 "predictions": 1
@@ -36070,16 +36070,16 @@
 "url": "https://radiox.com/podcast/roger-ferland-la-sq-mit-dehors-par-le-pq-et-grand-manque-denqueteurs-au-spvq/?episode_id=2704144",
 "participants": [
 {
-"id": "jordan-boivin",
-"role": "Panelliste"
-},
-{
 "id": "dany-houle",
 "role": "Animation"
 },
 {
 "id": "roger-ferland",
 "role": "Invité"
+},
+{
+"id": "jordan-boivin",
+"role": "Panelliste"
 }
 ],
 "predictions": 0
@@ -62728,14 +62728,6 @@
 "url": "https://radiox.com/podcast/louis-deschenes-duhaime-et-les-vaccins-un-journaliste-fait-encore-du-zele/?episode_id=2667387",
 "participants": [
 {
-"id": "louis-deschenes",
-"role": "Journaliste"
-},
-{
-"id": "patricia-vincent",
-"role": "Animation"
-},
-{
 "id": "eric-duhaime",
 "role": "Invité"
 },
@@ -62748,8 +62740,16 @@
 "role": "Chroniqueur"
 },
 {
+"id": "patricia-vincent",
+"role": "Animation"
+},
+{
 "id": "jc-ouellet",
 "role": "Animation"
+},
+{
+"id": "louis-deschenes",
+"role": "Journaliste"
 }
 ],
 "predictions": 1
@@ -84948,20 +84948,20 @@
 "url": "https://omny.fm/shows/bouchard-en-parle/18-septembre-2026-2e-heure-lehouillier-vire-sa-veste-et-appuie-duhaime",
 "participants": [
 {
-"id": "sylvain-bouchard",
-"role": "Animation"
-},
-{
-"id": "philippe-couture",
-"role": "Animation"
-},
-{
 "id": "zachary-allard",
 "role": "Invité"
 },
 {
 "id": "antoine-tardy",
 "role": "Invité"
+},
+{
+"id": "sylvain-bouchard",
+"role": "Animation"
+},
+{
+"id": "philippe-couture",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -92285,22 +92285,6 @@
 "url": "https://transcripts.cnn.com/show/cnc/date/2026-09-08/segment/05",
 "participants": [
 {
-"id": "kate-bolduan",
-"role": "Animation"
-},
-{
-"id": "zeleny",
-"role": "Invité"
-},
-{
-"id": "sara-sidner",
-"role": "Animation"
-},
-{
-"id": "john-berman",
-"role": "Animation"
-},
-{
 "id": "caldwell",
 "role": "Invité"
 },
@@ -92327,6 +92311,22 @@
 {
 "id": "harry-enten",
 "role": "Panelliste"
+},
+{
+"id": "kate-bolduan",
+"role": "Animation"
+},
+{
+"id": "zeleny",
+"role": "Invité"
+},
+{
+"id": "sara-sidner",
+"role": "Animation"
+},
+{
+"id": "john-berman",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -104971,16 +104971,16 @@
 "url": "https://omny.fm/shows/bouchard-en-parle/19-ao-t-2026-2e-heure-locataires-et-propri-taires-paient-les-surco-ts-de-la-r-glementation-en-construction",
 "participants": [
 {
-"id": "isabelle-melancon",
-"role": "Invité"
-},
-{
 "id": "philippe-couture",
 "role": "Panelliste"
 },
 {
 "id": "sylvain-bouchard",
 "role": "Animation"
+},
+{
+"id": "isabelle-melancon",
+"role": "Invité"
 }
 ],
 "predictions": 7
@@ -176884,12 +176884,12 @@
 "url": "https://www.youtube.com/watch?v=9AM8A02ugGo",
 "participants": [
 {
-"id": "catherine-gauthier",
-"role": "Animation"
-},
-{
 "id": "justin-massie",
 "role": "Invité"
+},
+{
+"id": "catherine-gauthier",
+"role": "Animation"
 }
 ],
 "predictions": 0
@@ -183031,6 +183031,30 @@
 "url": "https://transcripts.cnn.com/show/sotu/date/2026-04-19/segment/01",
 "participants": [
 {
+"id": "donald-trump",
+"role": "Invité"
+},
+{
+"id": "tapper",
+"role": "Invité"
+},
+{
+"id": "barack-obama",
+"role": "Invité"
+},
+{
+"id": "chris-wright",
+"role": "Invité"
+},
+{
+"id": "elise-stefanik",
+"role": "Invité"
+},
+{
+"id": "stefanik",
+"role": "Invité"
+},
+{
 "id": "ami-bera",
 "role": "Invité"
 },
@@ -183083,10 +183107,6 @@
 "role": "Extrait"
 },
 {
-"id": "tapper",
-"role": "Extrait"
-},
-{
 "id": "peter-welch",
 "role": "Extrait"
 },
@@ -183101,26 +183121,6 @@
 {
 "id": "justin-olson",
 "role": "Extrait"
-},
-{
-"id": "donald-trump",
-"role": "Invité"
-},
-{
-"id": "barack-obama",
-"role": "Invité"
-},
-{
-"id": "chris-wright",
-"role": "Invité"
-},
-{
-"id": "elise-stefanik",
-"role": "Invité"
-},
-{
-"id": "stefanik",
-"role": "Invité"
 }
 ],
 "predictions": 5
@@ -209103,15 +209103,15 @@
 "url": "https://omny.fm/shows/le-quebec-maintenant/une-jeune-m-re-mexicaine-risque-l-expulsion",
 "participants": [
 {
+"id": "dino-boumbarou",
+"role": "Invité"
+},
+{
 "id": "marie-odile-marcotte",
 "role": "Invité"
 },
 {
 "id": "nicolas-prevost",
-"role": "Invité"
-},
-{
-"id": "dino-boumbarou",
 "role": "Invité"
 }
 ],
@@ -221577,24 +221577,24 @@
 "url": "https://www.youtube.com/watch?v=0jtVwJinA08",
 "participants": [
 {
-"id": "marie-josee-turcotte",
-"role": "Journaliste"
-},
-{
-"id": "liza-frulla",
-"role": "Invité"
-},
-{
-"id": "anne-marie-dussault",
-"role": "Animation"
-},
-{
 "id": "marc-laurendeau",
 "role": "Invité"
 },
 {
 "id": "pierre-gince",
 "role": "Invité"
+},
+{
+"id": "liza-frulla",
+"role": "Invité"
+},
+{
+"id": "marie-josee-turcotte",
+"role": "Invité"
+},
+{
+"id": "anne-marie-dussault",
+"role": "Animation"
 }
 ],
 "predictions": 1
@@ -242073,8 +242073,8 @@
 "url": "https://www.youtube.com/watch?v=sRDgQ2qfGBE",
 "participants": [
 {
-"id": "donald-trump",
-"role": "Extrait"
+"id": "frederick-gagnon",
+"role": "Panelliste"
 },
 {
 "id": "frederikke-ingemann",
@@ -242083,6 +242083,10 @@
 {
 "id": "jonathan-paquin",
 "role": "Panelliste"
+},
+{
+"id": "donald-trump",
+"role": "Extrait"
 },
 {
 "id": "martine-hebert",
@@ -242094,10 +242098,6 @@
 },
 {
 "id": "yann-breault",
-"role": "Panelliste"
-},
-{
-"id": "frederick-gagnon",
 "role": "Panelliste"
 }
 ],
@@ -243263,20 +243263,20 @@
 "url": "https://www.youtube.com/watch?v=iI2FHKSWNkw",
 "participants": [
 {
-"id": "donald-trump",
-"role": "Extrait"
-},
-{
 "id": "josee-legault",
 "role": "Panelliste"
 },
 {
-"id": "patrice-roy",
-"role": "Animation"
+"id": "emilie-nicolas",
+"role": "Journaliste"
 },
 {
-"id": "emilie-nicolas",
-"role": "Panelliste"
+"id": "donald-trump",
+"role": "Extrait"
+},
+{
+"id": "patrice-roy",
+"role": "Animation"
 },
 {
 "id": "christian-dufour",
@@ -243851,16 +243851,16 @@
 "url": "https://www.youtube.com/watch?v=GYiWjl56854",
 "participants": [
 {
+"id": "nicole-bacharan",
+"role": "Invité"
+},
+{
 "id": "valerie-beaudoin",
 "role": "Invité"
 },
 {
 "id": "azeb-wolde-giorghis",
 "role": "Journaliste"
-},
-{
-"id": "nicole-bacharan",
-"role": "Invité"
 },
 {
 "id": "julien-cavanagh",
@@ -243951,12 +243951,20 @@
 "url": "https://www.youtube.com/watch?v=vGbME_vM_2o",
 "participants": [
 {
-"id": "thierry-breton",
-"role": "Extrait"
+"id": "anne-marie-dussault",
+"role": "Animation"
 },
 {
 "id": "frederic-merand",
 "role": "Invité"
+},
+{
+"id": "louise-blais",
+"role": "Invité"
+},
+{
+"id": "thierry-breton",
+"role": "Extrait"
 },
 {
 "id": "frederic-lasserre",
@@ -243965,14 +243973,6 @@
 {
 "id": "thomas-juneau",
 "role": "Invité"
-},
-{
-"id": "louise-blais",
-"role": "Invité"
-},
-{
-"id": "anne-marie-dussault",
-"role": "Animation"
 }
 ],
 "predictions": 4
@@ -244795,24 +244795,24 @@
 "url": "https://www.youtube.com/watch?v=GWsNNXxRtkU",
 "participants": [
 {
-"id": "antonine-yaccarini",
-"role": "Panelliste"
+"id": "gerald-fillion",
+"role": "Animation"
 },
 {
 "id": "maika-sondarjee",
 "role": "Panelliste"
 },
 {
-"id": "mark-carney",
-"role": "Extrait"
-},
-{
 "id": "alain-rayes",
 "role": "Panelliste"
 },
 {
-"id": "gerald-fillion",
-"role": "Animation"
+"id": "antonine-yaccarini",
+"role": "Panelliste"
+},
+{
+"id": "mark-carney",
+"role": "Extrait"
 }
 ],
 "predictions": 0
@@ -246682,20 +246682,20 @@
 "url": "https://www.youtube.com/watch?v=xF7WNtP4XXc",
 "participants": [
 {
-"id": "emilie-nicolas",
-"role": "Panelliste"
-},
-{
 "id": "paul-journet",
 "role": "Panelliste"
 },
 {
-"id": "michel-david",
+"id": "emilie-nicolas",
 "role": "Panelliste"
 },
 {
 "id": "patrice-roy",
 "role": "Animation"
+},
+{
+"id": "michel-david",
+"role": "Panelliste"
 },
 {
 "id": "christian-dufour",
@@ -423923,6 +423923,26 @@
 "url": "https://transcripts.cnn.com/show/cnc/date/2024-12-03/segment/02",
 "participants": [
 {
+"id": "kate-bolduan",
+"role": "Animation"
+},
+{
+"id": "arlette-saenz",
+"role": "Journaliste"
+},
+{
+"id": "tim-kaine",
+"role": "Invité"
+},
+{
+"id": "michael-bennet",
+"role": "Invité"
+},
+{
+"id": "reporter",
+"role": "Invité"
+},
+{
 "id": "brad-warner",
 "role": "Invité"
 },
@@ -423960,26 +423980,6 @@
 },
 {
 "id": "jamie-lee-komoroski",
-"role": "Invité"
-},
-{
-"id": "kate-bolduan",
-"role": "Animation"
-},
-{
-"id": "arlette-saenz",
-"role": "Journaliste"
-},
-{
-"id": "tim-kaine",
-"role": "Invité"
-},
-{
-"id": "michael-bennet",
-"role": "Invité"
-},
-{
-"id": "reporter",
 "role": "Invité"
 }
 ],
@@ -519779,6 +519779,10 @@
 "url": "https://transcripts.cnn.com/show/cnc/date/2024-04-16/segment/04",
 "participants": [
 {
+"id": "mitch-landrieu",
+"role": "Invité"
+},
+{
 "id": "kate-bolduan",
 "role": "Animation"
 },
@@ -519812,10 +519816,6 @@
 },
 {
 "id": "mowers",
-"role": "Invité"
-},
-{
-"id": "mitch-landrieu",
 "role": "Invité"
 },
 {
@@ -660687,6 +660687,18 @@
 "url": "https://transcripts.cnn.com/show/cnc/date/2023-05-25/segment/02",
 "participants": [
 {
+"id": "rahel-solomon",
+"role": "Animation"
+},
+{
+"id": "john-berman",
+"role": "Animation"
+},
+{
+"id": "natasha-bertrand",
+"role": "Journaliste"
+},
+{
 "id": "kate-bolduan",
 "role": "Animation"
 },
@@ -660700,18 +660712,6 @@
 },
 {
 "id": "lisa-france",
-"role": "Journaliste"
-},
-{
-"id": "rahel-solomon",
-"role": "Animation"
-},
-{
-"id": "john-berman",
-"role": "Animation"
-},
-{
-"id": "natasha-bertrand",
 "role": "Journaliste"
 }
 ],
@@ -754415,7 +754415,7 @@
 "ezechiel-dragomir-mia": "Ézéchiel Dragomir-Mia"
 },
 "metadata": {
-"updated_at": "2026-12-27T11:22:03+00:00",
+"updated_at": "2026-12-27T11:36:06+00:00",
 "source_label": "Fabric · lakehouse youtube (Silver) et ref_predictometre"
 }
 }
