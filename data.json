@@ -27582,7 +27582,7 @@
 {
 "prediction_id": "PRED-10107",
 "source_id": "SRC-rss_fb34cecf4619",
-"intervenant_id": "frank-le-dedomiseur",
+"intervenant_id": "frank-fournier",
 "media_id": "bastion",
 "date_prediction": "2026-08-25",
 "prediction_originale": "Ben, c'est minimum 25. Ils peuvent pas perdre les sièges de l'île de Montréal, c'est impossible.",
@@ -27600,7 +27600,7 @@
 "probabilite_annoncee": "",
 "statut_suivi": "À qualifier",
 "statut_publication": "Brouillon",
-"note_contexte": "Proposition IA, dite en ondes par Frank le dédômiseur · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://traffic.megaphone.fm/APO3201692294.mp3#t=1647",
+"note_contexte": "Proposition IA, dite en ondes par Frank Fournier · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://traffic.megaphone.fm/APO3201692294.mp3#t=1647",
 "attribution_verifiee": "Non",
 "type_prediction": "Quantitative",
 "date_debut_fenetre": "2026-08-25",
@@ -27611,7 +27611,7 @@
 {
 "prediction_id": "PRED-10108",
 "source_id": "SRC-rss_fb34cecf4619",
-"intervenant_id": "frank-le-dedomiseur",
+"intervenant_id": "frank-fournier",
 "media_id": "bastion",
 "date_prediction": "2026-08-25",
 "prediction_originale": "Ça veut dire qu'automatiquement, le PQ n'a pas de majorité.",
@@ -27629,7 +27629,7 @@
 "probabilite_annoncee": "",
 "statut_suivi": "À qualifier",
 "statut_publication": "Brouillon",
-"note_contexte": "Proposition IA, dite en ondes par Frank le dédômiseur · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://traffic.megaphone.fm/APO3201692294.mp3#t=1688",
+"note_contexte": "Proposition IA, dite en ondes par Frank Fournier · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://traffic.megaphone.fm/APO3201692294.mp3#t=1688",
 "attribution_verifiee": "Non",
 "type_prediction": "Binaire",
 "date_debut_fenetre": "2026-08-25",
@@ -27640,7 +27640,7 @@
 {
 "prediction_id": "PRED-10109",
 "source_id": "SRC-rss_fb34cecf4619",
-"intervenant_id": "frank-le-dedomiseur",
+"intervenant_id": "frank-fournier",
 "media_id": "bastion",
 "date_prediction": "2026-08-25",
 "prediction_originale": "C'est parce qu'eux autres, s'ils font pas mieux que la dernière fois, c'est sûr que le chef, il durera pas longtemps.",
@@ -27658,7 +27658,7 @@
 "probabilite_annoncee": "",
 "statut_suivi": "À qualifier",
 "statut_publication": "Brouillon",
-"note_contexte": "Proposition IA, dite en ondes par Frank le dédômiseur · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://traffic.megaphone.fm/APO3201692294.mp3#t=1868",
+"note_contexte": "Proposition IA, dite en ondes par Frank Fournier · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://traffic.megaphone.fm/APO3201692294.mp3#t=1868",
 "attribution_verifiee": "Non",
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
@@ -28713,7 +28713,7 @@
 {
 "prediction_id": "PRED-10142",
 "source_id": "SRC-rss_b7a86b078dcc",
-"intervenant_id": "frank-le-dedomiseur",
+"intervenant_id": "frank-fournier",
 "media_id": "bastion",
 "date_prediction": "2026-09-15",
 "prediction_originale": "ça se confirme de plus en plus pour un gouvernement minoritaire, à moins que...",
@@ -28731,7 +28731,7 @@
 "probabilite_annoncee": "",
 "statut_suivi": "Évaluée",
 "statut_publication": "Brouillon",
-"note_contexte": "Proposition IA, dite en ondes par Frank le dédômiseur · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://traffic.megaphone.fm/APO7029143986.mp3#t=1050",
+"note_contexte": "Proposition IA, dite en ondes par Frank Fournier · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://traffic.megaphone.fm/APO7029143986.mp3#t=1050",
 "attribution_verifiee": "Non",
 "type_prediction": "Binaire",
 "date_debut_fenetre": "2026-09-15",
@@ -28742,7 +28742,7 @@
 {
 "prediction_id": "PRED-10143",
 "source_id": "SRC-rss_b7a86b078dcc",
-"intervenant_id": "frank-le-dedomiseur",
+"intervenant_id": "frank-fournier",
 "media_id": "bastion",
 "date_prediction": "2026-09-15",
 "prediction_originale": "mettons que tu es le PLQ et la CAQ, puis nous, on se met ensemble, on voudrait former le prochain gouvernement, mais il n'y a aucune chance que ça arrive.",
@@ -28760,7 +28760,7 @@
 "probabilite_annoncee": "",
 "statut_suivi": "À qualifier",
 "statut_publication": "Brouillon",
-"note_contexte": "Proposition IA, dite en ondes par Frank le dédômiseur · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://traffic.megaphone.fm/APO7029143986.mp3#t=1164",
+"note_contexte": "Proposition IA, dite en ondes par Frank Fournier · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://traffic.megaphone.fm/APO7029143986.mp3#t=1164",
 "attribution_verifiee": "Non",
 "type_prediction": "Binaire",
 "date_debut_fenetre": "2026-09-15",
@@ -201263,7 +201263,7 @@
 {
 "prediction_id": "PRED-7224",
 "source_id": "SRC-rss_1ee42e6c63a5",
-"intervenant_id": "richard-cochain",
+"intervenant_id": "richard-courchene",
 "media_id": "fm93-bouchard",
 "date_prediction": "2026-09-04",
 "prediction_originale": "On sera un million en 2040.",
@@ -201281,7 +201281,7 @@
 "probabilite_annoncee": "",
 "statut_suivi": "À qualifier",
 "statut_publication": "Brouillon",
-"note_contexte": "Proposition IA, dite en ondes par Richard Cochain · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://traffic.omny.fm/d/clips/71f91b22-0f54-48f2-9bd7-aa5c001f5faa/0f9149e5-8bd0-43be-a167-b18c01217323/2b4e8c4a-6e54-47ae-92b9-b4bb0185d145/audio.mp3#t=153",
+"note_contexte": "Proposition IA, dite en ondes par Richard Courchêne · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://traffic.omny.fm/d/clips/71f91b22-0f54-48f2-9bd7-aa5c001f5faa/0f9149e5-8bd0-43be-a167-b18c01217323/2b4e8c4a-6e54-47ae-92b9-b4bb0185d145/audio.mp3#t=153",
 "attribution_verifiee": "Non",
 "type_prediction": "Quantitative",
 "date_debut_fenetre": "",
@@ -201292,7 +201292,7 @@
 {
 "prediction_id": "PRED-7225",
 "source_id": "SRC-rss_1ee42e6c63a5",
-"intervenant_id": "richard-cochain",
+"intervenant_id": "richard-courchene",
 "media_id": "fm93-bouchard",
 "date_prediction": "2026-09-04",
 "prediction_originale": "prédire, et je me rallie et Johan se rallie, un gouvernement caquiste minoritaire.",
@@ -201310,7 +201310,7 @@
 "probabilite_annoncee": "",
 "statut_suivi": "À qualifier",
 "statut_publication": "Brouillon",
-"note_contexte": "Proposition IA, dite en ondes par Richard Cochain · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://traffic.omny.fm/d/clips/71f91b22-0f54-48f2-9bd7-aa5c001f5faa/0f9149e5-8bd0-43be-a167-b18c01217323/2b4e8c4a-6e54-47ae-92b9-b4bb0185d145/audio.mp3#t=1793",
+"note_contexte": "Proposition IA, dite en ondes par Richard Courchêne · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://traffic.omny.fm/d/clips/71f91b22-0f54-48f2-9bd7-aa5c001f5faa/0f9149e5-8bd0-43be-a167-b18c01217323/2b4e8c4a-6e54-47ae-92b9-b4bb0185d145/audio.mp3#t=1793",
 "attribution_verifiee": "Non",
 "type_prediction": "Qualitative",
 "date_debut_fenetre": "",
@@ -209029,7 +209029,7 @@
 "type_prediction": "Quantitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-25",
+"date_modification": "2026-12-31",
 "verification": "À vérifier"
 },
 {
@@ -233047,7 +233047,7 @@
 {
 "prediction_id": "PRED-8362",
 "source_id": "SRC-rss_b57ea163f32d",
-"intervenant_id": "richard-cochain",
+"intervenant_id": "richard-courchene",
 "media_id": "fm93-bouchard",
 "date_prediction": "2026-08-14",
 "prediction_originale": "Il va y avoir des Dunkin' qui vont ouvrir début 2027.",
@@ -233065,12 +233065,12 @@
 "probabilite_annoncee": "",
 "statut_suivi": "À qualifier",
 "statut_publication": "Brouillon",
-"note_contexte": "Proposition IA, dite en ondes par Richard Cochain · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://traffic.omny.fm/d/clips/71f91b22-0f54-48f2-9bd7-aa5c001f5faa/0f9149e5-8bd0-43be-a167-b18c01217323/7571bd98-c8f0-4705-9c24-b4a6014f1ee0/audio.mp3#t=951",
+"note_contexte": "Proposition IA, dite en ondes par Richard Courchêne · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://traffic.omny.fm/d/clips/71f91b22-0f54-48f2-9bd7-aa5c001f5faa/0f9149e5-8bd0-43be-a167-b18c01217323/7571bd98-c8f0-4705-9c24-b4a6014f1ee0/audio.mp3#t=951",
 "attribution_verifiee": "Non",
 "type_prediction": "Binaire",
 "date_debut_fenetre": "2027-01-01",
 "date_fin_fenetre": "2027-03-31",
-"date_modification": "2026-12-27",
+"date_modification": "2026-12-31",
 "verification": "Vérifiée"
 },
 {
@@ -240877,7 +240877,7 @@
 {
 "prediction_id": "PRED-8641",
 "source_id": "SRC-rss_d006bedb7f03",
-"intervenant_id": "richard-cochain",
+"intervenant_id": "richard-courchene",
 "media_id": "fm93-bouchard",
 "date_prediction": "2026-04-10",
 "prediction_originale": "Et je vous annonce en primeur une nouvelle bannière à Québec qui va s'appeler Locali.",
@@ -240895,7 +240895,7 @@
 "probabilite_annoncee": "",
 "statut_suivi": "À qualifier",
 "statut_publication": "Brouillon",
-"note_contexte": "Proposition IA, dite en ondes par Richard Cochain · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://traffic.omny.fm/d/clips/71f91b22-0f54-48f2-9bd7-aa5c001f5faa/0f9149e5-8bd0-43be-a167-b18c01217323/8ea5d6ec-6006-4c7c-b792-b428012cb713/audio.mp3#t=610",
+"note_contexte": "Proposition IA, dite en ondes par Richard Courchêne · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://traffic.omny.fm/d/clips/71f91b22-0f54-48f2-9bd7-aa5c001f5faa/0f9149e5-8bd0-43be-a167-b18c01217323/8ea5d6ec-6006-4c7c-b792-b428012cb713/audio.mp3#t=610",
 "attribution_verifiee": "Non",
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
@@ -435276,16 +435276,6 @@
 "actif": "Oui"
 },
 {
-"intervenant_id": "frank-le-dedomiseur",
-"nom_public": "Frank le dédômiseur",
-"type_intervenant": "Commentateur",
-"fonction": "",
-"organisation": "",
-"pays": "",
-"notes": "",
-"actif": "Oui"
-},
-{
 "intervenant_id": "frank-luntz",
 "nom_public": "Frank Luntz",
 "type_intervenant": "Commentateur",
@@ -444396,16 +444386,6 @@
 "actif": "Oui"
 },
 {
-"intervenant_id": "richard-cochain",
-"nom_public": "Richard Cochain",
-"type_intervenant": "Commentateur",
-"fonction": "",
-"organisation": "",
-"pays": "",
-"notes": "",
-"actif": "Oui"
-},
-{
 "intervenant_id": "richard-courchene",
 "nom_public": "Richard Courchêne",
 "type_intervenant": "Journaliste",
@@ -448445,7 +448425,7 @@
 }
 ],
 "metadata": {
-"updated_at": "2026-12-31T23:23:35+00:00",
+"updated_at": "2026-12-31T23:47:19+00:00",
 "source_label": "Fabric · ref_predictometre",
 "filtre": "validées + à vérifier"
 }
