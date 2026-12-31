@@ -17100,14 +17100,14 @@
 "seuil_prevu": "10800",
 "unite": "",
 "probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
+"statut_suivi": "Évaluée",
 "statut_publication": "Brouillon",
 "note_contexte": "Proposition IA, dite en ondes par Gino Chouinard · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://traffic.omny.fm/d/clips/71f91b22-0f54-48f2-9bd7-aa5c001f5faa/c74dd148-fd2d-4318-81a1-b1c3014e9b8b/ec9b097a-3d56-4e84-ac38-b4ab0172c275/audio.mp3#t=391",
 "attribution_verifiee": "Non",
 "type_prediction": "Quantitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-16",
+"date_modification": "2026-12-31",
 "verification": "Vérifiée"
 },
 {
@@ -29164,15 +29164,15 @@
 "seuil_prevu": "",
 "unite": "",
 "probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
+"statut_suivi": "Évaluée",
 "statut_publication": "Brouillon",
 "note_contexte": "Proposition IA, dite en ondes par Harry Enten · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://transcripts.cnn.com/show/cnc/date/2026-01-13/segment/06#t=616",
 "attribution_verifiee": "Non",
 "type_prediction": "Binaire",
 "date_debut_fenetre": "2026-01-13",
 "date_fin_fenetre": "2026-11-03",
-"date_modification": "2026-12-18",
-"verification": "À vérifier"
+"date_modification": "2026-12-31",
+"verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-1179",
@@ -41808,14 +41808,14 @@
 "seuil_prevu": "",
 "unite": "",
 "probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
+"statut_suivi": "Évaluée",
 "statut_publication": "Brouillon",
 "note_contexte": "Proposition IA, dite en ondes par Chris Wright · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://transcripts.cnn.com/show/cnc/date/2026-03-12/segment/02#t=1814",
 "attribution_verifiee": "Non",
 "type_prediction": "Binaire",
 "date_debut_fenetre": "2026-03-12",
 "date_fin_fenetre": "2026-12-31",
-"date_modification": "2026-12-19",
+"date_modification": "2026-12-31",
 "verification": "Vérifiée"
 },
 {
@@ -52538,14 +52538,14 @@
 "seuil_prevu": "3",
 "unite": "$ US le gallon",
 "probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
+"statut_suivi": "Évaluée",
 "statut_publication": "Brouillon",
 "note_contexte": "Proposition IA, dite en ondes par Tom Kloza · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://transcripts.cnn.com/show/cnc/date/2026-04-10/segment/06#t=262",
 "attribution_verifiee": "Non",
 "type_prediction": "Quantitative",
 "date_debut_fenetre": "2026-07-01",
 "date_fin_fenetre": "2026-12-31",
-"date_modification": "2026-12-19",
+"date_modification": "2026-12-31",
 "verification": "Vérifiée"
 },
 {
@@ -57207,14 +57207,14 @@
 "seuil_prevu": "2",
 "unite": "baisses",
 "probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
+"statut_suivi": "Évaluée",
 "statut_publication": "Brouillon",
 "note_contexte": "Proposition IA, dite en ondes par Henrietta Treyz · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://transcripts.cnn.com/show/cnc/date/2026-04-24/segment/12#t=546",
 "attribution_verifiee": "Non",
 "type_prediction": "Quantitative",
 "date_debut_fenetre": "2026-04-24",
 "date_fin_fenetre": "2026-12-31",
-"date_modification": "2026-12-19",
+"date_modification": "2026-12-31",
 "verification": "Vérifiée"
 },
 {
@@ -64747,14 +64747,14 @@
 "seuil_prevu": "",
 "unite": "",
 "probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
+"statut_suivi": "Évaluée",
 "statut_publication": "Brouillon",
 "note_contexte": "Proposition IA, dite en ondes par Donald Trump · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://transcripts.cnn.com/show/cnc/date/2026-05-12/segment/09#t=198",
 "attribution_verifiee": "Non",
 "type_prediction": "Binaire",
 "date_debut_fenetre": "2026-05-12",
 "date_fin_fenetre": "2026-12-31",
-"date_modification": "2026-12-20",
+"date_modification": "2026-12-31",
 "verification": "Vérifiée"
 },
 {
@@ -84061,14 +84061,14 @@
 "seuil_prevu": "",
 "unite": "décès",
 "probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
+"statut_suivi": "Évaluée",
 "statut_publication": "Brouillon",
 "note_contexte": "Proposition IA, dite en ondes par Sandweg · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://transcripts.cnn.com/show/cnc/date/2026-06-02/segment/11#t=500",
 "attribution_verifiee": "Non",
 "type_prediction": "Binaire",
 "date_debut_fenetre": "2026-06-02",
 "date_fin_fenetre": "2026-12-31",
-"date_modification": "2026-12-20",
+"date_modification": "2026-12-31",
 "verification": "Vérifiée"
 },
 {
@@ -86439,14 +86439,14 @@
 "seuil_prevu": "",
 "unite": "",
 "probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
+"statut_suivi": "Évaluée",
 "statut_publication": "Brouillon",
 "note_contexte": "Proposition IA, dite en ondes par Offit · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://transcripts.cnn.com/show/cnc/date/2026-07-24/segment/09#t=154",
 "attribution_verifiee": "Non",
 "type_prediction": "Binaire",
 "date_debut_fenetre": "2026-11-01",
 "date_fin_fenetre": "2026-12-31",
-"date_modification": "2026-12-20",
+"date_modification": "2026-12-31",
 "verification": "Vérifiée"
 },
 {
@@ -92993,14 +92993,14 @@
 "seuil_prevu": "",
 "unite": "",
 "probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
+"statut_suivi": "Évaluée",
 "statut_publication": "Brouillon",
 "note_contexte": "Proposition IA, dite en ondes par Lisa Bonner · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://transcripts.cnn.com/show/cnc/date/2026-08-14/segment/12#t=331",
 "attribution_verifiee": "Non",
 "type_prediction": "Binaire",
 "date_debut_fenetre": "2026-08-14",
 "date_fin_fenetre": "2026-12-31",
-"date_modification": "2026-12-21",
+"date_modification": "2026-12-31",
 "verification": "Vérifiée"
 },
 {
@@ -98967,14 +98967,14 @@
 "seuil_prevu": "",
 "unite": "",
 "probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
+"statut_suivi": "Évaluée",
 "statut_publication": "Brouillon",
 "note_contexte": "Proposition IA, dite en ondes par Kash Patel · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://transcripts.cnn.com/show/cnc/date/2026-09-15/segment/06#t=10",
 "attribution_verifiee": "Non",
 "type_prediction": "Binaire",
 "date_debut_fenetre": "2026-09-15",
 "date_fin_fenetre": "2026-12-31",
-"date_modification": "2026-12-22",
+"date_modification": "2026-12-31",
 "verification": "Vérifiée"
 },
 {
@@ -105608,14 +105608,14 @@
 "seuil_prevu": "",
 "unite": "",
 "probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
+"statut_suivi": "Évaluée",
 "statut_publication": "Brouillon",
 "note_contexte": "Proposition IA, dite en ondes par Stevenson · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://transcripts.cnn.com/show/cnc/date/2026-10-09/segment/08#t=1066",
 "attribution_verifiee": "Non",
 "type_prediction": "Binaire",
 "date_debut_fenetre": "2026-12-01",
 "date_fin_fenetre": "2026-12-31",
-"date_modification": "2026-12-21",
+"date_modification": "2026-12-31",
 "verification": "Vérifiée"
 },
 {
@@ -109958,14 +109958,14 @@
 "seuil_prevu": "",
 "unite": "",
 "probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
+"statut_suivi": "Évaluée",
 "statut_publication": "Brouillon",
 "note_contexte": "Proposition IA, dite en ondes par Harry Enten · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://transcripts.cnn.com/show/cnc/date/2026-09-17/segment/06#t=670",
 "attribution_verifiee": "Non",
 "type_prediction": "Binaire",
 "date_debut_fenetre": "2026-12-01",
 "date_fin_fenetre": "2026-12-31",
-"date_modification": "2026-12-21",
+"date_modification": "2026-12-31",
 "verification": "Vérifiée"
 },
 {
@@ -115990,14 +115990,14 @@
 "seuil_prevu": "",
 "unite": "",
 "probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
+"statut_suivi": "Évaluée",
 "statut_publication": "Brouillon",
 "note_contexte": "Proposition IA, dite en ondes par Jamal Simmons · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://transcripts.cnn.com/show/cnc/date/2026-11-11/segment/02#t=988",
 "attribution_verifiee": "Non",
 "type_prediction": "Binaire",
 "date_debut_fenetre": "2026-11-11",
 "date_fin_fenetre": "2026-12-31",
-"date_modification": "2026-12-22",
+"date_modification": "2026-12-31",
 "verification": "Vérifiée"
 },
 {
@@ -137189,14 +137189,14 @@
 "seuil_prevu": "",
 "unite": "",
 "probabilite_annoncee": "",
-"statut_suivi": "À qualifier",
+"statut_suivi": "Évaluée",
 "statut_publication": "Brouillon",
 "note_contexte": "Proposition IA, dite en ondes par Benoit Charette · Attribution de la citation par reconnaissance automatique du locuteur, non vérifiée. Passage : https://traffic.omny.fm/d/clips/71f91b22-0f54-48f2-9bd7-aa5c001f5faa/45f0fc47-478b-4678-8d87-acd801381455/c44a1d2c-75d1-4441-95b6-b472014d97b6/audio.mp3#t=1317",
 "attribution_verifiee": "Non",
 "type_prediction": "Binaire",
 "date_debut_fenetre": "2026-06-23",
 "date_fin_fenetre": "2026-12-31",
-"date_modification": "2026-12-23",
+"date_modification": "2026-12-31",
 "verification": "Vérifiée"
 },
 {
@@ -161069,7 +161069,7 @@
 {
 "prediction_id": "PRED-5960",
 "source_id": "SRC-rss_b942257576f1",
-"intervenant_id": "ruba-gazal",
+"intervenant_id": "ruba-ghazal",
 "media_id": "lagace-matin",
 "date_prediction": "2026-07-30",
 "prediction_originale": "Nous, un gouvernement de Québec solidaire, si on est élu le 5 octobre, on va mettre en place un projet pilote.",
@@ -161092,7 +161092,7 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-23",
+"date_modification": "2026-12-31",
 "verification": "Vérifiée"
 },
 {
@@ -198015,7 +198015,7 @@
 {
 "prediction_id": "PRED-7270",
 "source_id": "SRC-rss_2bb0d206e0a9",
-"intervenant_id": "marc-boileau",
+"intervenant_id": "marc-boilard",
 "media_id": "fm93-bouchard",
 "date_prediction": "2026-10-05",
 "prediction_originale": "et non pas comme à soir que ça va être encore le tiers, ils ne se sont pas pointés aux urnes",
@@ -198038,7 +198038,7 @@
 "type_prediction": "Quantitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-25",
+"date_modification": "2026-12-31",
 "verification": "À vérifier"
 },
 {
@@ -204946,7 +204946,7 @@
 {
 "prediction_id": "PRED-7513",
 "source_id": "SRC-rss_f2ea6fb67d45",
-"intervenant_id": "marc-boileau",
+"intervenant_id": "marc-boilard",
 "media_id": "fm93-bouchard",
 "date_prediction": "2026-09-28",
 "prediction_originale": "il va y avoir encore le tiers des Québécois éligibles qui n'iront pas",
@@ -204969,13 +204969,13 @@
 "type_prediction": "Quantitative",
 "date_debut_fenetre": "2026-09-28",
 "date_fin_fenetre": "2026-10-05",
-"date_modification": "2026-12-25",
+"date_modification": "2026-12-31",
 "verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-7514",
 "source_id": "SRC-rss_a7c0cb6be794",
-"intervenant_id": "marc-boileau",
+"intervenant_id": "marc-boilard",
 "media_id": "fm93-bouchard",
 "date_prediction": "2026-10-01",
 "prediction_originale": "Puis ça va arriver d'une journée à l'autre, pas dans huit mois ou dans dix ans.",
@@ -204998,7 +204998,7 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-25",
+"date_modification": "2026-12-31",
 "verification": "À vérifier"
 },
 {
@@ -205903,7 +205903,7 @@
 {
 "prediction_id": "PRED-7546",
 "source_id": "SRC-rss_acc65b4ab25d",
-"intervenant_id": "marc-boileau",
+"intervenant_id": "marc-boilard",
 "media_id": "fm93-bouchard",
 "date_prediction": "2026-11-05",
 "prediction_originale": "si les conditions économiques actuelles, où ça passe plus serré, où c'est beaucoup d'incertitude continue, tu vas avoir beaucoup moins de divorces.",
@@ -205926,7 +205926,7 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-25",
+"date_modification": "2026-12-31",
 "verification": "À vérifier"
 },
 {
@@ -218054,7 +218054,7 @@
 {
 "prediction_id": "PRED-7982",
 "source_id": "SRC-rss_d587749f07bf",
-"intervenant_id": "ruba-gazal",
+"intervenant_id": "ruba-ghazal",
 "media_id": "fm93-bouchard",
 "date_prediction": "2026-08-06",
 "prediction_originale": "Donc, Québec solidaire va être dans le camp du oui.",
@@ -218077,7 +218077,7 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-26",
+"date_modification": "2026-12-31",
 "verification": "À vérifier"
 },
 {
@@ -218779,7 +218779,7 @@
 {
 "prediction_id": "PRED-8008",
 "source_id": "SRC-rss_cd5ddf4bbbe4",
-"intervenant_id": "marc-boileau",
+"intervenant_id": "marc-boilard",
 "media_id": "fm93-bouchard",
 "date_prediction": "2026-09-08",
 "prediction_originale": "C'est une des raisons pour lesquelles ça s'enligne tête minoritaire.",
@@ -218802,7 +218802,7 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "2026-09-08",
 "date_fin_fenetre": "2026-10-05",
-"date_modification": "2026-12-26",
+"date_modification": "2026-12-31",
 "verification": "Vérifiée"
 },
 {
@@ -224057,7 +224057,7 @@
 {
 "prediction_id": "PRED-8197",
 "source_id": "SRC-rss_57b8903d6631",
-"intervenant_id": "marc-boileau",
+"intervenant_id": "marc-boilard",
 "media_id": "fm93-bouchard",
 "date_prediction": "2026-05-12",
 "prediction_originale": "moi ce que je pense, c'est qu'ils sont juste en train de préparer le fait qu'ils vont enfermer la moitié.",
@@ -224080,7 +224080,7 @@
 "type_prediction": "Quantitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-27",
+"date_modification": "2026-12-31",
 "verification": "À vérifier"
 },
 {
@@ -232786,7 +232786,7 @@
 {
 "prediction_id": "PRED-8514",
 "source_id": "SRC-rss_79aaec15f1af",
-"intervenant_id": "marc-boileau",
+"intervenant_id": "marc-boilard",
 "media_id": "fm93-bouchard",
 "date_prediction": "2026-03-31",
 "prediction_originale": "Écoute bien, elle va vendre 400 000 billets.",
@@ -232809,7 +232809,7 @@
 "type_prediction": "Quantitative",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-28",
+"date_modification": "2026-12-31",
 "verification": "Vérifiée"
 },
 {
@@ -236179,7 +236179,7 @@
 {
 "prediction_id": "PRED-8634",
 "source_id": "SRC-rss_edc0a237d377",
-"intervenant_id": "marc-boileau",
+"intervenant_id": "marc-boilard",
 "media_id": "fm93-bouchard",
 "date_prediction": "2026-03-23",
 "prediction_originale": "ça peut faire augmenter le soutien à un oui à un référendum, mais pas assez, ça part trop d'en bas de la cave pour faire une différence.",
@@ -236202,7 +236202,7 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-28",
+"date_modification": "2026-12-31",
 "verification": "Vérifiée"
 },
 {
@@ -240703,7 +240703,7 @@
 {
 "prediction_id": "PRED-8793",
 "source_id": "SRC-rss_4f6aa5ebf308",
-"intervenant_id": "marc-boileau",
+"intervenant_id": "marc-boilard",
 "media_id": "fm93-bouchard",
 "date_prediction": "2026-01-19",
 "prediction_originale": "je crois qu'il va y avoir la présence de la CAQ à la prochaine élection",
@@ -240726,13 +240726,13 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-29",
+"date_modification": "2026-12-31",
 "verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-8794",
 "source_id": "SRC-rss_4f6aa5ebf308",
-"intervenant_id": "marc-boileau",
+"intervenant_id": "marc-boilard",
 "media_id": "fm93-bouchard",
 "date_prediction": "2026-01-19",
 "prediction_originale": "mais qu'après, ça devrait être une dissolution de ce mouvement-là, bang.",
@@ -240755,13 +240755,13 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-29",
+"date_modification": "2026-12-31",
 "verification": "Vérifiée"
 },
 {
 "prediction_id": "PRED-8795",
 "source_id": "SRC-rss_4f6aa5ebf308",
-"intervenant_id": "marc-boileau",
+"intervenant_id": "marc-boilard",
 "media_id": "fm93-bouchard",
 "date_prediction": "2026-01-19",
 "prediction_originale": "Je te garantis qu'il y a du monde qui va s'en aller avant l'élection avec Éric.",
@@ -240784,7 +240784,7 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-29",
+"date_modification": "2026-12-31",
 "verification": "Vérifiée"
 },
 {
@@ -243226,7 +243226,7 @@
 {
 "prediction_id": "PRED-8886",
 "source_id": "SRC-rss_5e4fcbb0b8b6",
-"intervenant_id": "benoit-dutrisac",
+"intervenant_id": "benoit-dutrizac",
 "media_id": "qub-dutrizac",
 "date_prediction": "2026-12-16",
 "prediction_originale": "Mais vous savez que tout le monde va se faire sortir aux prochaines élections chez vous, là.",
@@ -243249,7 +243249,7 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "2026-12-16",
 "date_fin_fenetre": "2029-11-04",
-"date_modification": "2026-12-29",
+"date_modification": "2026-12-31",
 "verification": "À vérifier"
 },
 {
@@ -243574,7 +243574,7 @@
 {
 "prediction_id": "PRED-8898",
 "source_id": "SRC-rss_0298d5c1697b",
-"intervenant_id": "richard-martinez",
+"intervenant_id": "richard-martineau",
 "media_id": "qub-martineau",
 "date_prediction": "2026-12-17",
 "prediction_originale": "Et je vous en parle parce que ça va péter solide.",
@@ -243597,7 +243597,7 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-29",
+"date_modification": "2026-12-31",
 "verification": "À vérifier"
 },
 {
@@ -243980,7 +243980,7 @@
 {
 "prediction_id": "PRED-8912",
 "source_id": "SRC-rss_aff55a1cd387",
-"intervenant_id": "richard-martinez",
+"intervenant_id": "richard-martineau",
 "media_id": "qub-martineau",
 "date_prediction": "2026-12-17",
 "prediction_originale": "Ils vont aller vers Le Pen.",
@@ -244003,7 +244003,7 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-29",
+"date_modification": "2026-12-31",
 "verification": "À vérifier"
 },
 {
@@ -244241,7 +244241,7 @@
 {
 "prediction_id": "PRED-8921",
 "source_id": "SRC-rss_15c1b00a6dd1",
-"intervenant_id": "richard-martinez",
+"intervenant_id": "richard-martineau",
 "media_id": "qub-dutrizac",
 "date_prediction": "2026-12-18",
 "prediction_originale": "Puis s'il continue comme ça, le PQ ne t'offre pas un an au pouvoir.",
@@ -244264,7 +244264,7 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "2026-12-18",
 "date_fin_fenetre": "2027-10-05",
-"date_modification": "2026-12-29",
+"date_modification": "2026-12-31",
 "verification": "À vérifier"
 },
 {
@@ -244328,7 +244328,7 @@
 {
 "prediction_id": "PRED-8924",
 "source_id": "SRC-rss_2006243ab4b4",
-"intervenant_id": "benoit-dutrisac",
+"intervenant_id": "benoit-dutrizac",
 "media_id": "qub-dutrizac",
 "date_prediction": "2026-12-18",
 "prediction_originale": "Prédis-le pas pantoute parce que ça n'arrivera pas.",
@@ -244351,7 +244351,7 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-29",
+"date_modification": "2026-12-31",
 "verification": "À vérifier"
 },
 {
@@ -244531,7 +244531,7 @@
 {
 "prediction_id": "PRED-8931",
 "source_id": "SRC-rss_7fdbf2a5a6c6",
-"intervenant_id": "benoit-dutrisac",
+"intervenant_id": "benoit-dutrizac",
 "media_id": "qub-dumont",
 "date_prediction": "2026-12-18",
 "prediction_originale": "Il n'y en a pas un qui va être mis dehors.",
@@ -244554,13 +244554,13 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-29",
+"date_modification": "2026-12-31",
 "verification": "À vérifier"
 },
 {
 "prediction_id": "PRED-8932",
 "source_id": "SRC-rss_8f702ebaa592",
-"intervenant_id": "richard-martinez",
+"intervenant_id": "richard-martineau",
 "media_id": "qub-martineau",
 "date_prediction": "2026-12-18",
 "prediction_originale": "Il ne neigera pas et ça ne ressemblera pas à Noël.",
@@ -244583,7 +244583,7 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "2026-12-24",
 "date_fin_fenetre": "2026-12-25",
-"date_modification": "2026-12-29",
+"date_modification": "2026-12-31",
 "verification": "À vérifier"
 },
 {
@@ -245343,7 +245343,7 @@
 {
 "prediction_id": "PRED-8960",
 "source_id": "SRC-rss_ea6e5b6d95a2",
-"intervenant_id": "marc-boileau",
+"intervenant_id": "marc-boilard",
 "media_id": "fm93-bouchard",
 "date_prediction": "2026-05-25",
 "prediction_originale": "Mais ce ne sera jamais ça la définition.",
@@ -245366,7 +245366,7 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-29",
+"date_modification": "2026-12-31",
 "verification": "À vérifier"
 },
 {
@@ -246039,7 +246039,7 @@
 {
 "prediction_id": "PRED-8984",
 "source_id": "SRC-rss_fab4e445bc8d",
-"intervenant_id": "benoit-dutrisac",
+"intervenant_id": "benoit-dutrizac",
 "media_id": "qub-dutrizac",
 "date_prediction": "2026-12-18",
 "prediction_originale": "Ils vont faire faillite avant de rembourser.",
@@ -246062,7 +246062,7 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-29",
+"date_modification": "2026-12-31",
 "verification": "À vérifier"
 },
 {
@@ -247193,7 +247193,7 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "",
 "date_fin_fenetre": "",
-"date_modification": "2026-12-30",
+"date_modification": "2026-12-31",
 "verification": "À vérifier"
 },
 {
@@ -247982,7 +247982,7 @@
 {
 "prediction_id": "PRED-9053",
 "source_id": "SRC-rss_6f3038c28d5d",
-"intervenant_id": "benoit-dutrisac",
+"intervenant_id": "benoit-dutrizac",
 "media_id": "qub-dutrizac",
 "date_prediction": "2026-12-16",
 "prediction_originale": "Mais vous savez que tout le monde va se faire sortir aux prochaines élections chez vous.",
@@ -248005,7 +248005,7 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "2026-12-16",
 "date_fin_fenetre": "2029-11-04",
-"date_modification": "2026-12-30",
+"date_modification": "2026-12-31",
 "verification": "À vérifier"
 },
 {
@@ -248440,7 +248440,7 @@
 "type_prediction": "Binaire",
 "date_debut_fenetre": "2026-12-24",
 "date_fin_fenetre": "2026-12-25",
-"date_modification": "2026-12-30",
+"date_modification": "2026-12-31",
 "verification": "À vérifier"
 },
 {
@@ -274332,6 +274332,258 @@
 "date_publication": "",
 "limites_incertitudes": "Une seule station par ville, à l'aéroport sauf pour New York. Le score correspond à quatre villes sur cinq. La preuve citée est le rapport du NWS pour Providence, la ville qui fait exception.",
 "date_modification": "2026-12-27"
+},
+{
+"evaluation_id": "EVAL-1024",
+"prediction_id": "PRED-1177",
+"date_evaluation": "2026-12-31",
+"verdict": "Vraie",
+"score": "1",
+"resultat_observe": "Aux élections de mi-mandat du 3 novembre 2026, le Parti démocrate a repris la majorité à la Chambre des représentants des États-Unis : l'Associated Press l'a déclaré gagnant après le franchissement du seuil de 218 sièges. Les démocrates ont aussi repris le Sénat.",
+"justification": "Le critère de vérification (les démocrates obtiennent la majorité des sièges à la Chambre aux élections de mi-mandat de 2026) est rempli. La prédiction était conditionnelle (« si la dynamique suit celle de 2017-2018 ») ; le résultat annoncé s'est produit.",
+"methode_evaluation": "Recherche web de sources publiques par Claude Code (tâche hebdomadaire), comparaison au critère de vérification",
+"evaluateur": "Claude Code (évaluation hebdomadaire)",
+"source_preuve_principale_id": "PRV-1022",
+"version_evaluation": "1",
+"est_courante": "Oui",
+"statut_validation": "Validée",
+"date_publication": "",
+"limites_incertitudes": "La condition énoncée par Harry Enten (une dynamique semblable à 2017-2018) n'a pas été vérifiée séparément. La marge finale de la majorité n'était pas arrêtée dans les sources consultées, des courses restant à dépouiller au moment de leur publication.",
+"date_modification": "2026-12-31"
+},
+{
+"evaluation_id": "EVAL-1038",
+"prediction_id": "PRED-0721",
+"date_evaluation": "2026-12-31",
+"verdict": "Vraie",
+"score": "1",
+"resultat_observe": "La Société canadienne du cancer estime à 11 300 le nombre de personnes qui recevront un diagnostic de mélanome au Canada en 2026 (6 200 hommes et 5 100 femmes). Mélanome Canada décrit ce nombre comme une hausse d'environ 5 % par rapport à 2025.",
+"justification": "Le critère demande que le nombre de nouveaux cas publié pour 2026 par la Société canadienne du cancer ou Statistique Canada soit d'au moins 10 800. Le nombre publié est de 11 300 : le critère est rempli.",
+"methode_evaluation": "Recherche web de sources publiques par Claude Code (tâche hebdomadaire), comparaison au critère de vérification",
+"evaluateur": "Claude Code (évaluation hebdomadaire)",
+"source_preuve_principale_id": "PRV-1036",
+"version_evaluation": "1",
+"est_courante": "Oui",
+"statut_validation": "Validée",
+"date_publication": "",
+"limites_incertitudes": "Il s'agit d'une projection statistique (Comité consultatif des statistiques canadiennes sur le cancer, publiée dans le CMAJ le 13 avril 2026), et non d'un décompte des cas réellement diagnostiqués, qui ne sera connu que dans plusieurs années. Cette estimation était déjà publique au moment de la prédiction (août 2026).",
+"date_modification": "2026-12-31"
+},
+{
+"evaluation_id": "EVAL-1039",
+"prediction_id": "PRED-1652",
+"date_evaluation": "2026-12-31",
+"verdict": "Vraie",
+"score": "1",
+"resultat_observe": "Quatre nouvelles cascades de centrifugeuses sont entrées en production en 2026 à l'usine d'Urenco USA (Eunice, Nouveau-Mexique), la dernière le 15 décembre 2026. Elles ajoutent 350 000 unités de travail de séparation (UTS) de capacité d'enrichissement. La huitième et dernière cascade du programme est attendue au printemps 2027.",
+"justification": "Le critère porte sur la mise en service d'une nouvelle capacité d'enrichissement aux États-Unis en 2026. Elle a bien eu lieu, à hauteur de 350 000 UTS : le critère est rempli.",
+"methode_evaluation": "Recherche web de sources publiques par Claude Code (tâche hebdomadaire), comparaison au critère de vérification",
+"evaluateur": "Claude Code (évaluation hebdomadaire)",
+"source_preuve_principale_id": "PRV-1037",
+"version_evaluation": "1",
+"est_courante": "Oui",
+"statut_validation": "Validée",
+"date_publication": "",
+"limites_incertitudes": "La source est l'exploitant lui-même, et non le Département de l'Énergie ou la NRC ; World Nuclear News avait aussi rapporté en juin 2026 l'entrée en production d'une nouvelle cascade. Le second volet de la citation (« un peu plus » en 2027) n'est pas encore observable et n'est pas couvert par le critère ; le calendrier annoncé va dans ce sens.",
+"date_modification": "2026-12-31"
+},
+{
+"evaluation_id": "EVAL-1040",
+"prediction_id": "PRED-2033",
+"date_evaluation": "2026-12-31",
+"verdict": "Vraie",
+"score": "1",
+"resultat_observe": "Du 6 juillet au 28 décembre 2026, le prix moyen hebdomadaire de l'essence ordinaire aux États-Unis publié par l'EIA n'est jamais descendu sous 3,318 $ US le gallon, minimum atteint le 28 décembre. Le sommet de la période a été de 4,478 $ le 21 septembre.",
+"justification": "Le critère exige que le prix hebdomadaire de l'EIA ne soit jamais inférieur à 3 $ entre le 1er juillet et le 31 décembre 2026. Les 26 relevés hebdomadaires de la période sont tous supérieurs à 3 $, et celui du 28 décembre est le dernier du semestre (prochaine publication le 5 janvier 2027).",
+"methode_evaluation": "Recherche web de sources publiques par Claude Code (tâche hebdomadaire), comparaison au critère de vérification",
+"evaluateur": "Claude Code (évaluation hebdomadaire)",
+"source_preuve_principale_id": "PRV-1038",
+"version_evaluation": "1",
+"est_courante": "Oui",
+"statut_validation": "Validée",
+"date_publication": "",
+"limites_incertitudes": "Il s'agit d'une moyenne nationale : des États ou des stations ont pu afficher des prix inférieurs à 3 $. Le prix était en baisse continue à la fin de l'année.",
+"date_modification": "2026-12-31"
+},
+{
+"evaluation_id": "EVAL-1041",
+"prediction_id": "PRED-2197",
+"date_evaluation": "2026-12-31",
+"verdict": "Vraie",
+"score": "1",
+"resultat_observe": "La Réserve fédérale n'a procédé à aucune baisse de taux en 2026. Elle a au contraire relevé son taux directeur deux fois, de 25 points de base chaque fois : en septembre (3,75 % à 4,00 %) et en décembre (4,00 % à 4,25 %).",
+"justification": "Le critère est rempli s'il y a moins de deux baisses du taux directeur en 2026. Il n'y en a eu aucune, et la dernière réunion de l'année s'est tenue les 8 et 9 décembre.",
+"methode_evaluation": "Recherche web de sources publiques par Claude Code (tâche hebdomadaire), comparaison au critère de vérification",
+"evaluateur": "Claude Code (évaluation hebdomadaire)",
+"source_preuve_principale_id": "PRV-1039",
+"version_evaluation": "1",
+"est_courante": "Oui",
+"statut_validation": "Validée",
+"date_publication": "",
+"limites_incertitudes": "Aucune incertitude notable : le tableau officiel de la Réserve fédérale recense tous les changements de l'année.",
+"date_modification": "2026-12-31"
+},
+{
+"evaluation_id": "EVAL-1042",
+"prediction_id": "PRED-4132",
+"date_evaluation": "2026-12-31",
+"verdict": "Vraie",
+"score": "1",
+"resultat_observe": "Le 9 décembre 2026, le FOMC a relevé la fourchette cible du taux des fonds fédéraux de 0,25 point, à 4,00 %-4,25 %, par un vote de 12 contre 0. C'était la deuxième hausse de l'année, après celle de septembre.",
+"justification": "Le critère demande que la fourchette cible soit relevée à la réunion de décembre 2026. Le communiqué officiel confirme ce relèvement.",
+"methode_evaluation": "Recherche web de sources publiques par Claude Code (tâche hebdomadaire), comparaison au critère de vérification",
+"evaluateur": "Claude Code (évaluation hebdomadaire)",
+"source_preuve_principale_id": "PRV-1040",
+"version_evaluation": "1",
+"est_courante": "Oui",
+"statut_validation": "Validée",
+"date_publication": "",
+"limites_incertitudes": "Aucune incertitude notable. La hausse a été annoncée le 9 décembre et est entrée en vigueur le 10 décembre.",
+"date_modification": "2026-12-31"
+},
+{
+"evaluation_id": "EVAL-1043",
+"prediction_id": "PRED-2471",
+"date_evaluation": "2026-12-31",
+"verdict": "Vraie",
+"score": "1",
+"resultat_observe": "Xi Jinping a effectué une visite d'État aux États-Unis à la fin de septembre 2026. Il s'est entretenu avec Donald Trump à la Maison-Blanche le 24 septembre 2026.",
+"justification": "Le critère demande une visite de Xi Jinping aux États-Unis au plus tard le 31 décembre 2026, selon la Maison-Blanche ou le ministère chinois des Affaires étrangères. Ce ministère confirme la rencontre du 24 septembre à la Maison-Blanche.",
+"methode_evaluation": "Recherche web de sources publiques par Claude Code (tâche hebdomadaire), comparaison au critère de vérification",
+"evaluateur": "Claude Code (évaluation hebdomadaire)",
+"source_preuve_principale_id": "PRV-1041",
+"version_evaluation": "1",
+"est_courante": "Oui",
+"statut_validation": "Validée",
+"date_publication": "",
+"limites_incertitudes": "La visite a eu lieu en septembre, soit un peu plus tôt que « vers la fin de l'année », mais dans la fenêtre fixée par le critère.",
+"date_modification": "2026-12-31"
+},
+{
+"evaluation_id": "EVAL-1044",
+"prediction_id": "PRED-3184",
+"date_evaluation": "2026-12-31",
+"verdict": "Vraie",
+"score": "1",
+"resultat_observe": "L'ICE a déclaré 33 décès en détention entre le 1er janvier et le 26 décembre 2026, contre 32 pour toute l'année 2025. Trois décès survenus en décembre ont porté le total au-delà de celui de 2025.",
+"justification": "Le critère demande que le total de 2026 soit supérieur à celui de 2025. Avec 33 décès contre 32, il est rempli, et le total de 2026 ne peut plus qu'augmenter d'ici la fin de l'année.",
+"methode_evaluation": "Recherche web de sources publiques par Claude Code (tâche hebdomadaire), comparaison au critère de vérification",
+"evaluateur": "Claude Code (évaluation hebdomadaire)",
+"source_preuve_principale_id": "PRV-1042",
+"version_evaluation": "1",
+"est_courante": "Oui",
+"statut_validation": "Validée",
+"date_publication": "",
+"limites_incertitudes": "L'écart n'est que d'un décès. Le décompte par année civile a été établi par The Guardian à partir des avis de l'ICE, qui classe ses données par exercice financier. Un chercheur signale des incohérences dans les déclarations de l'agence, et celle-ci a cessé en juin 2026 de déclarer les décès survenus dans les 30 jours suivant une libération, ce qui tend à sous-estimer 2026. Le département de la Sécurité intérieure nie toute hausse marquée et invoque le taux de décès.",
+"date_modification": "2026-12-31"
+},
+{
+"evaluation_id": "EVAL-1045",
+"prediction_id": "PRED-3271",
+"date_evaluation": "2026-12-31",
+"verdict": "Vraie",
+"score": "1",
+"resultat_observe": "Selon les données hebdomadaires du CDC mises à jour le 28 décembre 2026, les États-Unis ont compté en moyenne environ 263 cas de rougeole par semaine du 30 août au 31 octobre, contre environ 540 par semaine du 1er novembre au 26 décembre. Le sommet a été de 811 cas dans la semaine du 29 novembre au 5 décembre. Le total de 2026 atteignait 9 934 cas confirmés au 28 décembre.",
+"justification": "Le critère demande que la moyenne hebdomadaire de novembre-décembre soit supérieure à celle de septembre-octobre. Elle est environ deux fois plus élevée. Même en incluant la dernière semaine, encore très incomplète (24 cas), la moyenne reste d'environ 484 cas : le résultat ne peut plus s'inverser.",
+"methode_evaluation": "Recherche web de sources publiques par Claude Code (tâche hebdomadaire), comparaison au critère de vérification",
+"evaluateur": "Claude Code (évaluation hebdomadaire)",
+"source_preuve_principale_id": "PRV-1043",
+"version_evaluation": "1",
+"est_courante": "Oui",
+"statut_validation": "Validée",
+"date_publication": "",
+"limites_incertitudes": "Les données des dernières semaines sont provisoires et seront probablement révisées à la hausse. Les moyennes sont calculées à partir des chiffres hebdomadaires du CDC, dont la première semaine commence le 30 août.",
+"date_modification": "2026-12-31"
+},
+{
+"evaluation_id": "EVAL-1046",
+"prediction_id": "PRED-3509",
+"date_evaluation": "2026-12-31",
+"verdict": "Vraie",
+"score": "1",
+"resultat_observe": "Dans son mémoire sur la peine déposé au début de décembre 2026, la défense de Luigi Mangione a demandé une peine d'au plus 25 ans en invoquant la douleur « intense et incessante » causée par une blessure au dos et ses conséquences psychologiques. Mangione a ensuite été condamné au fédéral à 425 mois de prison, soit un peu plus de 35 ans.",
+"justification": "Le critère demande que la défense invoque les maux de dos de Mangione comme circonstance atténuante dans son mémoire ou à l'audience sur la peine fédérale. Le mémoire le fait explicitement pour obtenir une peine réduite.",
+"methode_evaluation": "Recherche web de sources publiques par Claude Code (tâche hebdomadaire), comparaison au critère de vérification",
+"evaluateur": "Claude Code (évaluation hebdomadaire)",
+"source_preuve_principale_id": "PRV-1044",
+"version_evaluation": "1",
+"est_courante": "Oui",
+"statut_validation": "Validée",
+"date_publication": "",
+"limites_incertitudes": "Le mémoire a été consulté par l'intermédiaire de la presse, et non au dossier judiciaire. Les procureurs ont contesté la réalité de ces douleurs. La prédiction porte sur l'argument de la défense, et non sur son succès auprès de la juge.",
+"date_modification": "2026-12-31"
+},
+{
+"evaluation_id": "EVAL-1047",
+"prediction_id": "PRED-3729",
+"date_evaluation": "2026-12-31",
+"verdict": "Fausse",
+"score": "0",
+"resultat_observe": "La police de Washington, D.C. comptait 92 homicides en 2026 au 31 décembre (minuit), contre 127 en 2025. L'année 2012 en avait compté 88.",
+"justification": "Le critère demande que 2026 soit l'année la plus basse depuis 1990. Avec déjà 92 homicides, 2026 dépasse les 88 de 2012 et ne peut donc plus être le plus bas total de la période.",
+"methode_evaluation": "Recherche web de sources publiques par Claude Code (tâche hebdomadaire), comparaison au critère de vérification",
+"evaluateur": "Claude Code (évaluation hebdomadaire)",
+"source_preuve_principale_id": "PRV-1045",
+"version_evaluation": "1",
+"est_courante": "Oui",
+"statut_validation": "Validée",
+"date_publication": "",
+"limites_incertitudes": "Les chiffres quotidiens de la police sont préliminaires. L'écart avec 2012 est faible (4 homicides) : 2026 reste l'une des années les plus basses depuis 1990 et la première sous les 100 homicides depuis 2012.",
+"date_modification": "2026-12-31"
+},
+{
+"evaluation_id": "EVAL-1048",
+"prediction_id": "PRED-3971",
+"date_evaluation": "2026-12-31",
+"verdict": "Fausse",
+"score": "0",
+"resultat_observe": "Les avocats de Nidal Hasan ont déposé une requête en habeas corpus devant un tribunal fédéral du Kansas au début de décembre 2026. Un sursis accordé par un juge fédéral a été annulé par la cour d'appel du 10e circuit, et la Cour suprême a refusé d'intervenir. Hasan a été exécuté par peloton d'exécution à Fort Hood, au Texas, le 5 décembre 2026.",
+"justification": "La condition s'est réalisée, puisqu'un recours en habeas corpus a été déposé, mais l'exécution a tout de même eu lieu en décembre 2026. Le critère, soit aucune exécution en décembre, n'est pas rempli.",
+"methode_evaluation": "Recherche web de sources publiques par Claude Code (tâche hebdomadaire), comparaison au critère de vérification",
+"evaluateur": "Claude Code (évaluation hebdomadaire)",
+"source_preuve_principale_id": "PRV-1046",
+"version_evaluation": "1",
+"est_courante": "Oui",
+"statut_validation": "Validée",
+"date_publication": "",
+"limites_incertitudes": "La requête a été déposée très tard, à la veille de l'exécution selon ABC News, alors que la défense avait d'abord demandé un sursis pour la préparer. Un dépôt plus hâtif aurait pu avoir un autre effet, mais la prédiction ne posait pas de condition de délai.",
+"date_modification": "2026-12-31"
+},
+{
+"evaluation_id": "EVAL-1049",
+"prediction_id": "PRED-4351",
+"date_evaluation": "2026-12-31",
+"verdict": "Vraie",
+"score": "1",
+"resultat_observe": "Le 1er décembre 2026, les sénateurs démocrates ont réélu Chuck Schumer à la tête de leur caucus, lors d'un scrutin secret où il affrontait Chris Van Hollen.",
+"justification": "Le critère demande si Schumer a été réélu chef du caucus démocrate du Sénat. Il l'a été.",
+"methode_evaluation": "Recherche web de sources publiques par Claude Code (tâche hebdomadaire), comparaison au critère de vérification",
+"evaluateur": "Claude Code (évaluation hebdomadaire)",
+"source_preuve_principale_id": "PRV-1047",
+"version_evaluation": "1",
+"est_courante": "Oui",
+"statut_validation": "Validée",
+"date_publication": "",
+"limites_incertitudes": "Aucune incertitude notable : le résultat est rapporté de façon concordante par plusieurs grands médias.",
+"date_modification": "2026-12-31"
+},
+{
+"evaluation_id": "EVAL-1050",
+"prediction_id": "PRED-5111",
+"date_evaluation": "2026-12-31",
+"verdict": "Fausse",
+"score": "0",
+"resultat_observe": "Selon le journal L'Argenteuil du 3 décembre 2026, l'installation des glissières de sécurité médianes entre Grenville-sur-la-Rouge et Brownsburg-Chatham est remise au printemps 2027. Le chantier a été interrompu le 11 septembre, après qu'un élargissement supplémentaire de la chaussée s'est révélé nécessaire. Au début de décembre, il restait à finir l'élargissement, le planage et l'asphaltage avant de poser les glissières.",
+"justification": "Le critère demande la fin des travaux sur ce tronçon au plus tard le 31 décembre 2026. L'entrepreneur estime impossible de terminer cette année, et l'élément central du projet, la glissière médiane, est reporté au printemps 2027. Le verdict repose sur ce report annoncé, et non sur une simple absence de preuve.",
+"methode_evaluation": "Recherche web de sources publiques par Claude Code (tâche hebdomadaire), comparaison au critère de vérification",
+"evaluateur": "Claude Code (évaluation hebdomadaire)",
+"source_preuve_principale_id": "PRV-1048",
+"version_evaluation": "1",
+"est_courante": "Oui",
+"statut_validation": "Validée",
+"date_publication": "",
+"limites_incertitudes": "La page du projet sur Québec.ca, mise à jour le 15 décembre 2026, indique encore que les interventions seront réalisées d'ici la fin de 2026 et ne mentionne pas le report. Celui-ci n'est établi que par la presse locale ; aucun communiqué du ministère n'a été trouvé. L'état du chantier au début de décembre rend toutefois un achèvement en 2026 très invraisemblable.",
+"date_modification": "2026-12-31"
 }
 ],
 "sources": [
@@ -320040,6 +320292,202 @@
 "unite": "",
 "type_preuve": "donnée officielle",
 "notes": ""
+},
+{
+"preuve_id": "PRV-1022",
+"prediction_id": "PRED-1177",
+"evaluation_id": "EVAL-1024",
+"titre_preuve": "Democrats win control of the U.S. House",
+"url_preuve": "https://www.pbs.org/newshour/amp/politics/democrats-win-control-of-the-u-s-house",
+"organisme_source": "PBS News (Associated Press)",
+"date_fait": "2026-11-03",
+"date_consultation": "2026-12-31",
+"valeur_observee": "",
+"unite": "",
+"type_preuve": "article de presse",
+"notes": ""
+},
+{
+"preuve_id": "PRV-1036",
+"prediction_id": "PRED-0721",
+"evaluation_id": "EVAL-1038",
+"titre_preuve": "Melanoma skin cancer statistics",
+"url_preuve": "https://cancer.ca/en/cancer-information/cancer-types/melanoma-skin/statistics",
+"organisme_source": "Société canadienne du cancer",
+"date_fait": "2026-04-13",
+"date_consultation": "2026-12-31",
+"valeur_observee": "",
+"unite": "",
+"type_preuve": "donnée officielle",
+"notes": ""
+},
+{
+"preuve_id": "PRV-1037",
+"prediction_id": "PRED-1652",
+"evaluation_id": "EVAL-1039",
+"titre_preuve": "Urenco USA Adds 350,000 SWU of Capacity in 2026",
+"url_preuve": "https://www.urenco.com/news/usa/2026/urenco-usa-expands-us-uranium-enrichment-capacity-by-350000-swu-in-2026",
+"organisme_source": "Urenco USA",
+"date_fait": "2026-12-15",
+"date_consultation": "2026-12-31",
+"valeur_observee": "",
+"unite": "",
+"type_preuve": "communiqué officiel",
+"notes": ""
+},
+{
+"preuve_id": "PRV-1038",
+"prediction_id": "PRED-2033",
+"evaluation_id": "EVAL-1040",
+"titre_preuve": "Weekly U.S. Regular All Formulations Retail Gasoline Prices",
+"url_preuve": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMM_EPMR_PTE_NUS_DPG&f=W",
+"organisme_source": "U.S. Energy Information Administration",
+"date_fait": "2026-12-28",
+"date_consultation": "2026-12-31",
+"valeur_observee": "",
+"unite": "",
+"type_preuve": "donnée officielle",
+"notes": ""
+},
+{
+"preuve_id": "PRV-1039",
+"prediction_id": "PRED-2197",
+"evaluation_id": "EVAL-1041",
+"titre_preuve": "Open Market Operations - FOMC's target federal funds rate or range",
+"url_preuve": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+"organisme_source": "Réserve fédérale des États-Unis",
+"date_fait": "2026-12-09",
+"date_consultation": "2026-12-31",
+"valeur_observee": "",
+"unite": "",
+"type_preuve": "donnée officielle",
+"notes": ""
+},
+{
+"preuve_id": "PRV-1040",
+"prediction_id": "PRED-4132",
+"evaluation_id": "EVAL-1042",
+"titre_preuve": "Federal Reserve issues FOMC statement (December 9, 2026)",
+"url_preuve": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+"organisme_source": "Réserve fédérale des États-Unis",
+"date_fait": "2026-12-09",
+"date_consultation": "2026-12-31",
+"valeur_observee": "",
+"unite": "",
+"type_preuve": "communiqué officiel",
+"notes": ""
+},
+{
+"preuve_id": "PRV-1041",
+"prediction_id": "PRED-2471",
+"evaluation_id": "EVAL-1043",
+"titre_preuve": "President Xi Jinping Holds Talks with U.S. President Donald J. Trump",
+"url_preuve": "https://www.fmprc.gov.cn/eng/xw/zyxw/202609/t20260925_12031181.html",
+"organisme_source": "Ministère des Affaires étrangères de la République populaire de Chine",
+"date_fait": "2026-09-24",
+"date_consultation": "2026-12-31",
+"valeur_observee": "",
+"unite": "",
+"type_preuve": "communiqué officiel",
+"notes": ""
+},
+{
+"preuve_id": "PRV-1042",
+"prediction_id": "PRED-3184",
+"evaluation_id": "EVAL-1044",
+"titre_preuve": "ICE Reports 33rd Death in Custody, Making 2026 Deadliest Year On Record",
+"url_preuve": "https://truthout.org/articles/ice-reports-33rd-death-in-custody-making-2026-deadliest-year-on-record/",
+"organisme_source": "Truthout",
+"date_fait": "2026-12-26",
+"date_consultation": "2026-12-31",
+"valeur_observee": "",
+"unite": "",
+"type_preuve": "article de presse",
+"notes": ""
+},
+{
+"preuve_id": "PRV-1043",
+"prediction_id": "PRED-3271",
+"evaluation_id": "EVAL-1045",
+"titre_preuve": "Measles Cases and Outbreaks - Weekly measles cases",
+"url_preuve": "https://www.cdc.gov/wcms/vizdata/measles/MeaslesCasesWeekly.json",
+"organisme_source": "Centers for Disease Control and Prevention",
+"date_fait": "2026-12-28",
+"date_consultation": "2026-12-31",
+"valeur_observee": "",
+"unite": "",
+"type_preuve": "donnée officielle",
+"notes": ""
+},
+{
+"preuve_id": "PRV-1044",
+"prediction_id": "PRED-3509",
+"evaluation_id": "EVAL-1046",
+"titre_preuve": "Luigi Mangione's defense argues for sentence no more than 25 years",
+"url_preuve": "https://abc7ny.com/story/luigi-mangiones-defense-argues-sentence-no-more-25-years/20127685/",
+"organisme_source": "ABC7 New York",
+"date_fait": "2026-12-05",
+"date_consultation": "2026-12-31",
+"valeur_observee": "",
+"unite": "",
+"type_preuve": "article de presse",
+"notes": ""
+},
+{
+"preuve_id": "PRV-1045",
+"prediction_id": "PRED-3729",
+"evaluation_id": "EVAL-1047",
+"titre_preuve": "District Crime Data at a Glance",
+"url_preuve": "https://mpdc.dc.gov/dailycrime",
+"organisme_source": "Metropolitan Police Department (Washington, D.C.)",
+"date_fait": "2026-12-31",
+"date_consultation": "2026-12-31",
+"valeur_observee": "",
+"unite": "",
+"type_preuve": "donnée officielle",
+"notes": ""
+},
+{
+"preuve_id": "PRV-1046",
+"prediction_id": "PRED-3971",
+"evaluation_id": "EVAL-1048",
+"titre_preuve": "Fort Hood shooter Nidal Hasan dies by firing squad; 1st service member to be executed in decades",
+"url_preuve": "https://abcnews.com/Politics/fort-hood-shooter-nidal-hasan-set-die-firing/story?id=138646233",
+"organisme_source": "ABC News",
+"date_fait": "2026-12-05",
+"date_consultation": "2026-12-31",
+"valeur_observee": "",
+"unite": "",
+"type_preuve": "article de presse",
+"notes": ""
+},
+{
+"preuve_id": "PRV-1047",
+"prediction_id": "PRED-4351",
+"evaluation_id": "EVAL-1049",
+"titre_preuve": "Schumer is reelected Democratic leader, defeating an insurgent challenge from Van Hollen",
+"url_preuve": "https://www.pbs.org/newshour/politics/schumer-is-reelected-democratic-leader-defeating-an-insurgent-challenge-from-van-hollen",
+"organisme_source": "PBS News / Associated Press",
+"date_fait": "2026-12-01",
+"date_consultation": "2026-12-31",
+"valeur_observee": "",
+"unite": "",
+"type_preuve": "article de presse",
+"notes": ""
+},
+{
+"preuve_id": "PRV-1048",
+"prediction_id": "PRED-5111",
+"evaluation_id": "EVAL-1050",
+"titre_preuve": "Autoroute 50 : les travaux à prévoir jusqu'au printemps",
+"url_preuve": "https://largenteuil.ca/actualites/autoroute-50-les-travaux-a-prevoir-jusquau-printemps/",
+"organisme_source": "L'Argenteuil",
+"date_fait": "2026-12-03",
+"date_consultation": "2026-12-31",
+"valeur_observee": "",
+"unite": "",
+"type_preuve": "article de presse",
+"notes": ""
 }
 ],
 "authors": [
@@ -321474,8 +321922,8 @@
 "actif": "Oui"
 },
 {
-"intervenant_id": "benoit-dutrisac",
-"nom_public": "Benoît Dutrisac",
+"intervenant_id": "benoit-dutrizac",
+"nom_public": "Benoit Dutrizac",
 "type_intervenant": "Animateur",
 "fonction": "",
 "organisation": "",
@@ -329985,8 +330433,8 @@
 },
 {
 "intervenant_id": "loic-tasse",
-"nom_public": "Loic Tassé",
-"type_intervenant": "Intervenant",
+"nom_public": "Loïc Tassé",
+"type_intervenant": "Commentateur",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -330504,8 +330952,8 @@
 "actif": "Oui"
 },
 {
-"intervenant_id": "marc-boileau",
-"nom_public": "Marc Boileau",
+"intervenant_id": "marc-boilard",
+"nom_public": "Marc Boilard",
 "type_intervenant": "Commentateur",
 "fonction": "",
 "organisation": "",
@@ -334214,10 +334662,10 @@
 "actif": "Oui"
 },
 {
-"intervenant_id": "richard-martinez",
-"nom_public": "Richard Martinez",
-"type_intervenant": "Intervenant",
-"fonction": "FATHER OF SHOOTING VICTIM (selon CNN, le 2014-05-25)",
+"intervenant_id": "richard-martineau",
+"nom_public": "Richard Martineau",
+"type_intervenant": "Animateur",
+"fonction": "",
 "organisation": "",
 "pays": "",
 "notes": "",
@@ -334644,8 +335092,8 @@
 "actif": "Oui"
 },
 {
-"intervenant_id": "ruba-gazal",
-"nom_public": "Ruba Gazal",
+"intervenant_id": "ruba-ghazal",
+"nom_public": "Ruba Ghazal",
 "type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
@@ -337845,12 +338293,12 @@
 {
 "media_id": "985-chroniques",
 "videos_codees": 252,
-"videos_transcrites": 254
+"videos_transcrites": 255
 },
 {
 "media_id": "985-tasse-tech",
 "videos_codees": 6,
-"videos_transcrites": 7
+"videos_transcrites": 38
 },
 {
 "media_id": "985-temps-solutions",
@@ -337863,14 +338311,24 @@
 "videos_transcrites": 219
 },
 {
+"media_id": "bastion",
+"videos_codees": 0,
+"videos_transcrites": 81
+},
+{
 "media_id": "chroniques-fin-985",
 "videos_codees": 417,
-"videos_transcrites": 419
+"videos_transcrites": 420
+},
+{
+"media_id": "clune-commentaire",
+"videos_codees": 0,
+"videos_transcrites": 9
 },
 {
 "media_id": "cnn-cnc",
 "videos_codees": 3038,
-"videos_transcrites": 11221
+"videos_transcrites": 11231
 },
 {
 "media_id": "cnn-sotu",
@@ -337890,12 +338348,12 @@
 {
 "media_id": "fm93-bouchard",
 "videos_codees": 575,
-"videos_transcrites": 581
+"videos_transcrites": 584
 },
 {
 "media_id": "fm93-dupont-matin",
 "videos_codees": 31,
-"videos_transcrites": 35
+"videos_transcrites": 70
 },
 {
 "media_id": "fm93-midi-pile",
@@ -337925,7 +338383,7 @@
 {
 "media_id": "lagace-matin",
 "videos_codees": 252,
-"videos_transcrites": 253
+"videos_transcrites": 254
 },
 {
 "media_id": "miss-america",
@@ -337935,7 +338393,7 @@
 {
 "media_id": "qc-maintenant",
 "videos_codees": 247,
-"videos_transcrites": 248
+"videos_transcrites": 249
 },
 {
 "media_id": "qub",
@@ -337945,22 +338403,22 @@
 {
 "media_id": "qub-dumont",
 "videos_codees": 151,
-"videos_transcrites": 164
+"videos_transcrites": 176
 },
 {
 "media_id": "qub-dutrizac",
 "videos_codees": 123,
-"videos_transcrites": 139
+"videos_transcrites": 151
 },
 {
 "media_id": "qub-martineau",
 "videos_codees": 131,
-"videos_transcrites": 155
+"videos_transcrites": 158
 },
 {
 "media_id": "radiox-maurais",
 "videos_codees": 201,
-"videos_transcrites": 213
+"videos_transcrites": 220
 },
 {
 "media_id": "radiox-ouellet",
@@ -337970,7 +338428,7 @@
 {
 "media_id": "radiox-retour",
 "videos_codees": 180,
-"videos_transcrites": 196
+"videos_transcrites": 199
 },
 {
 "media_id": "rc-a-la-une",
@@ -337985,12 +338443,12 @@
 {
 "media_id": "rcinfo",
 "videos_codees": 527,
-"videos_transcrites": 676
+"videos_transcrites": 688
 },
 {
 "media_id": "rizqy-villemure",
 "videos_codees": 223,
-"videos_transcrites": 235
+"videos_transcrites": 237
 },
 {
 "media_id": "signe-levesque",
@@ -338025,31 +338483,36 @@
 {
 "media_id": "us-npr-consider-this",
 "videos_codees": 8,
-"videos_transcrites": 332
+"videos_transcrites": 339
 },
 {
 "media_id": "us-npr-politics",
 "videos_codees": 5,
-"videos_transcrites": 73
+"videos_transcrites": 266
+},
+{
+"media_id": "us-pbs-firing-line",
+"videos_codees": 0,
+"videos_transcrites": 40
 },
 {
 "media_id": "us-pbs-frontline",
 "videos_codees": 1,
-"videos_transcrites": 1
+"videos_transcrites": 14
 },
 {
 "media_id": "us-pbs-news-hour",
 "videos_codees": 8,
-"videos_transcrites": 9
+"videos_transcrites": 26
 },
 {
 "media_id": "us-pbs-washington-week",
 "videos_codees": 2,
-"videos_transcrites": 2
+"videos_transcrites": 20
 }
 ],
 "metadata": {
-"updated_at": "2026-12-31T14:17:33+00:00",
+"updated_at": "2026-12-31T16:43:07+00:00",
 "source_label": "Fabric · ref_predictometre",
 "filtre": "validées + à vérifier"
 }
