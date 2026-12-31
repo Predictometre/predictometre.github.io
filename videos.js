@@ -8,6 +8,10 @@ const MIN_DATE = '2026-01-01';       // la page ne montre que 2026 et plus (Joel
 const DEFAULT_FROM = MIN_DATE;
 // Palette catégorielle validée (dataviz validate_palette.js, fond blanc) : une couleur fixe par média, dans l'ordre.
 const PALETTE = ['#0f9b8e', '#f47230', '#257de0', '#ee7fac', '#f2a600', '#7a4ec9', '#008a17'];
+// Région d'un épisode : champ « pays » de l'export (US), sinon le nom du média (exports antérieurs au 2026-12-30).
+const US_MEDIAS = new Set(['CNN', 'NBC News', 'CBS News', 'PBS', 'NPR']);
+const isUS = v => v.pays ? v.pays === 'US' : US_MEDIAS.has(v.media);
+const inRegion = v => { const r = $('region').value; return !r || (r === 'us') === isUS(v); };
 let MEDIAS = [];
 let mediaColor = {};
 let PEOPLE = [];          // [{id, n (nom), k (nom normalisé), c (nombre d'épisodes)}]
@@ -23,7 +27,7 @@ const show = v => v.emission || NO_SHOW;
 function filtered() {
   const q = norm($('q').value), m = $('media').value, e = $('emission').value, p = $('person').value;
   const f = $('from').value, t = $('to').value;
-  return V.videos.filter(v =>
+  return V.videos.filter(v => inRegion(v) &&
     (!m || v.media === m) && (!e || show(v) === e) && (!p || v.participants.some(x => x.id === p)) &&
     (v.date >= (f > MIN_DATE ? f : MIN_DATE)) && (!t || v.date <= t) &&
     (!q || norm([v.titre, show(v), v.media, ...v.participants.map(x => name(x.id))].join(' ')).includes(q)));
@@ -128,8 +132,17 @@ function initPersonPicker() {
   }, 120));
 }
 
+// Menus Média et Émission : seulement ceux de la région choisie (les couleurs des médias ne changent pas).
+function fillMenus() {
+  const list = V.videos.filter(inRegion), set = (id, items) => { const s = $(id); s.length = 1; items.forEach(x => s.add(new Option(x, x))); };
+  set('media', MEDIAS.filter(m => list.some(v => v.media === m)));
+  const shows = count(list, v => show(v)).map(([k]) => k).filter(k => k !== NO_SHOW).sort((a, b) => a.localeCompare(b, 'fr'));
+  set('emission', list.some(v => !v.emission) ? [...shows, NO_SHOW] : shows);
+}
+
 function resetFilters() {
-  ['q', 'media', 'emission', 'to'].forEach(id => $(id).value = '');
+  ['q', 'region', 'media', 'emission', 'to'].forEach(id => $(id).value = '');
+  fillMenus();
   $('from').value = DEFAULT_FROM;
   history = [];
   setPerson('');
@@ -141,9 +154,9 @@ fetch('videos.json', { cache: 'no-store' }).then(r => { if (!r.ok) throw Error()
   $('from').min = $('to').min = MIN_DATE;
   const medias = count(V.videos, v => v.media).map(([k]) => k);
   MEDIAS = medias;
-  medias.forEach((m, i) => { mediaColor[m] = PALETTE[i % PALETTE.length]; $('media').add(new Option(m, m)); });
-  const shows = count(V.videos, v => show(v)).map(([k]) => k).filter(k => k !== NO_SHOW).sort((a, b) => a.localeCompare(b, 'fr'));
-  [...shows, NO_SHOW].forEach(s => $('emission').add(new Option(s, s)));
+  medias.forEach((m, i) => { mediaColor[m] = PALETTE[i % PALETTE.length]; });
+  fillMenus();
+  $('region').addEventListener('change', () => { fillMenus(); history = []; page = 40; render(); });
   const nEp = {};
   V.videos.forEach(v => new Set(v.participants.map(x => x.id)).forEach(id => nEp[id] = (nEp[id] || 0) + 1));
   PEOPLE = Object.keys(nEp).map(id => ({ id, n: name(id), k: norm(name(id)), c: nEp[id] }));
