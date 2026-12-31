@@ -926,7 +926,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -1012,7 +1012,7 @@
 "role": "Panelliste"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -1361,7 +1361,7 @@
 "role": "Journaliste"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -1589,7 +1589,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -1621,7 +1621,7 @@
 "duree_min": 8,
 "url": "https://omny.fm/shows/rizqy-villemure/h-tel-de-ville-de-westmount-c-est-le-premier-bras-de-fer-du-gouvernment",
 "participants": [],
-"predictions": 0
+"predictions": 1
 },
 {
 "video_id": "rss_f051b5c254cb",
@@ -1693,7 +1693,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0
+"predictions": 3
 },
 {
 "video_id": "rss_d7118ab906e7",
@@ -1745,7 +1745,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0
+"predictions": 1
 },
 {
 "video_id": "rss_cd9970be97cb",
@@ -1785,7 +1785,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0
+"predictions": 3
 },
 {
 "video_id": "rss_ca836305ff70",
@@ -1825,7 +1825,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 2,
 "pays": "US"
 },
 {
@@ -1979,7 +1979,7 @@
 "role": "Animation"
 }
 ],
-"predictions": 0
+"predictions": 1
 },
 {
 "video_id": "rss_b10599f019b1",
@@ -2128,7 +2128,7 @@
 "role": "Animation"
 }
 ],
-"predictions": 0
+"predictions": 1
 },
 {
 "video_id": "rss_78cce8879d53",
@@ -2220,7 +2220,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0
+"predictions": 1
 },
 {
 "video_id": "rss_6d6c3d58d828",
@@ -2256,7 +2256,7 @@
 "role": "Journaliste"
 }
 ],
-"predictions": 0
+"predictions": 2
 },
 {
 "video_id": "rss_6cb3c0f88f8b",
@@ -2460,7 +2460,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0
+"predictions": 1
 },
 {
 "video_id": "rss_3b58bc0fbb76",
@@ -2500,7 +2500,7 @@
 "role": "Animation"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -2663,7 +2663,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0
+"predictions": 3
 },
 {
 "video_id": "rss_1a3da7b9b8ff",
@@ -2731,7 +2731,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0
+"predictions": 2
 },
 {
 "video_id": "rss_0bb086a72024",
@@ -2784,7 +2784,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0
+"predictions": 3
 },
 {
 "video_id": "rss_025f732f04d8",
@@ -12477,7 +12477,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 2,
 "pays": "US"
 },
 {
@@ -13569,7 +13569,7 @@
 "role": "Panelliste"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -13646,7 +13646,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 2,
 "pays": "US"
 },
 {
@@ -13683,7 +13683,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 2,
 "pays": "US"
 },
 {
@@ -14434,7 +14434,7 @@
 "role": "Animation"
 }
 ],
-"predictions": 0
+"predictions": 1
 },
 {
 "video_id": "rss_cbc1d7ee1d92",
@@ -18186,7 +18186,7 @@
 "role": "Panelliste"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -21450,7 +21450,7 @@
 "role": "Animation"
 }
 ],
-"predictions": 0
+"predictions": 1
 },
 {
 "video_id": "rss_774151e7cb13",
@@ -21634,7 +21634,7 @@
 "role": "Journaliste"
 }
 ],
-"predictions": 0,
+"predictions": 2,
 "pays": "US"
 },
 {
@@ -22151,7 +22151,7 @@
 "role": "Journaliste"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -23858,7 +23858,7 @@
 "role": "Animation"
 }
 ],
-"predictions": 0
+"predictions": 2
 },
 {
 "video_id": "rss_ca1823dd9fa1",
@@ -24018,7 +24018,7 @@
 "role": "Animation"
 }
 ],
-"predictions": 0
+"predictions": 1
 },
 {
 "video_id": "rss_ba0732eb18f6",
@@ -24282,7 +24282,7 @@
 "role": "Animation"
 }
 ],
-"predictions": 0
+"predictions": 1
 },
 {
 "video_id": "rss_96981f97586f",
@@ -24826,7 +24826,7 @@
 "role": "Animation"
 }
 ],
-"predictions": 0
+"predictions": 1
 },
 {
 "video_id": "rss_53a4d862fd3e",
@@ -24886,7 +24886,7 @@
 "role": "Journaliste"
 }
 ],
-"predictions": 0
+"predictions": 1
 },
 {
 "video_id": "rss_505f2cb6e432",
@@ -26169,7 +26169,7 @@
 "role": "Animation"
 }
 ],
-"predictions": 0
+"predictions": 1
 },
 {
 "video_id": "rss_fd1a72d83374",
@@ -29929,7 +29929,7 @@
 "role": "Journaliste"
 }
 ],
-"predictions": 0,
+"predictions": 2,
 "pays": "US"
 },
 {
@@ -29974,20 +29974,20 @@
 "url": "https://omny.fm/shows/trudeau-landry-les-meilleurs-moments/midi-pile-du-11-d-cembre-2026-13h-14h",
 "participants": [
 {
-"id": "jerome-landry",
-"role": "Animation"
-},
-{
-"id": "martin-busuttil",
-"role": "Chroniqueur"
-},
-{
 "id": "pierre-blais",
 "role": "Chroniqueur"
 },
 {
+"id": "jerome-landry",
+"role": "Animation"
+},
+{
 "id": "ray-lanonte",
 "role": "Invité"
+},
+{
+"id": "martin-busuttil",
+"role": "Chroniqueur"
 }
 ],
 "predictions": 2
@@ -36047,7 +36047,7 @@
 "role": "Panelliste"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -36680,7 +36680,7 @@
 "role": "Panelliste"
 }
 ],
-"predictions": 0,
+"predictions": 3,
 "pays": "US"
 },
 {
@@ -39161,7 +39161,7 @@
 "role": "Extrait"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -40473,7 +40473,7 @@
 "role": "Journaliste"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -56368,7 +56368,7 @@
 "role": "Panelliste"
 }
 ],
-"predictions": 0,
+"predictions": 2,
 "pays": "US"
 },
 {
@@ -57433,7 +57433,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 2,
 "pays": "US"
 },
 {
@@ -59134,7 +59134,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 2,
 "pays": "US"
 },
 {
@@ -59283,7 +59283,7 @@
 "role": "Journaliste"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -62045,7 +62045,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -63323,7 +63323,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 2,
 "pays": "US"
 },
 {
@@ -64393,7 +64393,7 @@
 "role": "Journaliste"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -65407,7 +65407,7 @@
 "role": "Journaliste"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -66581,7 +66581,7 @@
 "role": "Animation"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -67799,7 +67799,7 @@
 "role": "Journaliste"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -67828,7 +67828,7 @@
 "role": "Animation"
 }
 ],
-"predictions": 0,
+"predictions": 3,
 "pays": "US"
 },
 {
@@ -68955,7 +68955,7 @@
 "role": "Journaliste"
 }
 ],
-"predictions": 0,
+"predictions": 5,
 "pays": "US"
 },
 {
@@ -72422,7 +72422,7 @@
 "role": "Extrait"
 }
 ],
-"predictions": 0,
+"predictions": 4,
 "pays": "US"
 },
 {
@@ -73403,7 +73403,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 3,
 "pays": "US"
 },
 {
@@ -73825,7 +73825,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -74838,7 +74838,7 @@
 "role": "Journaliste"
 }
 ],
-"predictions": 0,
+"predictions": 2,
 "pays": "US"
 },
 {
@@ -75819,7 +75819,7 @@
 "role": "Journaliste"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -76884,7 +76884,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 6,
 "pays": "US"
 },
 {
@@ -78894,7 +78894,7 @@
 "role": "Animation"
 }
 ],
-"predictions": 0,
+"predictions": 3,
 "pays": "US"
 },
 {
@@ -80929,14 +80929,6 @@
 "url": "https://transcripts.cnn.com/show/cnc/date/2026-10-22/segment/01",
 "participants": [
 {
-"id": "mike-rogers",
-"role": "Invité"
-},
-{
-"id": "abdul-el-sayed",
-"role": "Invité"
-},
-{
 "id": "sara-sidner",
 "role": "Animation"
 },
@@ -80990,6 +80982,14 @@
 },
 {
 "id": "hamilton",
+"role": "Invité"
+},
+{
+"id": "mike-rogers",
+"role": "Invité"
+},
+{
+"id": "abdul-el-sayed",
 "role": "Invité"
 },
 {
@@ -81351,7 +81351,7 @@
 "role": "Journaliste"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -83500,7 +83500,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -83701,7 +83701,7 @@
 "role": "Journaliste"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -84454,7 +84454,7 @@
 "role": "Journaliste"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -84816,7 +84816,7 @@
 "role": "Extrait"
 }
 ],
-"predictions": 0,
+"predictions": 3,
 "pays": "US"
 },
 {
@@ -86153,7 +86153,7 @@
 "role": "Journaliste"
 }
 ],
-"predictions": 0,
+"predictions": 2,
 "pays": "US"
 },
 {
@@ -86922,7 +86922,7 @@
 "role": "Journaliste"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -87891,7 +87891,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -89033,7 +89033,7 @@
 "role": "Journaliste"
 }
 ],
-"predictions": 0,
+"predictions": 4,
 "pays": "US"
 },
 {
@@ -91278,7 +91278,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -92507,7 +92507,7 @@
 "role": "Journaliste"
 }
 ],
-"predictions": 0,
+"predictions": 3,
 "pays": "US"
 },
 {
@@ -93637,14 +93637,6 @@
 "url": "https://rss.amperwave.net/v2/feed/audacynetwork/0de245fc788f7cc7217bf330228d09f4",
 "participants": [
 {
-"id": "kyle-kondik",
-"role": "Panelliste"
-},
-{
-"id": "caitlin-huey-burns",
-"role": "Journaliste"
-},
-{
 "id": "major-garrett",
 "role": "Animation"
 },
@@ -93663,9 +93655,17 @@
 {
 "id": "aaron-mcguire",
 "role": "Panelliste"
+},
+{
+"id": "kyle-kondik",
+"role": "Panelliste"
+},
+{
+"id": "caitlin-huey-burns",
+"role": "Journaliste"
 }
 ],
-"predictions": 0,
+"predictions": 2,
 "pays": "US"
 },
 {
@@ -94310,7 +94310,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 2,
 "pays": "US"
 },
 {
@@ -94375,7 +94375,7 @@
 "role": "Journaliste"
 }
 ],
-"predictions": 0,
+"predictions": 2,
 "pays": "US"
 },
 {
@@ -95396,7 +95396,7 @@
 "role": "Journaliste"
 }
 ],
-"predictions": 0,
+"predictions": 2,
 "pays": "US"
 },
 {
@@ -95795,7 +95795,7 @@
 "role": "Extrait"
 }
 ],
-"predictions": 0,
+"predictions": 2,
 "pays": "US"
 },
 {
@@ -99531,7 +99531,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 3,
 "pays": "US"
 },
 {
@@ -100544,7 +100544,7 @@
 "role": "Animation"
 }
 ],
-"predictions": 0,
+"predictions": 3,
 "pays": "US"
 },
 {
@@ -100995,7 +100995,7 @@
 "role": "Journaliste"
 }
 ],
-"predictions": 0,
+"predictions": 3,
 "pays": "US"
 },
 {
@@ -101776,7 +101776,7 @@
 "role": "Animation"
 }
 ],
-"predictions": 0,
+"predictions": 2,
 "pays": "US"
 },
 {
@@ -102869,7 +102869,7 @@
 "role": "Panelliste"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -103898,7 +103898,7 @@
 "role": "Journaliste"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -104067,7 +104067,7 @@
 "role": "Panelliste"
 }
 ],
-"predictions": 0,
+"predictions": 2,
 "pays": "US"
 },
 {
@@ -106059,7 +106059,7 @@
 "role": "Journaliste"
 }
 ],
-"predictions": 0,
+"predictions": 2,
 "pays": "US"
 },
 {
@@ -106124,7 +106124,7 @@
 "role": "Animation"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -107213,7 +107213,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -108254,7 +108254,7 @@
 "role": "Journaliste"
 }
 ],
-"predictions": 0,
+"predictions": 2,
 "pays": "US"
 },
 {
@@ -110285,7 +110285,7 @@
 "role": "Journaliste"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -111281,7 +111281,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 2,
 "pays": "US"
 },
 {
@@ -111478,7 +111478,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 4,
 "pays": "US"
 },
 {
@@ -117007,7 +117007,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -118080,7 +118080,7 @@
 "role": "Panelliste"
 }
 ],
-"predictions": 0,
+"predictions": 3,
 "pays": "US"
 },
 {
@@ -119041,7 +119041,7 @@
 "role": "Chroniqueur"
 }
 ],
-"predictions": 0,
+"predictions": 2,
 "pays": "US"
 },
 {
@@ -121065,7 +121065,7 @@
 "role": "Chroniqueur"
 }
 ],
-"predictions": 0,
+"predictions": 2,
 "pays": "US"
 },
 {
@@ -123016,7 +123016,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -124153,7 +124153,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -125811,7 +125811,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 2,
 "pays": "US"
 },
 {
@@ -126407,7 +126407,7 @@
 "role": "Animation"
 }
 ],
-"predictions": 0,
+"predictions": 2,
 "pays": "US"
 },
 {
@@ -127448,7 +127448,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -128277,7 +128277,7 @@
 "role": "Panelliste"
 }
 ],
-"predictions": 0,
+"predictions": 4,
 "pays": "US"
 },
 {
@@ -130271,7 +130271,7 @@
 "role": "Journaliste"
 }
 ],
-"predictions": 0,
+"predictions": 3,
 "pays": "US"
 },
 {
@@ -130980,7 +130980,7 @@
 "role": "Journaliste"
 }
 ],
-"predictions": 0,
+"predictions": 3,
 "pays": "US"
 },
 {
@@ -132031,7 +132031,7 @@
 "role": "Extrait"
 }
 ],
-"predictions": 0,
+"predictions": 2,
 "pays": "US"
 },
 {
@@ -133021,7 +133021,7 @@
 "role": "Journaliste"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -135247,7 +135247,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -135521,7 +135521,7 @@
 "role": "Journaliste"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -137374,7 +137374,7 @@
 "role": "Animation"
 }
 ],
-"predictions": 0,
+"predictions": 2,
 "pays": "US"
 },
 {
@@ -138312,7 +138312,7 @@
 "role": "Journaliste"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -139446,7 +139446,7 @@
 "role": "Journaliste"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -140107,7 +140107,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -141069,7 +141069,7 @@
 "role": "Panelliste"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -141994,7 +141994,7 @@
 "role": "Animation"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -142864,7 +142864,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -143041,7 +143041,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -145713,7 +145713,7 @@
 "role": "Journaliste"
 }
 ],
-"predictions": 0,
+"predictions": 3,
 "pays": "US"
 },
 {
@@ -146418,7 +146418,7 @@
 "role": "Chroniqueur"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -148103,7 +148103,7 @@
 "role": "Panelliste"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -148945,7 +148945,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 3,
 "pays": "US"
 },
 {
@@ -151898,7 +151898,7 @@
 "role": "Journaliste"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -152755,7 +152755,7 @@
 "role": "Journaliste"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -153489,7 +153489,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 2,
 "pays": "US"
 },
 {
@@ -157742,7 +157742,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 6,
 "pays": "US"
 },
 {
@@ -161060,7 +161060,7 @@
 "role": "Extrait"
 }
 ],
-"predictions": 0,
+"predictions": 3,
 "pays": "US"
 },
 {
@@ -161801,7 +161801,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 2,
 "pays": "US"
 },
 {
@@ -166109,7 +166109,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 4,
 "pays": "US"
 },
 {
@@ -170569,7 +170569,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 7,
 "pays": "US"
 },
 {
@@ -179659,7 +179659,7 @@
 "role": "Extrait"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -180421,7 +180421,7 @@
 "role": "Extrait"
 }
 ],
-"predictions": 0,
+"predictions": 2,
 "pays": "US"
 },
 {
@@ -190410,7 +190410,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 4,
 "pays": "US"
 },
 {
@@ -196682,7 +196682,7 @@
 "role": "Extrait"
 }
 ],
-"predictions": 0,
+"predictions": 4,
 "pays": "US"
 },
 {
@@ -197319,16 +197319,16 @@
 "role": "Extrait"
 },
 {
+"id": "kinder",
+"role": "Extrait"
+},
+{
 "id": "osterholm",
 "role": "Invité"
 },
 {
 "id": "sanger",
 "role": "Invité"
-},
-{
-"id": "kinder",
-"role": "Extrait"
 }
 ],
 "predictions": 1,
@@ -212977,7 +212977,7 @@
 "role": "Journaliste"
 }
 ],
-"predictions": 0,
+"predictions": 3,
 "pays": "US"
 },
 {
@@ -217395,7 +217395,7 @@
 "role": "Journaliste"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -218337,7 +218337,7 @@
 "role": "Extrait"
 }
 ],
-"predictions": 0,
+"predictions": 2,
 "pays": "US"
 },
 {
@@ -223796,7 +223796,7 @@
 "role": "Animation"
 }
 ],
-"predictions": 0,
+"predictions": 2,
 "pays": "US"
 },
 {
@@ -228974,7 +228974,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 2,
 "pays": "US"
 },
 {
@@ -232184,7 +232184,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -238885,7 +238885,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -244091,7 +244091,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 2,
 "pays": "US"
 },
 {
@@ -244759,7 +244759,7 @@
 "role": "Animation"
 }
 ],
-"predictions": 0,
+"predictions": 5,
 "pays": "US"
 },
 {
@@ -250022,7 +250022,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 7,
 "pays": "US"
 },
 {
@@ -252659,7 +252659,7 @@
 "role": "Animation"
 }
 ],
-"predictions": 0
+"predictions": 2
 },
 {
 "video_id": "rss_2c17105fa713",
@@ -254599,24 +254599,24 @@
 "url": "https://www.youtube.com/watch?v=0jtVwJinA08",
 "participants": [
 {
-"id": "marc-laurendeau",
-"role": "Invité"
-},
-{
-"id": "pierre-gince",
-"role": "Invité"
+"id": "marie-josee-turcotte",
+"role": "Journaliste"
 },
 {
 "id": "liza-frulla",
 "role": "Invité"
 },
 {
-"id": "marie-josee-turcotte",
+"id": "anne-marie-dussault",
+"role": "Animation"
+},
+{
+"id": "marc-laurendeau",
 "role": "Invité"
 },
 {
-"id": "anne-marie-dussault",
-"role": "Animation"
+"id": "pierre-gince",
+"role": "Invité"
 }
 ],
 "predictions": 1
@@ -255700,7 +255700,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 4,
 "pays": "US"
 },
 {
@@ -260789,7 +260789,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 2,
 "pays": "US"
 },
 {
@@ -261011,7 +261011,7 @@
 "role": "Animation"
 }
 ],
-"predictions": 0
+"predictions": 1
 },
 {
 "video_id": "rss_9493855f45b5",
@@ -265908,7 +265908,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 3,
 "pays": "US"
 },
 {
@@ -269078,7 +269078,7 @@
 "role": "Extrait"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -274594,7 +274594,7 @@
 "role": "Animation"
 }
 ],
-"predictions": 0
+"predictions": 1
 },
 {
 "video_id": "rss_2ed82b9f6191",
@@ -275418,7 +275418,7 @@
 "role": "Journaliste"
 }
 ],
-"predictions": 0,
+"predictions": 1,
 "pays": "US"
 },
 {
@@ -276351,7 +276351,7 @@
 "role": "Invité"
 }
 ],
-"predictions": 0,
+"predictions": 2,
 "pays": "US"
 },
 {
@@ -286627,7 +286627,7 @@
 "role": "Extrait"
 }
 ],
-"predictions": 0,
+"predictions": 6,
 "pays": "US"
 },
 {
@@ -287930,7 +287930,7 @@
 "role": "Animation"
 }
 ],
-"predictions": 0
+"predictions": 3
 },
 {
 "video_id": "rss_6c9432273442",
@@ -296481,12 +296481,12 @@
 "url": "https://transcripts.cnn.com/show/cnc/date/2025-12-22/segment/06",
 "participants": [
 {
-"id": "pete-muntean",
-"role": "Journaliste"
-},
-{
 "id": "ed-burns",
 "role": "Invité"
+},
+{
+"id": "pete-muntean",
+"role": "Journaliste"
 },
 {
 "id": "john-berman",
@@ -528148,6 +528148,10 @@
 "url": "https://transcripts.cnn.com/show/cnc/date/2024-07-11/segment/10",
 "participants": [
 {
+"id": "jessica-dean",
+"role": "Animation"
+},
+{
 "id": "wiley-nickel",
 "role": "Invité"
 },
@@ -528173,10 +528177,6 @@
 },
 {
 "id": "kevin-roberts",
-"role": "Extrait"
-},
-{
-"id": "jessica-dean",
 "role": "Extrait"
 },
 {
@@ -637056,18 +637056,6 @@
 "url": "https://transcripts.cnn.com/show/cnc/date/2023-10-26/segment/10",
 "participants": [
 {
-"id": "boris-sanchez",
-"role": "Animation"
-},
-{
-"id": "nic-robertson",
-"role": "Journaliste"
-},
-{
-"id": "gershon-baskin",
-"role": "Invité"
-},
-{
 "id": "john-berman",
 "role": "Animation"
 },
@@ -637078,6 +637066,18 @@
 {
 "id": "gustavo-valdes",
 "role": "Journaliste"
+},
+{
+"id": "boris-sanchez",
+"role": "Animation"
+},
+{
+"id": "nic-robertson",
+"role": "Journaliste"
+},
+{
+"id": "gershon-baskin",
+"role": "Invité"
 }
 ],
 "predictions": 0,
@@ -646505,6 +646505,14 @@
 "url": "https://transcripts.cnn.com/show/cnc/date/2023-10-03/segment/01",
 "participants": [
 {
+"id": "ron-brownstein",
+"role": "Extrait"
+},
+{
+"id": "jake-tapper",
+"role": "Extrait"
+},
+{
 "id": "kate-bolduan",
 "role": "Animation"
 },
@@ -646519,14 +646527,6 @@
 {
 "id": "brynn-gingras",
 "role": "Journaliste"
-},
-{
-"id": "ron-brownstein",
-"role": "Extrait"
-},
-{
-"id": "jake-tapper",
-"role": "Extrait"
 },
 {
 "id": "kristen-holmes",
@@ -656739,18 +656739,6 @@
 "url": "https://transcripts.cnn.com/show/cnc/date/2023-09-12/segment/07",
 "participants": [
 {
-"id": "danny-freeman",
-"role": "Journaliste"
-},
-{
-"id": "paula-hancocks",
-"role": "Journaliste"
-},
-{
-"id": "ben-wedeman",
-"role": "Journaliste"
-},
-{
 "id": "brianna-keilar",
 "role": "Animation"
 },
@@ -656773,6 +656761,18 @@
 {
 "id": "matt-gaetz",
 "role": "Invité"
+},
+{
+"id": "danny-freeman",
+"role": "Journaliste"
+},
+{
+"id": "paula-hancocks",
+"role": "Journaliste"
+},
+{
+"id": "ben-wedeman",
+"role": "Journaliste"
 },
 {
 "id": "nancy-mace",
@@ -801421,7 +801421,7 @@
 "ezechiel-dragomir-mia": "Ézéchiel Dragomir-Mia"
 },
 "metadata": {
-"updated_at": "2026-12-31T06:20:00+00:00",
+"updated_at": "2026-12-31T14:17:35+00:00",
 "source_label": "Fabric · lakehouse youtube (Silver) et ref_predictometre"
 }
 }
