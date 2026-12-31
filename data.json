@@ -296236,7 +296236,7 @@
 "url": "https://www.npr.org/2026/12/22/nx-s1-6088062/has-president-trump-lost-his-grip-on-the-gop",
 "type_contenu": "Balado",
 "date_publication": "2026-12-22",
-"langue": "fr"
+"langue": "en"
 },
 {
 "source_id": "SRC-rss_322318e9be43",
@@ -296245,7 +296245,7 @@
 "url": "https://www.nbcnews.com",
 "type_contenu": "Balado",
 "date_publication": "2026-12-22",
-"langue": "fr"
+"langue": "en"
 },
 {
 "source_id": "SRC-rss_6a8fec9bb977",
@@ -296272,7 +296272,7 @@
 "url": "https://www.pbs.org/newshour/feeds/rss/podcasts/show",
 "type_contenu": "Balado",
 "date_publication": "2026-12-22",
-"langue": "fr"
+"langue": "en"
 },
 {
 "source_id": "SRC-rss_76baefc8ddf8",
@@ -296290,7 +296290,7 @@
 "url": "https://www.npr.org/2026/12/24/nx-s1-6080201/how-much-can-a-democratic-congress-do-on-the-economy",
 "type_contenu": "Balado",
 "date_publication": "2026-12-24",
-"langue": "fr"
+"langue": "en"
 },
 {
 "source_id": "SRC-rss_9b41a599752e",
@@ -296299,7 +296299,7 @@
 "url": "https://www.pbs.org/newshour/feeds/rss/podcasts/show",
 "type_contenu": "Balado",
 "date_publication": "2026-12-25",
-"langue": "fr"
+"langue": "en"
 },
 {
 "source_id": "SRC-rss_44cda0f6d81c",
@@ -296308,7 +296308,7 @@
 "url": "https://www.pbs.org/weta/washingtonweek/video/2026/12/washington-week-with-the-atlantic-full-episode-122526",
 "type_contenu": "Balado",
 "date_publication": "2026-12-26",
-"langue": "fr"
+"langue": "en"
 },
 {
 "source_id": "SRC-rss_454d511226ee",
@@ -296317,7 +296317,7 @@
 "url": "https://rss.amperwave.net/v2/feed/audacynetwork/1f7cbcf4fc75edeae6e4b9e605092da5",
 "type_contenu": "Balado",
 "date_publication": "2026-12-27",
-"langue": "fr"
+"langue": "en"
 },
 {
 "source_id": "SRC-rss_55a8ca53fcd5",
@@ -296461,7 +296461,7 @@
 "url": "https://www.pbs.org/newshour/feeds/rss/podcasts/show",
 "type_contenu": "Balado",
 "date_publication": "2026-12-24",
-"langue": "fr"
+"langue": "en"
 }
 ],
 "proofs": [
@@ -303970,7 +303970,7 @@
 {
 "intervenant_id": "aaron-klein",
 "nom_public": "Aaron Klein",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "FORMER U.S. DEPUTY ASSISTANT TREASURY SECRETARY (selon CNN, le 2023-05-01)",
 "organisation": "",
 "pays": "",
@@ -303990,7 +303990,7 @@
 {
 "intervenant_id": "abdul-el-sayed",
 "nom_public": "Abdul El-Sayed",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "MICHIGAN SENATE CANDIDATE (selon CNN, le 2026-11-02)",
 "organisation": "",
 "pays": "",
@@ -304000,7 +304000,7 @@
 {
 "intervenant_id": "abigail-spanberger",
 "nom_public": "Abigail Spanberger",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -304020,7 +304020,7 @@
 {
 "intervenant_id": "adam-hamilton",
 "nom_public": "Adam Hamilton",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "(D) U.S. SENATOR-ELECT FROM KANSAS (selon CNN, le 2026-11-09)",
 "organisation": "",
 "pays": "",
@@ -304040,7 +304040,7 @@
 {
 "intervenant_id": "adam-kinzinger",
 "nom_public": "Adam Kinzinger",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "(D) FORMER U.S. REPRESENTATIVE (selon CNN, le 2023-06-09)",
 "organisation": "",
 "pays": "",
@@ -304050,7 +304050,7 @@
 {
 "intervenant_id": "adam-smith",
 "nom_public": "Adam Smith",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -304080,7 +304080,7 @@
 {
 "intervenant_id": "aguilar",
 "nom_public": "Aguilar",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -304160,7 +304160,7 @@
 {
 "intervenant_id": "alan-desousa",
 "nom_public": "Alan DeSousa",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -304210,7 +304210,7 @@
 {
 "intervenant_id": "alex-boissonneault",
 "nom_public": "Alex Boissonneault",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -304270,7 +304270,7 @@
 {
 "intervenant_id": "alexandre-boulerice",
 "nom_public": "Alexandre Boulerice",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -304350,7 +304350,7 @@
 {
 "intervenant_id": "alexis-deschenes",
 "nom_public": "Alexis Deschênes",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -304420,7 +304420,7 @@
 {
 "intervenant_id": "alsobrooks",
 "nom_public": "Alsobrooks",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -304490,7 +304490,7 @@
 {
 "intervenant_id": "ami-bera",
 "nom_public": "Ami Bera",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -304500,7 +304500,7 @@
 {
 "intervenant_id": "amo",
 "nom_public": "Amo",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -304510,7 +304510,7 @@
 {
 "intervenant_id": "amos-hochstein",
 "nom_public": "Amos Hochstein",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "FORMER SENIOR ADVISER TO PRESIDENT BIDEN (selon CNN, le 2026-03-10)",
 "organisation": "",
 "pays": "",
@@ -304520,7 +304520,7 @@
 {
 "intervenant_id": "amy-klobuchar",
 "nom_public": "Amy Klobuchar",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -304540,7 +304540,7 @@
 {
 "intervenant_id": "anders-vistisen",
 "nom_public": "Anders Vistisen",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "EUROPEAN PARLIAMENT MEMBER (selon CNN, le 2025-03-28)",
 "organisation": "",
 "pays": "",
@@ -304560,7 +304560,7 @@
 {
 "intervenant_id": "andre-fortin",
 "nom_public": "André Fortin",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -304600,7 +304600,7 @@
 {
 "intervenant_id": "andy-beshear",
 "nom_public": "Andy Beshear",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "(D) KENTUCKY (selon CNN, le 2026-11-13)",
 "organisation": "",
 "pays": "",
@@ -304610,7 +304610,7 @@
 {
 "intervenant_id": "andy-beshear-kentucky",
 "nom_public": "Andy Beshear Kentucky",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -304620,7 +304620,7 @@
 {
 "intervenant_id": "andy-lipow",
 "nom_public": "Andy Lipow",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "PRESIDENT, LIPOW OIL ASSOCIATES (selon CNN, le 2026-01-12)",
 "organisation": "",
 "pays": "",
@@ -304630,7 +304630,7 @@
 {
 "intervenant_id": "angela-alsobrooks",
 "nom_public": "Angela Alsobrooks",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -304650,7 +304650,7 @@
 {
 "intervenant_id": "angie-nixon",
 "nom_public": "Angie Nixon",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "FLORIDA SENATE CANDIDATE (selon CNN, le 2026-08-19)",
 "organisation": "",
 "pays": "",
@@ -304660,7 +304660,7 @@
 {
 "intervenant_id": "angus-king",
 "nom_public": "Angus King",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -304760,7 +304760,7 @@
 {
 "intervenant_id": "ansari",
 "nom_public": "Ansari",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -304870,7 +304870,7 @@
 {
 "intervenant_id": "aref-salem",
 "nom_public": "Aref Salem",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -304930,7 +304930,7 @@
 {
 "intervenant_id": "auchincloss",
 "nom_public": "Auchincloss",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -305000,7 +305000,7 @@
 {
 "intervenant_id": "bacon",
 "nom_public": "Bacon",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -305070,7 +305070,7 @@
 {
 "intervenant_id": "baumgartner",
 "nom_public": "Baumgartner",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -305080,7 +305080,7 @@
 {
 "intervenant_id": "beatty",
 "nom_public": "Beatty",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -305200,7 +305200,7 @@
 {
 "intervenant_id": "benjamin-netanyahou",
 "nom_public": "Benjamin Netanyahou",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -305220,7 +305220,7 @@
 {
 "intervenant_id": "benoit-charette",
 "nom_public": "Benoit Charette",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -305290,7 +305290,7 @@
 {
 "intervenant_id": "bera",
 "nom_public": "Bera",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -305310,7 +305310,7 @@
 {
 "intervenant_id": "bernard-drinville",
 "nom_public": "Bernard Drinville",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -305330,7 +305330,7 @@
 {
 "intervenant_id": "bernie-moreno",
 "nom_public": "Bernie Moreno",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -305350,7 +305350,7 @@
 {
 "intervenant_id": "beshear",
 "nom_public": "Beshear",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -305380,7 +305380,7 @@
 {
 "intervenant_id": "biggs",
 "nom_public": "Biggs",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -305400,7 +305400,7 @@
 {
 "intervenant_id": "bill-keating",
 "nom_public": "Bill Keating",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -305440,7 +305440,7 @@
 {
 "intervenant_id": "blumenthal",
 "nom_public": "Blumenthal",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -305450,7 +305450,7 @@
 {
 "intervenant_id": "bob-ferguson",
 "nom_public": "Bob Ferguson",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "(D) WASHINGTON (selon CNN, le 2026-11-23)",
 "organisation": "",
 "pays": "",
@@ -305480,7 +305480,7 @@
 {
 "intervenant_id": "bob-mcnally",
 "nom_public": "Bob McNally",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "PRESIDENT, RAPIDAN GROUP (selon CNN, le 2026-01-06)",
 "organisation": "",
 "pays": "",
@@ -305500,7 +305500,7 @@
 {
 "intervenant_id": "bob-ross",
 "nom_public": "Bob Ross",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "PRESIDENT, GREATER TOPEKA CHAMBER OF COMMERCE (selon CNN, le 2026-11-02)",
 "organisation": "",
 "pays": "",
@@ -305540,7 +305540,7 @@
 {
 "intervenant_id": "booker",
 "nom_public": "Booker",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -305670,7 +305670,7 @@
 {
 "intervenant_id": "bresnahan",
 "nom_public": "Bresnahan",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -305700,7 +305700,7 @@
 {
 "intervenant_id": "brian-fitzpatrick",
 "nom_public": "Brian Fitzpatrick",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "INTELLIGENCE COMMITTEE (selon CNN, le 2026-12-04)",
 "organisation": "",
 "pays": "",
@@ -305780,7 +305780,7 @@
 {
 "intervenant_id": "brig-gen-ty-seidule",
 "nom_public": "Brig. Gen. Ty Seidule",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "U.S. ARMY (RET.) (selon CNN, le 2026-11-10)",
 "organisation": "",
 "pays": "",
@@ -305790,7 +305790,7 @@
 {
 "intervenant_id": "brigadier-general-mark-kimmitt",
 "nom_public": "Brigadier General Mark Kimmitt",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "U.S. ARMY (RET.) (selon CNN, le 2024-08-20)",
 "organisation": "",
 "pays": "",
@@ -305820,7 +305820,7 @@
 {
 "intervenant_id": "brooke-rollins",
 "nom_public": "Brooke Rollins",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "SECRETARY OF AGRICULTURE (selon CNN, le 2026-12-03)",
 "organisation": "",
 "pays": "",
@@ -305860,7 +305860,7 @@
 {
 "intervenant_id": "bruno-marchand",
 "nom_public": "Bruno Marchand",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -305900,7 +305900,7 @@
 {
 "intervenant_id": "buddy-carter",
 "nom_public": "Buddy Carter",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "(R-GA) (selon CNN, le 2026-11-10)",
 "organisation": "",
 "pays": "",
@@ -306020,7 +306020,7 @@
 {
 "intervenant_id": "carlos-gimenez",
 "nom_public": "Carlos Gimenez",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -306060,7 +306060,7 @@
 {
 "intervenant_id": "caroline-proulx",
 "nom_public": "Caroline Proulx",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -306120,7 +306120,7 @@
 {
 "intervenant_id": "catherine-fournier",
 "nom_public": "Catherine Fournier",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -306270,7 +306270,7 @@
 {
 "intervenant_id": "charles-milliard",
 "nom_public": "Charles Milliard",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -306350,7 +306350,7 @@
 {
 "intervenant_id": "chellie-pingree",
 "nom_public": "Chellie Pingree",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -306410,7 +306410,7 @@
 {
 "intervenant_id": "chris-coons",
 "nom_public": "Chris Coons",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "FOREIGN RELATIONS COMMITTEE (selon CNN, le 2026-11-09)",
 "organisation": "",
 "pays": "",
@@ -306420,7 +306420,7 @@
 {
 "intervenant_id": "chris-hahn",
 "nom_public": "Chris Hahn",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "FORMER SENIOR AIDE TO SEN. CHUCK SCHUMER (selon CNN, le 2026-11-16)",
 "organisation": "",
 "pays": "",
@@ -306440,7 +306440,7 @@
 {
 "intervenant_id": "chris-sununu",
 "nom_public": "Chris Sununu",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "PRESIDENT AND CEO, AIRLINES OF AMERICA (selon CNN, le 2026-11-16)",
 "organisation": "",
 "pays": "",
@@ -306460,7 +306460,7 @@
 {
 "intervenant_id": "chris-wright",
 "nom_public": "Chris Wright",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "ENERGY SECRETARY (selon CNN, le 2025-09-25)",
 "organisation": "",
 "pays": "",
@@ -306470,7 +306470,7 @@
 {
 "intervenant_id": "chrissy-houlahan",
 "nom_public": "Chrissy Houlahan",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -306480,7 +306480,7 @@
 {
 "intervenant_id": "christ-wright",
 "nom_public": "Christ Wright",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "ENERGY SECRETARY (selon CNN, le 2026-03-12)",
 "organisation": "",
 "pays": "",
@@ -306600,7 +306600,7 @@
 {
 "intervenant_id": "christine-frechette",
 "nom_public": "Christine Fréchette",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -306610,7 +306610,7 @@
 {
 "intervenant_id": "christine-normandin",
 "nom_public": "Christine Normandin",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -306620,7 +306620,7 @@
 {
 "intervenant_id": "christine-quinn",
 "nom_public": "Christine Quinn",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "PRESIDENT AND CEO, WIN (selon CNN, le 2026-12-10)",
 "organisation": "",
 "pays": "",
@@ -306650,7 +306650,7 @@
 {
 "intervenant_id": "chu",
 "nom_public": "Chu",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -306660,7 +306660,7 @@
 {
 "intervenant_id": "chuck-grassley",
 "nom_public": "Chuck Grassley",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -306670,7 +306670,7 @@
 {
 "intervenant_id": "chuck-schumer",
 "nom_public": "Chuck Schumer",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -306690,7 +306690,7 @@
 {
 "intervenant_id": "cindy-holscher",
 "nom_public": "Cindy Holscher",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "(D) KANSAS GOVERNOR CANDIDATE (selon CNN, le 2026-10-19)",
 "organisation": "",
 "pays": "",
@@ -306700,7 +306700,7 @@
 {
 "intervenant_id": "cisneros",
 "nom_public": "Cisneros",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -306780,7 +306780,7 @@
 {
 "intervenant_id": "claude-villeneuve",
 "nom_public": "Claude Villeneuve",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -306800,7 +306800,7 @@
 {
 "intervenant_id": "clement-gignac",
 "nom_public": "Clément Gignac",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -306880,7 +306880,7 @@
 {
 "intervenant_id": "coons",
 "nom_public": "Coons",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -306890,7 +306890,7 @@
 {
 "intervenant_id": "cory-booker",
 "nom_public": "Cory Booker",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -306900,7 +306900,7 @@
 {
 "intervenant_id": "cotton",
 "nom_public": "Cotton",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -306940,7 +306940,7 @@
 {
 "intervenant_id": "crow",
 "nom_public": "Crow",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -306950,7 +306950,7 @@
 {
 "intervenant_id": "cruz",
 "nom_public": "Cruz",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -306960,7 +306960,7 @@
 {
 "intervenant_id": "cuellar",
 "nom_public": "Cuellar",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -307020,7 +307020,7 @@
 {
 "intervenant_id": "dan-crenshaw",
 "nom_public": "Dan Crenshaw",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -307030,7 +307030,7 @@
 {
 "intervenant_id": "dan-goldman",
 "nom_public": "Dan Goldman",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -307050,7 +307050,7 @@
 {
 "intervenant_id": "dan-koh",
 "nom_public": "Dan Koh",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "MASSACHUSETTS CONGRESSMAN-ELECT (selon CNN, le 2026-11-09)",
 "organisation": "",
 "pays": "",
@@ -307060,7 +307060,7 @@
 {
 "intervenant_id": "dan-osborne",
 "nom_public": "Dan Osborne",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "(I) NEBRASKA SENATE CANDIDATE (selon CNN, le 2026-10-06)",
 "organisation": "",
 "pays": "",
@@ -307080,7 +307080,7 @@
 {
 "intervenant_id": "dana-white",
 "nom_public": "Dana White",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "PRESIDENT AND CEO, UFC (selon CNN, le 2026-06-03)",
 "organisation": "",
 "pays": "",
@@ -307150,7 +307150,7 @@
 {
 "intervenant_id": "daniella-diaz",
 "nom_public": "Daniella Diaz",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "CONGRESSIONAL REPORTER, NOTUS (selon CNN, le 2026-04-13)",
 "organisation": "",
 "pays": "",
@@ -307160,7 +307160,7 @@
 {
 "intervenant_id": "danielle-diaz",
 "nom_public": "Danielle Diaz",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "CONGRESSIONAL CORRESPONDENT, NOTUS (selon CNN, le 2026-02-16)",
 "organisation": "",
 "pays": "",
@@ -307220,7 +307220,7 @@
 {
 "intervenant_id": "dave-min",
 "nom_public": "Dave Min",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "OVERSIGHT COMMITTEE (selon CNN, le 2026-12-01)",
 "organisation": "",
 "pays": "",
@@ -307280,7 +307280,7 @@
 {
 "intervenant_id": "david-eby",
 "nom_public": "David Eby",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "BRITISH COLUMBIA PREMIER (selon CNN, le 2026-08-19)",
 "organisation": "",
 "pays": "",
@@ -307320,7 +307320,7 @@
 {
 "intervenant_id": "david-jolly",
 "nom_public": "David Jolly",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "(D) FLORIDA GOVERNOR CANDIDATE (selon CNN, le 2026-08-19)",
 "organisation": "",
 "pays": "",
@@ -307340,7 +307340,7 @@
 {
 "intervenant_id": "david-mcguinty",
 "nom_public": "David McGuinty",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "CANADIAN MINISTER OF PUBLIC SAFETY (selon CNN, le 2025-02-04)",
 "organisation": "",
 "pays": "",
@@ -307350,7 +307350,7 @@
 {
 "intervenant_id": "david-min",
 "nom_public": "David Min",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -307400,7 +307400,7 @@
 {
 "intervenant_id": "david-smolansky",
 "nom_public": "David Smolansky",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "VENEZUELAN OPPOSITION POLITICIAN (selon CNN, le 2025-12-02)",
 "organisation": "",
 "pays": "",
@@ -307500,7 +307500,7 @@
 {
 "intervenant_id": "deb-haaland",
 "nom_public": "Deb Haaland",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "NEW MEXICO-CONGRESSWOMAN ELECT (selon CNN, le 2018-11-18)",
 "organisation": "",
 "pays": "",
@@ -307520,7 +307520,7 @@
 {
 "intervenant_id": "debbie-dingell",
 "nom_public": "Debbie Dingell",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -307530,7 +307530,7 @@
 {
 "intervenant_id": "debbie-wasserman-schultz",
 "nom_public": "Debbie Wasserman Schultz",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -307550,7 +307550,7 @@
 {
 "intervenant_id": "delbene",
 "nom_public": "Delbene",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -307690,7 +307690,7 @@
 {
 "intervenant_id": "dick-durbin",
 "nom_public": "Dick Durbin",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -307710,7 +307710,7 @@
 {
 "intervenant_id": "dingell",
 "nom_public": "Dingell",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -307730,7 +307730,7 @@
 {
 "intervenant_id": "dominic-leblanc",
 "nom_public": "Dominic LeBlanc",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -307840,7 +307840,7 @@
 {
 "intervenant_id": "don-bacon",
 "nom_public": "Don Bacon",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "(R-NE) (selon CNN, le 2026-11-09)",
 "organisation": "",
 "pays": "",
@@ -307870,7 +307870,7 @@
 {
 "intervenant_id": "donald-trump",
 "nom_public": "Donald Trump",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -307880,7 +307880,7 @@
 {
 "intervenant_id": "donalds",
 "nom_public": "Donalds",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -307900,7 +307900,7 @@
 {
 "intervenant_id": "doug-burgum",
 "nom_public": "Doug Burgum",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "PRESIDENTIAL CANDIDATE (selon CNN, le 2023-06-07)",
 "organisation": "",
 "pays": "",
@@ -307940,7 +307940,7 @@
 {
 "intervenant_id": "drew-dilkens",
 "nom_public": "Drew Dilkens",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "WINDSOR, ONTARIO (selon CNN, le 2026-02-10)",
 "organisation": "",
 "pays": "",
@@ -307980,7 +307980,7 @@
 {
 "intervenant_id": "ed-markey",
 "nom_public": "Ed Markey",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -308020,7 +308020,7 @@
 {
 "intervenant_id": "elfreth",
 "nom_public": "Elfreth",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -308040,7 +308040,7 @@
 {
 "intervenant_id": "eliott-rodriguez",
 "nom_public": "Eliott Rodriguez",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "FLORIDA CONGRESSIONAL CANDIDATE (selon CNN, le 2026-09-18)",
 "organisation": "",
 "pays": "",
@@ -308190,7 +308190,7 @@
 {
 "intervenant_id": "enrico-ciccone",
 "nom_public": "Enrico Ciccone",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -308230,7 +308230,7 @@
 {
 "intervenant_id": "eric-caire",
 "nom_public": "Éric Caire",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -308270,7 +308270,7 @@
 {
 "intervenant_id": "eric-duhaime",
 "nom_public": "Éric Duhaime",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -308290,7 +308290,7 @@
 {
 "intervenant_id": "eric-girard",
 "nom_public": "Éric Girard",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -308360,7 +308360,7 @@
 {
 "intervenant_id": "espen-barth-eide",
 "nom_public": "Espen Barth Eide",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "NORWEGIAN FOREIGN MINISTER (selon CNN, le 2026-09-22)",
 "organisation": "",
 "pays": "",
@@ -308550,7 +308550,7 @@
 {
 "intervenant_id": "fetterman",
 "nom_public": "Fetterman",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -308620,7 +308620,7 @@
 {
 "intervenant_id": "flood",
 "nom_public": "Flood",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -308660,7 +308660,7 @@
 {
 "intervenant_id": "france-elaine-duranceau",
 "nom_public": "France-Elaine Duranceau",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -308730,7 +308730,7 @@
 {
 "intervenant_id": "francis-rooney",
 "nom_public": "Francis Rooney",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "FORMER US REPRESENTATIVE (selon CNN, le 2023-09-14)",
 "organisation": "",
 "pays": "",
@@ -308760,7 +308760,7 @@
 {
 "intervenant_id": "francois-bonnardel",
 "nom_public": "François Bonnardel",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -308830,7 +308830,7 @@
 {
 "intervenant_id": "francois-philippe-champagne",
 "nom_public": "Francois-Philippe Champagne",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "CANADIAN FINANCE MINISTER (selon CNN, le 2026-08-26)",
 "organisation": "",
 "pays": "",
@@ -308890,7 +308890,7 @@
 {
 "intervenant_id": "frank-kendall",
 "nom_public": "Frank Kendall",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "U.S. SECRETARY OF THE AIR FORCE (selon CNN, le 2023-09-11)",
 "organisation": "",
 "pays": "",
@@ -308930,7 +308930,7 @@
 {
 "intervenant_id": "frederic-beauchemin",
 "nom_public": "Frédéric Beauchemin",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -309030,7 +309030,7 @@
 {
 "intervenant_id": "gabriel-nadeau-dubois",
 "nom_public": "Gabriel Nadeau-Dubois",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -309060,7 +309060,7 @@
 {
 "intervenant_id": "gallego",
 "nom_public": "Gallego",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -309080,7 +309080,7 @@
 {
 "intervenant_id": "garamendi",
 "nom_public": "Garamendi",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -309120,7 +309120,7 @@
 {
 "intervenant_id": "gary-peters",
 "nom_public": "Gary Peters",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -309130,7 +309130,7 @@
 {
 "intervenant_id": "gavin-newsom",
 "nom_public": "Gavin Newsom",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -309180,7 +309180,7 @@
 {
 "intervenant_id": "gen-randy-manner",
 "nom_public": "Gen. Randy Manner",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "U.S. ARMY (RET.) (selon CNN, le 2025-10-06)",
 "organisation": "",
 "pays": "",
@@ -309240,7 +309240,7 @@
 {
 "intervenant_id": "geoff-duncan",
 "nom_public": "Geoff Duncan",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "FORMER REPUBLICAN LT. GOVERNOR OF GEORGIA (selon CNN, le 2026-11-05)",
 "organisation": "",
 "pays": "",
@@ -309360,7 +309360,7 @@
 {
 "intervenant_id": "gilles-belanger",
 "nom_public": "Gilles Bélanger",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -309410,7 +309410,7 @@
 {
 "intervenant_id": "gimenez",
 "nom_public": "Gimenez",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -309440,7 +309440,7 @@
 {
 "intervenant_id": "glenn-ivey",
 "nom_public": "Glenn Ivey",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -309520,7 +309520,7 @@
 {
 "intervenant_id": "gottheimer",
 "nom_public": "Gottheimer",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -309530,7 +309530,7 @@
 {
 "intervenant_id": "greg-casar",
 "nom_public": "Greg Casar",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -309540,7 +309540,7 @@
 {
 "intervenant_id": "greg-landsman",
 "nom_public": "Greg Landsman",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "(D-OH) (selon CNN, le 2024-08-05)",
 "organisation": "",
 "pays": "",
@@ -309590,7 +309590,7 @@
 {
 "intervenant_id": "gretchen-whitmer",
 "nom_public": "Gretchen Whitmer",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "MICHIGAN (selon CNN, le 2024-02-26)",
 "organisation": "",
 "pays": "",
@@ -309750,7 +309750,7 @@
 {
 "intervenant_id": "hakeem-jeffries",
 "nom_public": "Hakeem Jeffries",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "(D) HOUSE MINORITY LEADER (selon CNN, le 2026-11-05)",
 "organisation": "",
 "pays": "",
@@ -309770,7 +309770,7 @@
 {
 "intervenant_id": "haley-stevens",
 "nom_public": "Haley Stevens",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "(D-MI) (selon CNN, le 2026-11-02)",
 "organisation": "",
 "pays": "",
@@ -309820,7 +309820,7 @@
 {
 "intervenant_id": "harrison-mann",
 "nom_public": "Harrison Mann",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "U.S. ARMY (RET.) (selon CNN, le 2026-04-02)",
 "organisation": "",
 "pays": "",
@@ -310010,7 +310010,7 @@
 {
 "intervenant_id": "himes",
 "nom_public": "Himes",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -310100,7 +310100,7 @@
 {
 "intervenant_id": "howard-lutnick",
 "nom_public": "Howard Lutnick",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "COMMERCE SECRETARY (selon CNN, le 2025-03-05)",
 "organisation": "",
 "pays": "",
@@ -310160,7 +310160,7 @@
 {
 "intervenant_id": "ian-bremmer",
 "nom_public": "Ian Bremmer",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "PRESIDENT, EURASIA GROUP (selon CNN, le 2023-06-26)",
 "organisation": "",
 "pays": "",
@@ -310260,7 +310260,7 @@
 {
 "intervenant_id": "j-b-smiley-jr",
 "nom_public": "J.b. Smiley Jr",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "COUNCILMEMBER, CITY OF MEMPHIS (selon CNN, le 2026-10-20)",
 "organisation": "",
 "pays": "",
@@ -310270,7 +310270,7 @@
 {
 "intervenant_id": "j-d-vance",
 "nom_public": "J.d. Vance",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "VICE PRESIDENT OF THE UNITED STATES (selon CNN, le 2026-11-20)",
 "organisation": "",
 "pays": "",
@@ -310440,7 +310440,7 @@
 {
 "intervenant_id": "jake-auchincloss",
 "nom_public": "Jake Auchincloss",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -310490,7 +310490,7 @@
 {
 "intervenant_id": "james-comer",
 "nom_public": "James Comer",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "(R) CHAIRMAN, OVERSIGHT COMMITTEE (selon CNN, le 2026-11-06)",
 "organisation": "",
 "pays": "",
@@ -310530,7 +310530,7 @@
 {
 "intervenant_id": "jamie-raskin",
 "nom_public": "Jamie Raskin",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -310540,7 +310540,7 @@
 {
 "intervenant_id": "jamieson-greer",
 "nom_public": "Jamieson Greer",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "U.S. TRADE REPRESENTATIVE (selon CNN, le 2025-04-08)",
 "organisation": "",
 "pays": "",
@@ -310550,7 +310550,7 @@
 {
 "intervenant_id": "jane-harman",
 "nom_public": "Jane Harman",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "FORMER U.S. REPRESENTATIVE (selon CNN, le 2023-09-29)",
 "organisation": "",
 "pays": "",
@@ -310570,7 +310570,7 @@
 {
 "intervenant_id": "jared-kushner",
 "nom_public": "Jared Kushner",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "PRESIDENT TRUMP'S SON-IN-LAW (selon CNN, le 2026-11-11)",
 "organisation": "",
 "pays": "",
@@ -310590,7 +310590,7 @@
 {
 "intervenant_id": "jason-crow",
 "nom_public": "Jason Crow",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "ARMED SERVICES COMMITTEE (selon CNN, le 2026-11-06)",
 "organisation": "",
 "pays": "",
@@ -310630,7 +310630,7 @@
 {
 "intervenant_id": "jay-jones",
 "nom_public": "Jay Jones",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "(D) ATTORNEY GENERAL OF VIRGINIA (selon CNN, le 2026-04-23)",
 "organisation": "",
 "pays": "",
@@ -310640,7 +310640,7 @@
 {
 "intervenant_id": "jayapal",
 "nom_public": "Jayapal",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -310660,7 +310660,7 @@
 {
 "intervenant_id": "jd-vance",
 "nom_public": "Jd Vance",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "(R) VICE PRESIDENT OF THE UNITED STATES (selon CNN, le 2026-12-07)",
 "organisation": "",
 "pays": "",
@@ -310740,7 +310740,7 @@
 {
 "intervenant_id": "jean-denis-garon",
 "nom_public": "Jean-Denis Garon",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -310850,7 +310850,7 @@
 {
 "intervenant_id": "jean-francois-roberge",
 "nom_public": "Jean-François Roberge",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -310860,7 +310860,7 @@
 {
 "intervenant_id": "jean-francois-simard",
 "nom_public": "Jean-François Simard",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -311010,7 +311010,7 @@
 {
 "intervenant_id": "jeff-flake",
 "nom_public": "Jeff Flake",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "FORMER U.S. SENATOR (selon CNN, le 2025-09-11)",
 "organisation": "",
 "pays": "",
@@ -311020,7 +311020,7 @@
 {
 "intervenant_id": "jeff-lake",
 "nom_public": "Jeff Lake",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "(R) FORMER U.S. SENATOR FOR ARIZONA (selon CNN, le 2026-05-26)",
 "organisation": "",
 "pays": "",
@@ -311030,7 +311030,7 @@
 {
 "intervenant_id": "jeff-merkley",
 "nom_public": "Jeff Merkley",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -311070,7 +311070,7 @@
 {
 "intervenant_id": "jeffries",
 "nom_public": "Jeffries",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -311090,7 +311090,7 @@
 {
 "intervenant_id": "jena-griswold",
 "nom_public": "Jena Griswold",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "(D) SECRETARY OF STATE, COLORADO (selon CNN, le 2023-10-30)",
 "organisation": "",
 "pays": "",
@@ -311110,7 +311110,7 @@
 {
 "intervenant_id": "jenniffer-gonzalez",
 "nom_public": "Jenniffer Gonzalez",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "GOVERNOR OF PUERTO RICO (selon CNN, le 2026-08-07)",
 "organisation": "",
 "pays": "",
@@ -311140,7 +311140,7 @@
 {
 "intervenant_id": "jeremy-england",
 "nom_public": "Jeremy England",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "(R) MISSISSIPPI STATE SENATOR (selon CNN, le 2026-11-05)",
 "organisation": "",
 "pays": "",
@@ -311160,7 +311160,7 @@
 {
 "intervenant_id": "jerome-christenson",
 "nom_public": "Jerome Christenson",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "WINONA, MINNESOTA CITY COUNCIL MEMBER (selon CNN, le 2026-08-21)",
 "organisation": "",
 "pays": "",
@@ -311210,7 +311210,7 @@
 {
 "intervenant_id": "jim-jordan",
 "nom_public": "Jim Jordan",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -311220,7 +311220,7 @@
 {
 "intervenant_id": "jim-messina",
 "nom_public": "Jim Messina",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "FORMER CAMPAIGN MANAGER FOR PRESIDENT TRUMP (selon CNN, le 2026-11-05)",
 "organisation": "",
 "pays": "",
@@ -311300,7 +311300,7 @@
 {
 "intervenant_id": "joe-biden",
 "nom_public": "Joe Biden",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "FORMER U.S. PRESIDENT (selon CNN, le 2026-11-17)",
 "organisation": "",
 "pays": "",
@@ -311330,7 +311330,7 @@
 {
 "intervenant_id": "joe-lockhart",
 "nom_public": "Joe Lockhart",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "FORMER CLINTON WHITE HOUSE PRESS SECRETARY (selon CNN, le 2026-11-09)",
 "organisation": "",
 "pays": "",
@@ -311340,7 +311340,7 @@
 {
 "intervenant_id": "joe-morelle",
 "nom_public": "Joe Morelle",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -311350,7 +311350,7 @@
 {
 "intervenant_id": "joe-walsh",
 "nom_public": "Joe Walsh",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "FORMER U.S. REPRESENTATIVE (selon CNN, le 2023-08-16)",
 "organisation": "",
 "pays": "",
@@ -311390,7 +311390,7 @@
 {
 "intervenant_id": "joel-lightbound",
 "nom_public": "Joël Lightbound",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -311470,7 +311470,7 @@
 {
 "intervenant_id": "john-garamendi",
 "nom_public": "John Garamendi",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -311490,7 +311490,7 @@
 {
 "intervenant_id": "john-mccuskey",
 "nom_public": "John McCuskey",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "(R) WEST VIRGINIA ATTORNEY GENERAL (selon CNN, le 2026-01-13)",
 "organisation": "",
 "pays": "",
@@ -311540,7 +311540,7 @@
 {
 "intervenant_id": "john-thune",
 "nom_public": "John Thune",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "SENATE MAJORITY LEADER (selon CNN, le 2026-12-09)",
 "organisation": "",
 "pays": "",
@@ -311550,7 +311550,7 @@
 {
 "intervenant_id": "johnny-olszewski",
 "nom_public": "Johnny Olszewski",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -311580,7 +311580,7 @@
 {
 "intervenant_id": "jon-ossoff",
 "nom_public": "Jon Ossoff",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "(D) GEORGIA SENATE CANDIDATE (selon CNN, le 2026-11-02)",
 "organisation": "",
 "pays": "",
@@ -311620,7 +311620,7 @@
 {
 "intervenant_id": "jonathan-nez",
 "nom_public": "Jonathan Nez",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "(D) CONGRESSIONAL CANDIDATE, AZ-02 (selon CNN, le 2026-10-30)",
 "organisation": "",
 "pays": "",
@@ -311740,7 +311740,7 @@
 {
 "intervenant_id": "josh-gottheimer",
 "nom_public": "Josh Gottheimer",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "INTELLIGENCE COMMITTEE (selon CNN, le 2026-11-06)",
 "organisation": "",
 "pays": "",
@@ -311760,7 +311760,7 @@
 {
 "intervenant_id": "joyce-beatty",
 "nom_public": "Joyce Beatty",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -311810,7 +311810,7 @@
 {
 "intervenant_id": "julie-miville-dechene",
 "nom_public": "Julie Miville-Dechêne",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -311990,7 +311990,7 @@
 {
 "intervenant_id": "karoline-leavitt",
 "nom_public": "Karoline Leavitt",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "FORMER WHITE HOUSE PRESS SECRETARY (selon CNN, le 2026-11-17)",
 "organisation": "",
 "pays": "",
@@ -312040,7 +312040,7 @@
 {
 "intervenant_id": "kate-santaliz",
 "nom_public": "Kate Santaliz",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "CONGRESSIONAL REPORTER, AXIOS (selon CNN, le 2026-11-02)",
 "organisation": "",
 "pays": "",
@@ -312060,7 +312060,7 @@
 {
 "intervenant_id": "katherine-clark",
 "nom_public": "Katherine Clark",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -312110,7 +312110,7 @@
 {
 "intervenant_id": "katie-zacharia",
 "nom_public": "Katie Zacharia",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "WHITE HOUSE PRESS SECRETARY (selon CNN, le 2026-10-13)",
 "organisation": "",
 "pays": "",
@@ -312120,7 +312120,7 @@
 {
 "intervenant_id": "keating",
 "nom_public": "Keating",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -312130,7 +312130,7 @@
 {
 "intervenant_id": "keisha-lance-bottoms",
 "nom_public": "Keisha Lance Bottoms",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "(D) GEORGIA GOVERNOR-ELECT (selon CNN, le 2026-12-09)",
 "organisation": "",
 "pays": "",
@@ -312150,7 +312150,7 @@
 {
 "intervenant_id": "keith-ellison",
 "nom_public": "Keith Ellison",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "MINNESOTA ATTORNEY GENERAL (selon CNN, le 2024-08-21)",
 "organisation": "",
 "pays": "",
@@ -312180,7 +312180,7 @@
 {
 "intervenant_id": "kelly-loeffler",
 "nom_public": "Kelly Loeffler",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "ADMINISTRATOR, SMALL BUSINESS ADMINISTRATION (selon CNN, le 2025-04-10)",
 "organisation": "",
 "pays": "",
@@ -312210,7 +312210,7 @@
 {
 "intervenant_id": "ken-paxton",
 "nom_public": "Ken Paxton",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "TEXAS SENATE CANDIDATE (selon CNN, le 2026-11-02)",
 "organisation": "",
 "pays": "",
@@ -312220,7 +312220,7 @@
 {
 "intervenant_id": "kendra-barkoff",
 "nom_public": "Kendra Barkoff",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "FORMER PRESS SECRETARY FOR THEN-VP JOE BIDEN (selon CNN, le 2024-08-22)",
 "organisation": "",
 "pays": "",
@@ -312230,7 +312230,7 @@
 {
 "intervenant_id": "kennedy",
 "nom_public": "Kennedy",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -312280,7 +312280,7 @@
 {
 "intervenant_id": "kevin-kiley",
 "nom_public": "Kevin Kiley",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -312430,7 +312430,7 @@
 {
 "intervenant_id": "kirsten-gillibrand",
 "nom_public": "Kirsten Gillibrand",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "(D-NY) (selon CNN, le 2026-11-10)",
 "organisation": "",
 "pays": "",
@@ -312460,7 +312460,7 @@
 {
 "intervenant_id": "krishnamoorthi",
 "nom_public": "Krishnamoorthi",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -312480,7 +312480,7 @@
 {
 "intervenant_id": "kristen-gillibrand",
 "nom_public": "Kristen Gillibrand",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -312600,7 +312600,7 @@
 {
 "intervenant_id": "lamont",
 "nom_public": "Lamont",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -312610,7 +312610,7 @@
 {
 "intervenant_id": "landsman",
 "nom_public": "Landsman",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -312650,7 +312650,7 @@
 {
 "intervenant_id": "lars-lokke-rasmussen",
 "nom_public": "Lars Lokke Rasmussen",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "DANISH FOREIGN MINISTER (selon CNN, le 2025-04-03)",
 "organisation": "",
 "pays": "",
@@ -312740,7 +312740,7 @@
 {
 "intervenant_id": "lawler",
 "nom_public": "Lawler",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -312820,7 +312820,7 @@
 {
 "intervenant_id": "leon-panetta",
 "nom_public": "Leon Panetta",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "DEFENSE SECRETARY UNDER PRESIDENT OBAMA (selon CNN, le 2026-11-19)",
 "organisation": "",
 "pays": "",
@@ -312920,7 +312920,7 @@
 {
 "intervenant_id": "lindsey-graham",
 "nom_public": "Lindsey Graham",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -312940,7 +312940,7 @@
 {
 "intervenant_id": "lisa-blunt-rochester",
 "nom_public": "Lisa Blunt Rochester",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -313040,7 +313040,7 @@
 {
 "intervenant_id": "lori-trahan",
 "nom_public": "Lori Trahan",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "ENERGY AND COMMERCE COMMITTEE (selon CNN, le 2026-11-24)",
 "organisation": "",
 "pays": "",
@@ -313310,7 +313310,7 @@
 {
 "intervenant_id": "madeleine-dean",
 "nom_public": "Madeleine Dean",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -313360,7 +313360,7 @@
 {
 "intervenant_id": "magaziner",
 "nom_public": "Magaziner",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -313390,7 +313390,7 @@
 {
 "intervenant_id": "major-mike-lyons",
 "nom_public": "Major Mike Lyons",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "U.S. ARMY (RET.) (selon CNN, le 2023-06-07)",
 "organisation": "",
 "pays": "",
@@ -313620,7 +313620,7 @@
 {
 "intervenant_id": "marc-veasey",
 "nom_public": "Marc Veasey",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -313650,7 +313650,7 @@
 {
 "intervenant_id": "marco-rubio",
 "nom_public": "Marco Rubio",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "SECRETARY OF STATE (selon CNN, le 2026-11-17)",
 "organisation": "",
 "pays": "",
@@ -313720,7 +313720,7 @@
 {
 "intervenant_id": "maria-elvira-salazar",
 "nom_public": "Maria Elvira Salazar",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -313830,7 +313830,7 @@
 {
 "intervenant_id": "mark-alford",
 "nom_public": "Mark Alford",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -313840,7 +313840,7 @@
 {
 "intervenant_id": "mark-esper",
 "nom_public": "Mark Esper",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "FORMER DEFENSE SECRETARY UNDER PRESIDENT TRUMP (selon CNN, le 2023-04-17)",
 "organisation": "",
 "pays": "",
@@ -313900,7 +313900,7 @@
 {
 "intervenant_id": "markey",
 "nom_public": "Markey",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -313920,7 +313920,7 @@
 {
 "intervenant_id": "markwayne-mullin",
 "nom_public": "Markwayne Mullin",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "DHS SECRETARY (selon CNN, le 2026-11-17)",
 "organisation": "",
 "pays": "",
@@ -313930,7 +313930,7 @@
 {
 "intervenant_id": "marlin-stutzman",
 "nom_public": "Marlin Stutzman",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "(R-IN) (selon CNN, le 2026-11-09)",
 "organisation": "",
 "pays": "",
@@ -314090,7 +314090,7 @@
 {
 "intervenant_id": "massie",
 "nom_public": "Massie",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -314100,7 +314100,7 @@
 {
 "intervenant_id": "mast",
 "nom_public": "Mast",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -314150,7 +314150,7 @@
 {
 "intervenant_id": "mathieu-lacombe",
 "nom_public": "Mathieu Lacombe",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -314160,7 +314160,7 @@
 {
 "intervenant_id": "mathieu-levesque",
 "nom_public": "Mathieu Lévesque",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -314300,7 +314300,7 @@
 {
 "intervenant_id": "max-miller",
 "nom_public": "Max Miller",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -314320,7 +314320,7 @@
 {
 "intervenant_id": "maxime-bernier",
 "nom_public": "Maxime Bernier",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -314390,7 +314390,7 @@
 {
 "intervenant_id": "mccormick",
 "nom_public": "McCormick",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -314430,7 +314430,7 @@
 {
 "intervenant_id": "meeks",
 "nom_public": "Meeks",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -314500,7 +314500,7 @@
 {
 "intervenant_id": "melanie-joly",
 "nom_public": "Mélanie Joly",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -314530,7 +314530,7 @@
 {
 "intervenant_id": "melanie-stansbury",
 "nom_public": "Melanie Stansbury",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -314560,7 +314560,7 @@
 {
 "intervenant_id": "meng",
 "nom_public": "Meng",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -314570,7 +314570,7 @@
 {
 "intervenant_id": "merkley",
 "nom_public": "Merkley",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -314840,7 +314840,7 @@
 {
 "intervenant_id": "mike-haridopolos",
 "nom_public": "Mike Haridopolos",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "(R-FL) (selon CNN, le 2025-10-16)",
 "organisation": "",
 "pays": "",
@@ -314850,7 +314850,7 @@
 {
 "intervenant_id": "mike-hilgers",
 "nom_public": "Mike Hilgers",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "(R) NEBRASKA ATTORNEY GENERAL (selon CNN, le 2026-10-15)",
 "organisation": "",
 "pays": "",
@@ -314870,7 +314870,7 @@
 {
 "intervenant_id": "mike-johnson",
 "nom_public": "Mike Johnson",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -314880,7 +314880,7 @@
 {
 "intervenant_id": "mike-lawler",
 "nom_public": "Mike Lawler",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -314930,7 +314930,7 @@
 {
 "intervenant_id": "mike-pence",
 "nom_public": "Mike Pence",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "FORMER U.S. VICE PRESIDENT (selon CNN, le 2026-11-18)",
 "organisation": "",
 "pays": "",
@@ -314940,7 +314940,7 @@
 {
 "intervenant_id": "mike-quigley",
 "nom_public": "Mike Quigley",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -314950,7 +314950,7 @@
 {
 "intervenant_id": "mike-rogers",
 "nom_public": "Mike Rogers",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -315030,7 +315030,7 @@
 {
 "intervenant_id": "mitch-little",
 "nom_public": "Mitch Little",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "(R) TEXAS STATE HOUSE (selon CNN, le 2025-08-05)",
 "organisation": "",
 "pays": "",
@@ -315050,7 +315050,7 @@
 {
 "intervenant_id": "mo-ivory",
 "nom_public": "Mo Ivory",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "FULTON COUNTY COMMISSIONER (selon CNN, le 2026-01-29)",
 "organisation": "",
 "pays": "",
@@ -315060,7 +315060,7 @@
 {
 "intervenant_id": "monsef-derraji",
 "nom_public": "Monsef Derraji",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -315080,7 +315080,7 @@
 {
 "intervenant_id": "moran",
 "nom_public": "Moran",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -315090,7 +315090,7 @@
 {
 "intervenant_id": "morelle",
 "nom_public": "Morelle",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -315100,7 +315100,7 @@
 {
 "intervenant_id": "moskowitz",
 "nom_public": "Moskowitz",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -315110,7 +315110,7 @@
 {
 "intervenant_id": "moulton",
 "nom_public": "Moulton",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -315400,7 +315400,7 @@
 {
 "intervenant_id": "nicole-malliotakis",
 "nom_public": "Nicole Malliotakis",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -315410,7 +315410,7 @@
 {
 "intervenant_id": "nikki-haley",
 "nom_public": "Nikki Haley",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "PRESIDENTIAL CANDIDATE (selon CNN, le 2023-04-27)",
 "organisation": "",
 "pays": "",
@@ -315460,7 +315460,7 @@
 {
 "intervenant_id": "obernolte",
 "nom_public": "Obernolte",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -315530,7 +315530,7 @@
 {
 "intervenant_id": "olszewski",
 "nom_public": "Olszewski",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -315600,7 +315600,7 @@
 {
 "intervenant_id": "pam-bondi",
 "nom_public": "Pam Bondi",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "FORMER FLORIDA ATTORNEY GENERAL (selon CNN, le 2024-11-22)",
 "organisation": "",
 "pays": "",
@@ -315630,7 +315630,7 @@
 {
 "intervenant_id": "pascal-berube",
 "nom_public": "Pascal Bérubé",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -315650,7 +315650,7 @@
 {
 "intervenant_id": "pascal-paradis",
 "nom_public": "Pascal Paradis",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -315680,7 +315680,7 @@
 {
 "intervenant_id": "pascale-dery",
 "nom_public": "Pascale Déry",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -315690,7 +315690,7 @@
 {
 "intervenant_id": "pat-ryan",
 "nom_public": "Pat Ryan",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -315700,7 +315700,7 @@
 {
 "intervenant_id": "pat-toomey",
 "nom_public": "Pat Toomey",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "(R-PA) FORMER U.S. SENATOR (selon CNN, le 2026-08-18)",
 "organisation": "",
 "pays": "",
@@ -315740,7 +315740,7 @@
 {
 "intervenant_id": "patrick-brown",
 "nom_public": "Patrick Brown",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "MAYOR OF BRAMPTON, ONTARIO (selon CNN, le 2026-08-25)",
 "organisation": "",
 "pays": "",
@@ -315920,7 +315920,7 @@
 {
 "intervenant_id": "paul-st-pierre-plamondon",
 "nom_public": "Paul St-Pierre Plamondon",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -315980,7 +315980,7 @@
 {
 "intervenant_id": "pete-buttigieg",
 "nom_public": "Pete Buttigieg",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "FORMER U.S. TRANSPORTATION SECRETARY (selon CNN, le 2026-11-29)",
 "organisation": "",
 "pays": "",
@@ -315990,7 +315990,7 @@
 {
 "intervenant_id": "pete-hegseth",
 "nom_public": "Pete Hegseth",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -316070,7 +316070,7 @@
 {
 "intervenant_id": "peter-mansoor",
 "nom_public": "Peter Mansoor",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "U.S. ARMY (RET.) (selon CNN, le 2023-10-13)",
 "organisation": "",
 "pays": "",
@@ -316110,7 +316110,7 @@
 {
 "intervenant_id": "phil-weiser",
 "nom_public": "Phil Weiser",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "COLORADO ATTORNEY GENERAL (selon CNN, le 2024-03-26)",
 "organisation": "",
 "pays": "",
@@ -316380,7 +316380,7 @@
 {
 "intervenant_id": "pierre-j-dalphond",
 "nom_public": "Pierre J. Dalphond",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -316410,7 +316410,7 @@
 {
 "intervenant_id": "pierre-moreau",
 "nom_public": "Pierre Moreau",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -316470,7 +316470,7 @@
 {
 "intervenant_id": "pierre-poilievre",
 "nom_public": "Pierre Poilievre",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -316510,7 +316510,7 @@
 {
 "intervenant_id": "pingree",
 "nom_public": "Pingree",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -316580,7 +316580,7 @@
 {
 "intervenant_id": "quigley",
 "nom_public": "Quigley",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -316620,7 +316620,7 @@
 {
 "intervenant_id": "rahm-emanuel",
 "nom_public": "Rahm Emanuel",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "FORMER CHICAGO MAYOR (selon CNN, le 2025-12-10)",
 "organisation": "",
 "pays": "",
@@ -316630,7 +316630,7 @@
 {
 "intervenant_id": "raja-krishnamoorthi",
 "nom_public": "Raja Krishnamoorthi",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "(D-IL) SELECT COMMITTEE ON CHINA (selon CNN, le 2026-11-16)",
 "organisation": "",
 "pays": "",
@@ -316680,7 +316680,7 @@
 {
 "intervenant_id": "raul-torrez",
 "nom_public": "Raul Torrez",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "NEW MEXICO ATTORNEY GENERAL (selon CNN, le 2023-12-14)",
 "organisation": "",
 "pays": "",
@@ -316880,7 +316880,7 @@
 {
 "intervenant_id": "rich-mccormick",
 "nom_public": "Rich McCormick",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -316910,7 +316910,7 @@
 {
 "intervenant_id": "richard-blumenthal",
 "nom_public": "Richard Blumenthal",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -316990,7 +316990,7 @@
 {
 "intervenant_id": "richard-ojeda",
 "nom_public": "Richard Ojeda",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "(D) CONGRESSMAN-ELECT OF NORTH CAROLINA (selon CNN, le 2026-11-23)",
 "organisation": "",
 "pays": "",
@@ -317050,7 +317050,7 @@
 {
 "intervenant_id": "rick-scott",
 "nom_public": "Rick Scott",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "(R-FL) (selon CNN, le 2026-11-17)",
 "organisation": "",
 "pays": "",
@@ -317080,7 +317080,7 @@
 {
 "intervenant_id": "rob-bonta",
 "nom_public": "Rob Bonta",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "CALIFORNIA ATTORNEY GENERAL (selon CNN, le 2023-06-05)",
 "organisation": "",
 "pays": "",
@@ -317140,7 +317140,7 @@
 {
 "intervenant_id": "robert-f-kennedy-jr",
 "nom_public": "Robert F. Kennedy Jr",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "ANTI-VACCINE ACTIVIST (selon CNN, le 2023-04-19)",
 "organisation": "",
 "pays": "",
@@ -317160,7 +317160,7 @@
 {
 "intervenant_id": "robert-garcia",
 "nom_public": "Robert Garcia",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -317170,7 +317170,7 @@
 {
 "intervenant_id": "robert-garcia-oversight-committee",
 "nom_public": "Robert Garcia Oversight Committee",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -317180,7 +317180,7 @@
 {
 "intervenant_id": "robert-kennedy-jr",
 "nom_public": "Robert Kennedy Jr",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "SECRETARY, HEALTH AND HUMAN SERVICES (selon CNN, le 2026-05-27)",
 "organisation": "",
 "pays": "",
@@ -317220,7 +317220,7 @@
 {
 "intervenant_id": "robin-wonsley",
 "nom_public": "Robin Wonsley",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "MINNEAPOLIS CITY COUNCIL (selon CNN, le 2026-01-15)",
 "organisation": "",
 "pays": "",
@@ -317260,7 +317260,7 @@
 {
 "intervenant_id": "roger-marshall",
 "nom_public": "Roger Marshall",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -317290,7 +317290,7 @@
 {
 "intervenant_id": "ron-desantis",
 "nom_public": "Ron Desantis",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "(R) FLORIDA (selon CNN, le 2026-11-05)",
 "organisation": "",
 "pays": "",
@@ -317350,7 +317350,7 @@
 {
 "intervenant_id": "rounds",
 "nom_public": "Rounds",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -317370,7 +317370,7 @@
 {
 "intervenant_id": "ruba-gazal",
 "nom_public": "Ruba Gazal",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -317390,7 +317390,7 @@
 {
 "intervenant_id": "rubio",
 "nom_public": "Rubio",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -317510,7 +317510,7 @@
 {
 "intervenant_id": "samuel-poulin",
 "nom_public": "Samuel Poulin",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -317520,7 +317520,7 @@
 {
 "intervenant_id": "sanders",
 "nom_public": "Sanders",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -317610,7 +317610,7 @@
 {
 "intervenant_id": "sarah-matthews",
 "nom_public": "Sarah Matthews",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "FORMER WHITE HOUSE DEPUTY PRESS SECRETARY (selon CNN, le 2023-09-20)",
 "organisation": "",
 "pays": "",
@@ -317630,7 +317630,7 @@
 {
 "intervenant_id": "scanlon",
 "nom_public": "Scanlon",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -317670,7 +317670,7 @@
 {
 "intervenant_id": "schumer",
 "nom_public": "Schumer",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -317690,7 +317690,7 @@
 {
 "intervenant_id": "scott-bessent",
 "nom_public": "Scott Bessent",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "TREASURY SECRETARY (selon CNN, le 2026-11-13)",
 "organisation": "",
 "pays": "",
@@ -317700,7 +317700,7 @@
 {
 "intervenant_id": "scott-colom",
 "nom_public": "Scott Colom",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "(D) SENATE CANDIDATE (selon CNN, le 2026-11-06)",
 "organisation": "",
 "pays": "",
@@ -317710,7 +317710,7 @@
 {
 "intervenant_id": "scott-fitzgerald",
 "nom_public": "Scott Fitzgerald",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -317750,7 +317750,7 @@
 {
 "intervenant_id": "scott-lincicome",
 "nom_public": "Scott Lincicome",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "VICE PRESIDENT, GENERAL ECONOMICS (selon CNN, le 2025-04-09)",
 "organisation": "",
 "pays": "",
@@ -317760,7 +317760,7 @@
 {
 "intervenant_id": "sean-duffy",
 "nom_public": "Sean Duffy",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "TRANSPORTATION SECRETARY (selon CNN, le 2026-11-11)",
 "organisation": "",
 "pays": "",
@@ -317800,7 +317800,7 @@
 {
 "intervenant_id": "sebastien-lecornu",
 "nom_public": "Sebastien Lecornu",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "FRENCH PRIME MINISTER (selon CNN, le 2026-10-19)",
 "organisation": "",
 "pays": "",
@@ -317810,7 +317810,7 @@
 {
 "intervenant_id": "sebastien-lemire",
 "nom_public": "Sébastien Lemire",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -317900,7 +317900,7 @@
 {
 "intervenant_id": "seth-magaziner",
 "nom_public": "Seth Magaziner",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -317930,7 +317930,7 @@
 {
 "intervenant_id": "shaheen",
 "nom_public": "Shaheen",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -317980,7 +317980,7 @@
 {
 "intervenant_id": "shawn-harris",
 "nom_public": "Shawn Harris",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "(D) GEORGIA CONGRESSIONAL CANDIDATE (selon CNN, le 2026-08-27)",
 "organisation": "",
 "pays": "",
@@ -318000,7 +318000,7 @@
 {
 "intervenant_id": "shelley-moore-capito",
 "nom_public": "Shelley Moore Capito",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -318070,7 +318070,7 @@
 {
 "intervenant_id": "simon-jolin-barrette",
 "nom_public": "Simon Jolin-Barrette",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -318170,7 +318170,7 @@
 {
 "intervenant_id": "sol-zanetti",
 "nom_public": "Sol Zanetti",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -318190,7 +318190,7 @@
 {
 "intervenant_id": "sonia-belanger",
 "nom_public": "Sonia Bélanger",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -318210,7 +318210,7 @@
 {
 "intervenant_id": "sonia-lebel",
 "nom_public": "Sonia Lebel",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -318250,7 +318250,7 @@
 {
 "intervenant_id": "soraya-ferrada-martinez",
 "nom_public": "Soraya Ferrada-Martinez",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -318260,7 +318260,7 @@
 {
 "intervenant_id": "soraya-martinez-ferrada",
 "nom_public": "Soraya Martinez Ferrada",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -318280,7 +318280,7 @@
 {
 "intervenant_id": "stansbury",
 "nom_public": "Stansbury",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -318290,7 +318290,7 @@
 {
 "intervenant_id": "stanton",
 "nom_public": "Stanton",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -318350,7 +318350,7 @@
 {
 "intervenant_id": "stephane-boyer",
 "nom_public": "Stéphane Boyer",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -318550,7 +318550,7 @@
 {
 "intervenant_id": "stephen-lynch",
 "nom_public": "Stephen Lynch",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -318580,7 +318580,7 @@
 {
 "intervenant_id": "stephen-neukam",
 "nom_public": "Stephen Neukam",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "CONGRESSIONAL REPORTER, AXIOS (selon CNN, le 2025-10-06)",
 "organisation": "",
 "pays": "",
@@ -318620,7 +318620,7 @@
 {
 "intervenant_id": "steve-hilton",
 "nom_public": "Steve Hilton",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "CALIFORNIA GUBERNATORIAL CANDIDATE (selon CNN, le 2026-04-23)",
 "organisation": "",
 "pays": "",
@@ -318680,7 +318680,7 @@
 {
 "intervenant_id": "steven-guilbeault",
 "nom_public": "Steven Guilbeault",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -318690,7 +318690,7 @@
 {
 "intervenant_id": "steven-mackinnon",
 "nom_public": "Steven MacKinnon",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -318730,7 +318730,7 @@
 {
 "intervenant_id": "steyer",
 "nom_public": "Steyer",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -318760,7 +318760,7 @@
 {
 "intervenant_id": "stutzman",
 "nom_public": "Stutzman",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -318770,7 +318770,7 @@
 {
 "intervenant_id": "subramanyam",
 "nom_public": "Subramanyam",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -318780,7 +318780,7 @@
 {
 "intervenant_id": "suhas-subramanyam",
 "nom_public": "Suhas Subramanyam",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -318830,7 +318830,7 @@
 {
 "intervenant_id": "suzan-delbene",
 "nom_public": "Suzan Delbene",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -318840,7 +318840,7 @@
 {
 "intervenant_id": "swalwell",
 "nom_public": "Swalwell",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -318870,7 +318870,7 @@
 {
 "intervenant_id": "sydney-kamlager-dove",
 "nom_public": "Sydney Kamlager-Dove",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -318940,7 +318940,7 @@
 {
 "intervenant_id": "sylvain-levesque",
 "nom_public": "Sylvain Lévesque",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -318960,7 +318960,7 @@
 {
 "intervenant_id": "tammy-duckworth",
 "nom_public": "Tammy Duckworth",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -319020,7 +319020,7 @@
 {
 "intervenant_id": "ted-cruz",
 "nom_public": "Ted Cruz",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -319060,7 +319060,7 @@
 {
 "intervenant_id": "thom-tillis",
 "nom_public": "Thom Tillis",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -319120,7 +319120,7 @@
 {
 "intervenant_id": "tillis",
 "nom_public": "Tillis",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -319130,7 +319130,7 @@
 {
 "intervenant_id": "tim-pawlenty",
 "nom_public": "Tim Pawlenty",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "FORMER MINNESTOTA GOVERNOR (selon CNN, le 2024-03-19)",
 "organisation": "",
 "pays": "",
@@ -319180,7 +319180,7 @@
 {
 "intervenant_id": "todd-gloria",
 "nom_public": "Todd Gloria",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "SAN DIEGO (selon CNN, le 2024-02-05)",
 "organisation": "",
 "pays": "",
@@ -319200,7 +319200,7 @@
 {
 "intervenant_id": "tom-cotton",
 "nom_public": "Tom Cotton",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -319290,7 +319290,7 @@
 {
 "intervenant_id": "tre-easton",
 "nom_public": "Tre Easton",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "FORMER DEPUTY CHIEF OF STAFF, SEN. JOHN FETTERMAN (selon CNN, le 2026-09-14)",
 "organisation": "",
 "pays": "",
@@ -319310,7 +319310,7 @@
 {
 "intervenant_id": "troy-jackson",
 "nom_public": "Troy Jackson",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "MAINE SENATE CANDIDATE (selon CNN, le 2026-11-02)",
 "organisation": "",
 "pays": "",
@@ -319320,7 +319320,7 @@
 {
 "intervenant_id": "troy-nehls",
 "nom_public": "Troy Nehls",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -319420,7 +319420,7 @@
 {
 "intervenant_id": "vanita-gupta",
 "nom_public": "Vanita Gupta",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "ASSOCIATE ATTORNEY GENERAL (selon CNN, le 2023-06-16)",
 "organisation": "",
 "pays": "",
@@ -319490,7 +319490,7 @@
 {
 "intervenant_id": "vice-admiral-john-miller",
 "nom_public": "Vice Admiral John Miller",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "U.S. NAVY (RET.) (selon CNN, le 2026-03-11)",
 "organisation": "",
 "pays": "",
@@ -319530,7 +319530,7 @@
 {
 "intervenant_id": "vikki-goodwin",
 "nom_public": "Vikki Goodwin",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "TEXAS LIEUTENANT GOVERNOR-ELECT (selon CNN, le 2026-11-20)",
 "organisation": "",
 "pays": "",
@@ -319580,7 +319580,7 @@
 {
 "intervenant_id": "vindman",
 "nom_public": "Vindman",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -319590,7 +319590,7 @@
 {
 "intervenant_id": "virginie-dufour",
 "nom_public": "Virginie Dufour",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -319600,7 +319600,7 @@
 {
 "intervenant_id": "volodymyr-zelenskyy",
 "nom_public": "Volodymyr Zelenskyy",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "UKRAINIAN PRESIDENT (selon CNN, le 2026-11-20)",
 "organisation": "",
 "pays": "",
@@ -319620,7 +319620,7 @@
 {
 "intervenant_id": "walkinshaw",
 "nom_public": "Walkinshaw",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -319640,7 +319640,7 @@
 {
 "intervenant_id": "warner",
 "nom_public": "Warner",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -319650,7 +319650,7 @@
 {
 "intervenant_id": "warnock",
 "nom_public": "Warnock",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -319660,7 +319660,7 @@
 {
 "intervenant_id": "warren-davidson",
 "nom_public": "Warren Davidson",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "(R-OH) HOUSE FOREIGN AFFAIRS COMMITTEE (selon CNN, le 2026-11-30)",
 "organisation": "",
 "pays": "",
@@ -319680,7 +319680,7 @@
 {
 "intervenant_id": "wasserman-schultz",
 "nom_public": "Wasserman Schultz",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -319720,7 +319720,7 @@
 {
 "intervenant_id": "welch",
 "nom_public": "Welch",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -319730,7 +319730,7 @@
 {
 "intervenant_id": "wendy-sherman",
 "nom_public": "Wendy Sherman",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "FORMER DEPUTY SECRETARY OF STATE (selon CNN, le 2024-10-02)",
 "organisation": "",
 "pays": "",
@@ -319870,7 +319870,7 @@
 {
 "intervenant_id": "yassamin-ansari",
 "nom_public": "Yassamin Ansari",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "(D-AZ) HOUSE OVERSIGHT COMMITTEE (selon CNN, le 2026-11-10)",
 "organisation": "",
 "pays": "",
@@ -319920,7 +319920,7 @@
 {
 "intervenant_id": "yulin-cruz",
 "nom_public": "Yulin Cruz",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "FORMER MAYOR, SAN JUAN, PUERTO RICO (selon CNN, le 2026-02-06)",
 "organisation": "",
 "pays": "",
@@ -319970,7 +319970,7 @@
 {
 "intervenant_id": "yves-francois-blanchet",
 "nom_public": "Yves-François Blanchet",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -320030,7 +320030,7 @@
 {
 "intervenant_id": "zaynab-mohamed",
 "nom_public": "Zaynab Mohamed",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "(D) MINNESOTA STATE SENATOR (selon CNN, le 2026-01-07)",
 "organisation": "",
 "pays": "",
@@ -320040,7 +320040,7 @@
 {
 "intervenant_id": "zohran-mamdani",
 "nom_public": "Zohran Mamdani",
-"type_intervenant": "Intervenant",
+"type_intervenant": "Politicien",
 "fonction": "",
 "organisation": "",
 "pays": "",
@@ -320297,8 +320297,8 @@
 "media_id": "us-cbs-face-the-nation",
 "nom_media": "Face the Nation (CBS)",
 "site_web": "https://rss.amperwave.net/v2/feed/audacynetwork/1f7cbcf4fc75edeae6e4b9e605092da5",
-"pays": "Canada",
-"langue_principale": "fr",
+"pays": "États-Unis",
+"langue_principale": "en",
 "type_media": "Balado",
 "actif": "Oui"
 },
@@ -320306,8 +320306,8 @@
 "media_id": "us-nbc-meet-the-press",
 "nom_media": "Meet the Press (NBC)",
 "site_web": "https://podcastfeeds.nbcnews.com/yf3E6y7x",
-"pays": "Canada",
-"langue_principale": "fr",
+"pays": "États-Unis",
+"langue_principale": "en",
 "type_media": "Balado",
 "actif": "Oui"
 },
@@ -320315,8 +320315,8 @@
 "media_id": "us-npr-consider-this",
 "nom_media": "Consider This (NPR)",
 "site_web": "https://feeds.npr.org/510355/podcast.xml",
-"pays": "Canada",
-"langue_principale": "fr",
+"pays": "États-Unis",
+"langue_principale": "en",
 "type_media": "Balado",
 "actif": "Oui"
 },
@@ -320324,8 +320324,8 @@
 "media_id": "us-npr-politics",
 "nom_media": "The NPR Politics Podcast (NPR)",
 "site_web": "https://feeds.npr.org/510310/podcast.xml",
-"pays": "Canada",
-"langue_principale": "fr",
+"pays": "États-Unis",
+"langue_principale": "en",
 "type_media": "Balado",
 "actif": "Oui"
 },
@@ -320333,8 +320333,8 @@
 "media_id": "us-pbs-news-hour",
 "nom_media": "PBS News Hour (PBS)",
 "site_web": "https://www.pbs.org/newshour/feeds/rss/podcasts/show",
-"pays": "Canada",
-"langue_principale": "fr",
+"pays": "États-Unis",
+"langue_principale": "en",
 "type_media": "Balado",
 "actif": "Oui"
 },
@@ -320342,8 +320342,8 @@
 "media_id": "us-pbs-washington-week",
 "nom_media": "Washington Week with The Atlantic (PBS)",
 "site_web": "http://feeds.pbs.org/pbs/weta/washingtonweek-audio",
-"pays": "Canada",
-"langue_principale": "fr",
+"pays": "États-Unis",
+"langue_principale": "en",
 "type_media": "Balado",
 "actif": "Oui"
 }
@@ -320556,7 +320556,7 @@
 }
 ],
 "metadata": {
-"updated_at": "2026-12-30T12:22:57+00:00",
+"updated_at": "2026-12-31T06:19:58+00:00",
 "source_label": "Fabric · ref_predictometre",
 "filtre": "validées + à vérifier"
 }
